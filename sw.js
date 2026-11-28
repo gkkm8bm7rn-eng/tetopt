@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261128-supplier-metadata-8e778ed78a";
+const SHELL_VERSION="20261128-december-prices-222b43b911";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261128-supplier-metadata-8e778ed78a",
+    "url": "index.html?release=20261128-december-prices-222b43b911",
     "key": "index.html",
-    "sha256": "e53f855b2952f64ed89ba297743e209af02766692c89ba76bab3de0c9c86a3d3"
+    "sha256": "7aff9ac1482e6bbce7a7902d075699e6abfd69ec143ebd1acd8fac96cf441ff3"
   },
   {
-    "url": "storefront.css?v=20261128-supplier-metadata-8e778ed78a",
+    "url": "storefront.css?v=20261128-december-prices-222b43b911",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261128-supplier-metadata-8e778ed78a",
+    "url": "media-policy.js?v=20261128-december-prices-222b43b911",
     "sha256": "a1e20ccc4317eac8b3513d59729dad499f2f4b04f6c829d2c2aa4f49e6a67a21"
   },
   {
-    "url": "variants.js?v=20261128-supplier-metadata-8e778ed78a",
+    "url": "variants.js?v=20261128-december-prices-222b43b911",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261128-supplier-metadata-8e778ed78a",
-    "sha256": "0b428a152b6243e79f3e1faa48f4ff3567e50904e4ed3563d661cccf39a7ae90"
+    "url": "app.js?v=20261128-december-prices-222b43b911",
+    "sha256": "a6e045be840aac6f44ad86a646728a3faea9a066350b83dd9b5a494e10240aba"
   },
   {
-    "url": "search-fallback.js?v=20261128-supplier-metadata-8e778ed78a",
+    "url": "search-fallback.js?v=20261128-december-prices-222b43b911",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261128-supplier-metadata-8e778ed78a",
+    "url": "cart-feedback.js?v=20261128-december-prices-222b43b911",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
