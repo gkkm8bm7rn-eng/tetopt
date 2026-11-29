@@ -1,0 +1,62 @@
+name: Export thumbnails for offline catalog review
+on:
+  push:
+    branches: [december-2026-novelties]
+    paths: ['.github/workflows/export-audit-thumbnails.yml']
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - run: pip install --disable-pip-version-check Pillow
+      - name: Fetch thumbnail evidence for catalog records with no article
+        run: |
+          python - <<'PY'
+          import pathlib,json,urllib.request,concurrent.futures,io,re
+          from PIL import Image,ImageOps
+          base='https://gkkm8bm7rn-eng.github.io/tetopt/'
+          designer='https://gkkm8bm7rn-eng.github.io/forma-designer-private/'
+          rev='cc33508ccf97c68e6e7bd997244651f09fb99318'
+          root=pathlib.Path('audit-thumbnails');root.mkdir()
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'CatalogAudit/1.0'}),timeout=15) as r:
+                  return r.read(12*1024*1024)
+          data=json.loads(get(base+'data/catalog-index.json?audit='+rev))
+          assert data['stats']['variants']==1477
+          alias={574,575,576,577,618,619,620,621,1006,1007}
+          # Also fetch exact-article alternatives for any model with a legacy record,
+          # capped to a few representative variants per model.
+          tasks={}
+          for p in data['products']:
+              vs=p['variants']
+              legacy=[v for v in vs if not v.get('article') and v['sourceId'] not in alias]
+              for v in legacy:tasks[str(v['sourceId'])]=(base,v.get('primaryImage'))
+              if legacy:
+                  for v in [v for v in vs if v.get('article')][:3]:
+                      tasks[str(v['sourceId'])]=(base,v.get('primaryImage'))
+          tasks['1420']=(designer,'assets/products/1420/02.webp')
+          def grab(item):
+              sid,(host,photo)=item
+              try:
+                  if not photo:raise ValueError('no path')
+                  url=photo if photo.startswith('https://') else host+photo
+                  raw=get(url)
+                  with Image.open(io.BytesIO(raw)) as im:
+                      im=ImageOps.exif_transpose(im).convert('RGB')
+                      im.thumbnail((300,300),Image.Resampling.LANCZOS)
+                      im.save(root/(sid+'.jpg'),quality=80,optimize=True)
+                  return sid,'ok'
+              except Exception as e:return sid,str(e)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+              result=dict(pool.map(grab,tasks.items()))
+          (root/'report.json').write_text(json.dumps(result,ensure_ascii=False),encoding='utf-8')
+          print('Thumbnail count:',sum(v=='ok' for v in result.values()),'of',len(result))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit-thumbnails
+          path: audit-thumbnails/
+          retention-days: 7
+          if-no-files-found: error
