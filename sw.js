@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261129-tetopt-december-31cf02c5f1";
+const SHELL_VERSION="20261129-archive-request-32c197f5b4";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261129-tetopt-december-31cf02c5f1",
+    "url": "index.html?release=20261129-archive-request-32c197f5b4",
     "key": "index.html",
-    "sha256": "de7c71d75931d90fcee51551b8571f7432e5d7c4eeac4fbe22f31e022c883f81"
+    "sha256": "83e4f7a55f0aa3f85423f71608905e84fc31825c2cea81d21b3acb582a5dbb06"
   },
   {
-    "url": "storefront.css?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "storefront.css?v=20261129-archive-request-32c197f5b4",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "media-policy.js?v=20261129-archive-request-32c197f5b4",
     "sha256": "a1e20ccc4317eac8b3513d59729dad499f2f4b04f6c829d2c2aa4f49e6a67a21"
   },
   {
-    "url": "variants.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "variants.js?v=20261129-archive-request-32c197f5b4",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261129-tetopt-december-31cf02c5f1",
-    "sha256": "5e260f4fabf8455acf2d5d65d2b9a1db7639e4e8f4e8efa10c12e1e83bd0a168"
+    "url": "app.js?v=20261129-archive-request-32c197f5b4",
+    "sha256": "16011a31a7d089fea0e2b0249d8bbb260738f7c71d914298b941b5e50a25d980"
   },
   {
-    "url": "search-fallback.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "search-fallback.js?v=20261129-archive-request-32c197f5b4",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "cart-feedback.js?v=20261129-archive-request-32c197f5b4",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
