@@ -1,0 +1,40 @@
+name: Export read-only catalog audit snapshot
+on:
+  push:
+    branches: [december-2026-novelties]
+    paths: ['.github/workflows/export-catalog-audit.yml']
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch current published catalog data
+        run: |
+          python - <<'PY'
+          import pathlib,json,urllib.request,concurrent.futures,hashlib
+          root=pathlib.Path('audit-snapshot')
+          sites={'tetopt':('https://gkkm8bm7rn-eng.github.io/tetopt/','cc33508ccf97c68e6e7bd997244651f09fb99318',623,1477),'designer':('https://gkkm8bm7rn-eng.github.io/forma-designer-private/','bd9122dae1060a6511f0b52bcc3884d005627e3d',624,1478)}
+          def get(site,path):
+              base,rev,_,_=sites[site]
+              req=urllib.request.Request(base+path+'?audit='+rev,headers={'Cache-Control':'no-cache','User-Agent':'CatalogAudit/1.0'})
+              with urllib.request.urlopen(req,timeout=30) as r: b=r.read()
+              p=root/site/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b)
+              return b
+          tasks=[]
+          for site,(base,rev,m,v) in sites.items():
+              j=json.loads(get(site,'data/catalog-index.json'))
+              assert j['stats']['models']==m and j['stats']['variants']==v,(site,j['stats'])
+              paths={'data/category-assignments.json','app.js',*[ 'data/'+p['detailShard'] for p in j['products'] ]}
+              tasks.extend((site,p) for p in sorted(paths))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(lambda x:get(*x),tasks))
+          print('Collected both current catalog indexes, all detail shards, category assignments and storefront code')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-audit-snapshot
+          path: audit-snapshot/
+          retention-days: 7
+          if-no-files-found: error
