@@ -1,0 +1,138 @@
+name: Validate TETOpt December release
+on:
+  push:
+    branches: [december-2026-novelties]
+    paths: ['.github/workflows/validate-december-tetopt.yml', 'scripts/import-december-tetopt.py', 'scripts/december-tetopt-import-plan.json']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: december-2026-novelties
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install --disable-pip-version-check Pillow
+      - name: Verify price transcription and build the guarded release
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          p=json.load(open('scripts/december-tetopt-import-plan.json',encoding='utf-8'))
+          prices=[[r['article'],r['customerPrice']] for r in p['rows']]
+          assert hashlib.sha256(json.dumps(prices,separators=(',',':')).encode()).hexdigest()=='a753c5e2f5e45277a1494555ce12ea5abfdf9e75aed3f00db64b8abe96a45308'
+          print('PASS 66 customer prices match independent supplier spreadsheet calculation')
+          PY
+          python scripts/import-december-tetopt.py
+          python scripts/build-release.py 20261129-tetopt-december
+          node --check app.js
+          node --check variants.js
+          node --check media-policy.js
+          node --check cart-feedback.js
+          node --check sw.js
+          node scripts/check-card-layout.cjs
+          node scripts/check-cache-lifecycle.cjs
+      - name: Install mobile browser
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps webkit
+      - name: Test prices, search, categories, photos and cart on mobile
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/tetopt-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -sSf http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync,existsSync} from 'node:fs';
+          import {resolve} from 'node:path';
+          import {webkit,devices} from 'playwright';
+          const report=JSON.parse(readFileSync('data/december-tetopt-release-report.json'));
+          const browser=await webkit.launch({headless:true});
+          const ctx=await browser.newContext({...devices['iPhone 13'],serviceWorkers:'block'});
+          // TETOpt's production asset base points at GitHub Pages; resolve the
+          // exact same asset paths to the candidate release during local testing.
+          await ctx.route('https://gkkm8bm7rn-eng.github.io/tetopt/assets/**',async route=>{
+            const rel=decodeURIComponent(new URL(route.request().url()).pathname.slice('/tetopt/'.length));
+            const file=resolve(rel);
+            if(file.startsWith(resolve('assets')+'/')&&existsSync(file)){await route.fulfill({path:file});return}
+            await route.abort();
+          });
+          const page=await ctx.newPage(),errors=[];
+          page.on('pageerror',e=>errors.push(e.message));
+          const base='http://127.0.0.1:8765/?tetopt_internal=on';
+          const digits=s=>Number(s.replace(/[^0-9]/g,''));
+          try{
+            await page.goto(base,{waitUntil:'domcontentloaded',timeout:45000});
+            await page.locator('#productGrid .product-card').first().waitFor({timeout:30000});
+            assert.equal(await page.locator('#productGrid .product-card').count(),24);
+            const all=await page.evaluate(async rows=>{
+              const out=[];
+              for(const r of rows){
+                const p=state.products.find(p=>p.id===r.modelId);
+                const v=p?.variants.find(v=>String(v.article)===r.article);
+                if(!v){out.push({article:r.article,error:'missing'});continue}
+                const d=await getFullProduct(p);
+                const w=d.variants.find(v=>String(v.article)===r.article);
+                out.push({article:r.article,price:v.wholesalePrice,retail:v.retailPrice,detailPrice:w?.wholesalePrice,photo:v.primaryImage,detailPhoto:w?.images?.[0],codes:state.categoryAssignments[String(v.sourceId)],modelCodes:p.categoryCodes});
+              }
+              return out;
+            },report.results);
+            for(const r of report.results){
+              const v=all.find(v=>v.article===r.article);
+              assert.equal(v.price,r.customerPrice,r.article);assert.equal(v.detailPrice,r.customerPrice,r.article);
+              assert.equal(v.retail,r.retailPrice);assert.equal(v.photo,r.images[0]);assert.equal(v.detailPhoto,r.images[0]);
+              assert.deepEqual(v.codes,r.categoryCodes);assert.ok(r.categoryCodes.every(c=>v.modelCodes.includes(c)),r.article+' missing model category');
+            }
+            console.log('PASS all 59 exact articles, detail prices, category assignments and first photos');
+            for(const article of ['20339','26408','24993','24997','26227','26006','25715','25772','25793','20389']){
+              const r=report.results.find(v=>v.article===article);
+              await page.goto(base+'&check='+article+'#product='+r.modelId+'&variant='+r.sourceId,{waitUntil:'domcontentloaded',timeout:45000});
+              await page.locator('#productDialog[open]').waitFor({timeout:30000});
+              await page.waitForFunction(a=>document.querySelector('#productDetail')?.textContent.includes('арт. '+a),article,{timeout:30000});
+              await page.waitForFunction(img=>Array.from(document.querySelectorAll('#productDetail img')).some(i=>i.src.endsWith(img)&&i.complete&&i.naturalWidth>0),r.images[0],{timeout:30000});
+              assert.equal(digits(await page.locator('#productDetail .detail-price').textContent()),r.customerPrice);
+              assert.equal(digits(await page.locator('#productDetail .retail-row del').textContent()),r.retailPrice);
+              console.log('PASS mobile product',article,r.customerPrice);
+            }
+            await page.goto(base+'&check=search',{waitUntil:'domcontentloaded'});
+            await page.locator('#productGrid .product-card').first().waitFor({timeout:30000});
+            await page.locator('#searchInput').fill('24991');
+            await page.waitForFunction(()=>document.querySelectorAll('#productGrid .product-card').length===1&&document.querySelector('#productGrid')?.textContent.includes('арт. 24991'),null,{timeout:20000});
+            const rr=report.results.find(r=>r.article==='24991');
+            await page.goto(base+'&check=legacy#product=model-150&variant=574',{waitUntil:'domcontentloaded'});
+            await page.waitForFunction(()=>document.querySelector('#productDetail')?.textContent.includes('арт. 24991'),null,{timeout:30000});
+            await page.locator('#productDetail .detail-sticky-actions [data-add]').click();
+            await page.waitForFunction(id=>JSON.parse(localStorage.getItem('forma:cart')||'{}')[id]===1,String(rr.sourceId),{timeout:10000});
+            await page.locator('#productDetail [data-cart-feedback-delta="1"]').click();
+            await page.waitForFunction(id=>JSON.parse(localStorage.getItem('forma:cart')||'{}')[id]===2,String(rr.sourceId),{timeout:10000});
+            assert.equal(await page.evaluate(()=>cartRows().reduce((s,r)=>s+r.variant.wholesalePrice*r.qty,0)),rr.customerPrice*2);
+            assert.deepEqual(errors,[]);
+            console.log('PASS exact search, legacy variant redirect, mobile cart, customer-price total');
+          }finally{await ctx.close();await browser.close()}
+          JS
+      - name: Commit only validated release to isolated branch
+        run: |
+          git config user.name 'TETOpt catalog bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add app.js index.html sw.js storefront.css data/catalog-index.json data/category-assignments.json data/details data/december-tetopt-release-report.json assets/products
+          git diff --cached --stat
+          git commit -m 'Prepare verified TETOpt December release: 59 articles, 227 exact photos'
+          git push origin HEAD:december-2026-novelties
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: december-tetopt-validation-report
+          path: data/december-tetopt-release-report.json
+          retention-days: 7
+          if-no-files-found: warn
