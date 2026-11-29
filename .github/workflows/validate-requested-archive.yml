@@ -1,0 +1,150 @@
+name: Validate requested product archive
+on:
+  push:
+    branches: [archive-request-20261129]
+    paths: ['.github/workflows/validate-requested-archive.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: archive-request-20261129
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Archive exactly nine approved models; verify reversible data
+        run: |
+          python - <<'PY'
+          import json, pathlib, os, copy, subprocess
+          D=pathlib.Path('data')
+          def read(p): return json.loads(p.read_text(encoding='utf-8'))
+          def write(p,v):
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(v,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+          targets={'model-458':{1639},'model-288':{1289},'model-287':{1288},'model-591':{1967},'model-449':{1630},'model-382':{1532,1533},'model-383':{1534},'model-384':{1537},'model-385':{1540}}
+          ids=set().union(*targets.values())
+          assert len(targets)==9 and len(ids)==10
+          repo=os.environ['GITHUB_REPOSITORY']
+          before=read(D/'catalog-index.json')
+          expected={'gkkm8bm7rn-eng/tetopt':(623,1477,'cc33508ccf97c68e6e7bd997244651f09fb99318'),'gkkm8bm7rn-eng/forma-designer-private':(624,1478,'bd9122dae1060a6511f0b52bcc3884d005627e3d')}[repo]
+          assert (before['stats']['models'],before['stats']['variants'])==expected[:2]
+          assert subprocess.check_output(['git','merge-base','HEAD',expected[2]],text=True).strip()==expected[2]
+          index=copy.deepcopy(before); assignments=read(D/'category-assignments.json'); oldassign=copy.deepcopy(assignments)
+          metadata=read(D/'supplier-metadata-2026-12-01.json')
+          records=[]; shards={}; original_shards={}
+          for position,p in enumerate(before['products']):
+              mid=p['id']
+              if mid not in targets:continue
+              assert {int(v['sourceId']) for v in p['variants']}==targets[mid],(mid,p)
+              path=D/p['detailShard']
+              if path not in shards:
+                  shards[path]=read(path); original_shards[path]=copy.deepcopy(shards[path])
+              d=shards[path]['products'].pop(mid)
+              assert {int(v['sourceId']) for v in d['variants']}==targets[mid]
+              cats={str(s):assignments['assignments'].pop(str(s)) for s in sorted(targets[mid]) if str(s) in assignments['assignments']}
+              photos=sorted({x for v in d['variants'] for x in [v.get('primaryImage'),*(v.get('images') or [])] if x})
+              local=[x for x in photos if x.startswith('assets/')]
+              for x in local: assert pathlib.Path(x).is_file(),(mid,x)
+              records.append({'modelId':mid,'sourceIds':sorted(targets[mid]),'articles':[v['article'] for v in p['variants'] if v.get('article')],'originalIndexPosition':position,'originDetailsPath':str(path),'indexProduct':p,'detailProduct':d,'categoryAssignments':cats,'supplierMetadata':{str(s):metadata['variants'][str(s)] for s in sorted(targets[mid]) if str(s) in metadata['variants']},'photoPaths':photos})
+          assert len(records)==9
+          assert {r['modelId'] for r in records}==set(targets)
+          index['products']=[p for p in index['products'] if p['id'] not in targets]
+          index['stats']['models']=len(index['products'])
+          index['stats']['variants']=sum(len(p['variants']) for p in index['products'])
+          assert (index['stats']['models'],index['stats']['variants'])==(expected[0]-9,expected[1]-10)
+          assert index['products']==[p for p in before['products'] if p['id'] not in targets]
+          assert assignments['assignments']=={k:v for k,v in oldassign['assignments'].items() if int(k) not in ids}
+          for path,shard in shards.items():
+              assert shard['products']=={k:v for k,v in original_shards[path]['products'].items() if k not in targets}
+              write(path,shard)
+          archive={'schemaVersion':1,'status':'archived','archivedOn':'2026-11-29','reason':'По прямому запросу владельца: архивировать девять указанных моделей, включая оба цвета Dragon1. Сохранить исходные записи, категории и фотографии. Не восстанавливать автоматически при новых прайсах.','originRepository':repo,'originCommit':expected[2],'originIndexPath':'data/catalog-index.json','models':9,'variants':10,'records':records,'photoStorage':'Все исходные файлы фотографий остаются на прежних путях; исторические прайсы и отчёты сохранены без изменений.'}
+          write(D/'archive/2026-11-29-requested-products.json',archive)
+          write(D/'catalog-index.json',index)
+          write(D/'category-assignments.json',assignments)
+          # Clean only references to explicitly archived entries, including shared cart URLs.
+          app=pathlib.Path('app.js');js=app.read_text(encoding='utf-8')
+          anchor='restoreSharedState();migrateDecemberCartAliases();'
+          assert js.count(anchor)==1
+          cleanup='function clearArchivedNovemberReferences(){const ids=new Set('+json.dumps([str(i) for i in sorted(ids)])+'),models=new Set('+json.dumps(sorted(targets))+');let dirty=false;for(const id of ids){if(Object.prototype.hasOwnProperty.call(state.cart,id)){delete state.cart[id];dirty=true}}if(dirty)storage.write("forma:cart",state.cart);for(const field of ["favorites","recent"]){const next=state[field].filter(id=>!models.has(id));if(next.length!==state[field].length){state[field]=next;storage.write("forma:"+field,next)}}}\n'
+          assert js.count('async function init(){')==1
+          js=js.replace('async function init(){',cleanup+'async function init(){').replace(anchor,anchor+'clearArchivedNovemberReferences();')
+          app.write_text(js,encoding='utf-8')
+          # Verify round trip from the saved archive, not just memory.
+          saved=read(D/'archive/2026-11-29-requested-products.json')
+          restored=copy.deepcopy(read(D/'catalog-index.json'))
+          for r in sorted(saved['records'],key=lambda x:x['originalIndexPosition']):
+              restored['products'].insert(r['originalIndexPosition'],r['indexProduct'])
+          restored['stats']=before['stats']
+          assert restored==before
+          for path,old in original_shards.items():
+              s=read(path)
+              for r in saved['records']:
+                  if r['originDetailsPath']==str(path):s['products'][r['modelId']]=r['detailProduct']
+              assert s==old
+          restoredcats=read(D/'category-assignments.json')
+          for r in saved['records']:restoredcats['assignments'].update(r['categoryAssignments'])
+          assert restoredcats==oldassign
+          print('PASS 9 archived models / 10 variants; exact round-trip restoration of original index, details and categories; other records unchanged; all local image files retained')
+          print('Active catalog:',index['stats'])
+          PY
+          python scripts/build-release.py 20261129-archive-request
+          node --check app.js
+          node --check sw.js
+          node scripts/check-cache-lifecycle.cjs
+          if test -f scripts/check-card-layout.cjs; then node scripts/check-card-layout.cjs; fi
+      - name: Browser verification of archived search and cart
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps webkit
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/archive-http.log 2>&1 &
+          server=$!
+          trap 'kill $server || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {webkit,devices} from 'playwright';
+          import {readFileSync} from 'node:fs';
+          const a=JSON.parse(readFileSync('data/archive/2026-11-29-requested-products.json'));
+          const b=await webkit.launch();
+          const c=await b.newContext({...devices['iPhone 13'],serviceWorkers:'block'});
+          const p=await c.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
+          try {
+            const base='http://127.0.0.1:8765/?tetopt_internal=on';
+            await p.goto(base,{waitUntil:'domcontentloaded'});
+            await p.locator('#productGrid .product-card').first().waitFor({timeout:30000});
+            const data=await p.evaluate(()=>state.products.map(p=>({id:p.id,ids:p.variants.map(v=>v.sourceId)})));
+            const mids=new Set(a.records.map(r=>r.modelId)),ids=new Set(a.records.flatMap(r=>r.sourceIds));
+            assert.ok(data.length>600);
+            assert.ok(data.every(p=>!mids.has(p.id)&&p.ids.every(id=>!ids.has(id))));
+            await p.locator('#searchInput').fill('ложка для обуви');
+            await p.waitForFunction(()=>state.search==='ложка для обуви');
+            assert.ok(await p.evaluate(()=>state.filtered.every(p=>!p.variants.some(v=>[1532,1533,1534,1537,1540].includes(v.sourceId)))));
+            await p.evaluate(()=>{localStorage.setItem('forma:cart',JSON.stringify({'1532':2,'1639':1,'20000':1}));localStorage.setItem('forma:favorites',JSON.stringify(['model-458','model-dec-20339']));});
+            await p.goto(base+'&check=cart#view=cart&cart=1532.2~1639.1~20000.1',{waitUntil:'domcontentloaded'});
+            await p.waitForFunction(()=>state.products.length>600);
+            assert.deepEqual(await p.evaluate(()=>state.cart),{'20000':1});
+            assert.deepEqual(await p.evaluate(()=>state.favorites),['model-dec-20339']);
+            assert.equal(await p.evaluate(()=>cartRows().length),1);
+            await p.goto(base+'&check=other#product=model-dec-20339&variant=20000',{waitUntil:'domcontentloaded'});
+            await p.locator('#productDialog[open]').waitFor({timeout:30000});
+            await p.waitForFunction(()=>document.querySelector('#productDetail')?.textContent.includes('20339'),null,{timeout:30000});
+            assert.deepEqual(errors,[]);
+            console.log('PASS archived models absent from active data and search; archived cart/favorite references cleared; unrelated item and cart retained');
+          } finally {await c.close();await b.close()}
+          JS
+      - name: Commit only validated changes
+        run: |
+          git config user.name 'Catalog archive bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add app.js index.html sw.js storefront.css data/catalog-index.json data/category-assignments.json data/details data/archive/2026-11-29-requested-products.json
+          git diff --cached --stat
+          git commit -m 'Archive nine requested product models with full restoration data and preserved photos'
+          git push origin HEAD:archive-request-20261129
