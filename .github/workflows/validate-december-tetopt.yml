@@ -108,8 +108,11 @@ jobs:
             await page.goto(base+'&check=search',{waitUntil:'domcontentloaded'});
             await page.locator('#productGrid .product-card').first().waitFor({timeout:30000});
             await page.locator('#searchInput').fill('24991');
-            await page.waitForFunction(()=>document.querySelectorAll('#productGrid .product-card').length===1&&document.querySelector('#productGrid')?.textContent.includes('арт. 24991'),null,{timeout:20000});
             const rr=report.results.find(r=>r.article==='24991');
+            await page.waitForFunction(sid=>document.querySelectorAll('#productGrid .product-card').length===1&&document.querySelector('#productGrid .product-card [data-add]')?.dataset.source===String(sid),rr.sourceId,{timeout:20000});
+            assert.equal(digits(await page.locator('#productGrid .product-price').textContent()),rr.customerPrice);
+            await page.locator('#productGrid .product-image-stage').first().click();
+            await page.waitForFunction(()=>document.querySelector('#productDetail')?.textContent.includes('арт. 24991'),null,{timeout:30000});
             await page.goto(base+'&check=legacy#product=model-150&variant=574',{waitUntil:'domcontentloaded'});
             await page.waitForFunction(()=>document.querySelector('#productDetail')?.textContent.includes('арт. 24991'),null,{timeout:30000});
             await page.locator('#productDetail .detail-sticky-actions [data-add]').click();
