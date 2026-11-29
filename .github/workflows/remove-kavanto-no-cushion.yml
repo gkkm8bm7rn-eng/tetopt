@@ -1,0 +1,75 @@
+name: Remove specifically requested Kavanto no cushion
+on:
+  push:
+    branches: [archive-request-20261129]
+    paths: ['.github/workflows/remove-kavanto-no-cushion.yml']
+permissions:
+  contents: write
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: archive-request-20261129
+      - name: Remove only model-328 from the active release without archiving
+        run: |
+          python - <<'PY'
+          import json, pathlib, os, copy, re
+          D=pathlib.Path('data')
+          def read(p):return json.loads(p.read_text(encoding='utf-8'))
+          def write(p,j):p.write_text(json.dumps(j,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+          p=D/'catalog-index.json';j=read(p);old=copy.deepcopy(j)
+          expected={'gkkm8bm7rn-eng/tetopt':(614,1467),'gkkm8bm7rn-eng/forma-designer-private':(615,1468)}[os.environ['GITHUB_REPOSITORY']]
+          assert (j['stats']['models'],j['stats']['variants'])==expected
+          found=[x for x in j['products'] if x['id']=='model-328']
+          assert len(found)==1 and len(found[0]['variants'])==1 and found[0]['variants'][0]['sourceId']==1436 and 'без подушки' in found[0]['variants'][0]['specs']
+          assert found[0]['detailShard']=='details/011.json'
+          j['products']=[x for x in j['products'] if x['id']!='model-328']
+          j['stats']['models']-=1;j['stats']['variants']-=1
+          assert len(j['products'])==j['stats']['models'] and sum(len(x['variants']) for x in j['products'])==j['stats']['variants']
+          assert all(x==next(q for q in old['products'] if q['id']==x['id']) for x in j['products'])
+          assert any(x['id']=='model-329' and x['variants'][0]['article']=='21269' for x in j['products'])
+          assert any(x['id']=='model-332' and x['variants'][0]['article']=='10861' for x in j['products'])
+          write(p,j)
+          path=D/'details/011.json';detail=read(path);before=copy.deepcopy(detail)
+          assert detail['products']['model-328']['variants'][0]['sourceId']==1436
+          removed=detail['products'].pop('model-328')
+          assert detail['products']=={k:v for k,v in before['products'].items() if k!='model-328'}
+          write(path,detail)
+          cat=D/'category-assignments.json';c=read(cat);assert '1436' in c['assignments'];del c['assignments']['1436'];write(cat,c)
+          # Check all current detail shards and archives before deleting private-to-this-item assets.
+          others=[D/'catalog-index.json',*sorted((D/'details').glob('*.json')),*sorted((D/'archive').glob('*.json'))]
+          for x in others:
+              s=x.read_text(encoding='utf-8')
+              assert 'assets/products/1436/' not in s,(x,'shared photo path')
+          assets=pathlib.Path('assets/products/1436')
+          expected_files={v for v in removed['variants'][0]['images']}
+          assert {str(x) for x in assets.iterdir() if x.is_file()}==expected_files
+          for x in assets.iterdir():x.unlink()
+          assets.rmdir()
+          # The archived items remain archived; the deleted item is not inserted into any archive.
+          a=read(D/'archive/2026-11-29-requested-products.json');assert a['models']==9 and a['variants']==10 and all(1436 not in r['sourceIds'] for r in a['records'])
+          app=pathlib.Path('app.js');js=app.read_text(encoding='utf-8')
+          anchor='function clearArchivedNovemberReferences(){const ids=new Set(['
+          assert js.count(anchor)==1
+          js=js.replace(anchor,anchor+'"1436", ')
+          anchor2='),models=new Set(["model-287"'
+          assert js.count(anchor2)==1
+          js=js.replace(anchor2,'),models=new Set(["model-328", "model-287"')
+          app.write_text(js,encoding='utf-8')
+          print('PASS: removed exactly model-328/sourceId 1436 and its four unshared image files; no archive record; model-329 and model-332 unchanged; previous nine archived models intact')
+          print(j['stats'])
+          PY
+          python scripts/build-release.py 20261129-archive-delete-kavanto
+          node --check app.js
+          node --check sw.js
+          node scripts/check-cache-lifecycle.cjs
+          if test -f scripts/check-card-layout.cjs; then node scripts/check-card-layout.cjs; fi
+          git config user.name 'Catalog release bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add -A -- app.js index.html sw.js storefront.css data/catalog-index.json data/category-assignments.json data/details/011.json assets/products/1436
+          git diff --cached --stat
+          git commit -m 'Delete Kavanto chair without cushion from catalog and remove unshared media; no archive'
+          git push origin HEAD:archive-request-20261129
