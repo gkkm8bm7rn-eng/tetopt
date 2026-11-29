@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261129-tetopt-december-31cf02c5f1";
+const SHELL_VERSION="20261129-archive-delete-kavanto-f2c775ca02";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261129-tetopt-december-31cf02c5f1",
+    "url": "index.html?release=20261129-archive-delete-kavanto-f2c775ca02",
     "key": "index.html",
-    "sha256": "de7c71d75931d90fcee51551b8571f7432e5d7c4eeac4fbe22f31e022c883f81"
+    "sha256": "8de3e654ed3ac8814ef04678ef36d75801e7dcbe5513edfbc6cab6cd92159f35"
   },
   {
-    "url": "storefront.css?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "storefront.css?v=20261129-archive-delete-kavanto-f2c775ca02",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "media-policy.js?v=20261129-archive-delete-kavanto-f2c775ca02",
     "sha256": "a1e20ccc4317eac8b3513d59729dad499f2f4b04f6c829d2c2aa4f49e6a67a21"
   },
   {
-    "url": "variants.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "variants.js?v=20261129-archive-delete-kavanto-f2c775ca02",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261129-tetopt-december-31cf02c5f1",
-    "sha256": "5e260f4fabf8455acf2d5d65d2b9a1db7639e4e8f4e8efa10c12e1e83bd0a168"
+    "url": "app.js?v=20261129-archive-delete-kavanto-f2c775ca02",
+    "sha256": "485c91cea9247b21c00cce5ffc5270f57e7dc52e58eb65e61485e50c44f58e02"
   },
   {
-    "url": "search-fallback.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "search-fallback.js?v=20261129-archive-delete-kavanto-f2c775ca02",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261129-tetopt-december-31cf02c5f1",
+    "url": "cart-feedback.js?v=20261129-archive-delete-kavanto-f2c775ca02",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
