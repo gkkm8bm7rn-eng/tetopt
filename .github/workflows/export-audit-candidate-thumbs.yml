@@ -1,0 +1,39 @@
+name: Export candidate comparison thumbnails
+on:
+  push:
+    branches: [december-2026-novelties]
+    paths: ['.github/workflows/export-audit-candidate-thumbs.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: pip install --disable-pip-version-check Pillow
+      - run: |
+          python - <<'PY'
+          import pathlib,json,urllib.request,concurrent.futures,io
+          from PIL import Image,ImageOps
+          base='https://gkkm8bm7rn-eng.github.io/tetopt/'
+          ids={1021,1020,1150,1151,1152,1177,1176,1537,1540,294,295,296}
+          def get(url):
+              with urllib.request.urlopen(url,timeout=20) as r:return r.read(12*1024*1024)
+          d=json.loads(get(base+'data/catalog-index.json?audit=cc33508ccf97c68e6e7bd997244651f09fb99318'))
+          assert d['stats']['variants']==1477
+          root=pathlib.Path('candidate-thumbs');root.mkdir()
+          tasks=[v for p in d['products'] for v in p['variants'] if v['sourceId'] in ids]
+          assert len(tasks)==len(ids)
+          def fetch(v):
+              u=v['primaryImage'];u=u if u.startswith('https://') else base+u
+              with Image.open(io.BytesIO(get(u))) as i:
+                  im=ImageOps.exif_transpose(i).convert('RGB');im.thumbnail((340,340));im.save(root/(str(v['sourceId'])+'.jpg'),quality=80,optimize=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:list(pool.map(fetch,tasks))
+          assert len(list(root.glob('*.jpg')))==len(ids)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit-candidate-thumbnails
+          path: candidate-thumbs/
+          retention-days: 7
+          if-no-files-found: error
