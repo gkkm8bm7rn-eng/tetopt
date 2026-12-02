@@ -26,7 +26,8 @@
             "assets/products/276/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 277,
@@ -47,7 +48,8 @@
             "assets/products/277/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -122,7 +124,8 @@
             }
           },
           "article": "14319",
-          "supplierName": "Кресло Бремо/Bremo (мод. 708)"
+          "supplierName": "Кресло Бремо/Bremo (мод. 708)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -154,7 +157,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20606",
-          "supplierName": "Стол обеденный раздвижной Алигери/Aligery"
+          "supplierName": "Стол обеденный раздвижной Алигери/Aligery",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -191,7 +195,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "8b90c613f1c6f01307d068a24831f407f0987628",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 839,
@@ -225,7 +230,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "9cbdb0c6faee240701de79f05e1f14315b4163a7",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 840,
@@ -259,7 +265,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "b73e009732ee61a221df44f961d1075c605ae5d7",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 841,
@@ -293,7 +300,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "8e26e327019ef202ac93961a76d9850729280aa6",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 842,
@@ -316,7 +324,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25841",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 843,
@@ -346,7 +355,8 @@
             }
           },
           "article": "25842",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 844,
@@ -375,7 +385,8 @@
             }
           },
           "article": "25843",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1837,
@@ -442,7 +453,8 @@
             }
           },
           "article": "25015",
-          "supplierName": "Стол кофейный/подставка Остерия/Osteria"
+          "supplierName": "Стол кофейный/подставка Остерия/Osteria",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -472,7 +484,8 @@
             "assets/products/490/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 493,
@@ -520,7 +533,8 @@
             "assets/products/491/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 492,
@@ -547,7 +561,8 @@
               "label": "серый",
               "hex": "#8b8b86"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 494,
@@ -574,7 +589,8 @@
               "label": "оливковый",
               "hex": "#7c8060"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 495,
@@ -589,18 +605,17 @@
           "primaryImageSourceId": 495,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
-            "assets/products/495/01.webp",
-            "assets/products/495/02.webp",
-            "assets/products/495/03.webp"
+            "assets/products/495/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 1,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
               "label": "коричневый",
               "hex": "#76533e"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -667,7 +682,8 @@
             }
           },
           "article": "25982",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 300,
@@ -768,7 +784,8 @@
             }
           },
           "article": "25983",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 303,
@@ -853,7 +870,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25406",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25406",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -885,7 +903,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "15856",
-          "supplierName": "Стол обеденный раздвижной Катерина/Caterina"
+          "supplierName": "Стол обеденный раздвижной Катерина/Caterina",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1725,
@@ -912,7 +931,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14122",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "14122",
-          "supplierName": "Стол обеденный раздвижной Катерина/Caterina"
+          "supplierName": "Стол обеденный раздвижной Катерина/Caterina",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1726,
@@ -939,7 +959,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=21217",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "21217",
-          "supplierName": "Стол обеденный раздвижной Катерина/Caterina"
+          "supplierName": "Стол обеденный раздвижной Катерина/Caterina",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -977,7 +998,8 @@
             }
           },
           "article": "25090",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 846,
@@ -1006,7 +1028,8 @@
             }
           },
           "article": "25093",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 847,
@@ -1029,7 +1052,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25094",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 852,
@@ -1057,7 +1081,8 @@
             }
           },
           "article": "26118",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1838,
@@ -1086,7 +1111,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25913",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25913",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1839,
@@ -1115,7 +1141,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25914",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25914",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1840,
@@ -1135,16 +1162,16 @@
             "assets/products/1840/oct-02.webp",
             "assets/products/1840/oct-03.webp",
             "assets/products/1840/oct-04.webp",
-            "assets/products/1840/oct-05.webp",
-            "assets/products/1840/oct-06.webp"
+            "assets/products/1840/oct-05.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25966,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25966",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25966",
-          "supplierName": "Диван Эрго/Ergo"
+          "supplierName": "Диван Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1174,7 +1201,8 @@
             "assets/products/502/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 510,
@@ -1192,16 +1220,13 @@
             "assets/products/510/00-main.webp",
             "assets/products/510/02.webp",
             "assets/products/510/01.webp",
-            "assets/products/510/03.webp",
-            "assets/products/517/00-main.webp",
-            "assets/products/517/02.webp",
-            "assets/products/517/01.webp",
-            "assets/products/517/03.webp"
+            "assets/products/510/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24806",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 503,
@@ -1228,7 +1253,8 @@
               "label": "серый",
               "hex": "#8b8b86"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 504,
@@ -1284,7 +1310,8 @@
               "label": "синий",
               "hex": "#51657a"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 507,
@@ -1302,16 +1329,13 @@
             "assets/products/507/00-main.webp",
             "assets/products/507/02.webp",
             "assets/products/507/01.webp",
-            "assets/products/507/03.webp",
-            "assets/products/514/00-main.webp",
-            "assets/products/514/02.webp",
-            "assets/products/514/01.webp",
-            "assets/products/514/03.webp"
+            "assets/products/507/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24803",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 506,
@@ -1340,7 +1364,8 @@
             }
           },
           "article": "24297",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 508,
@@ -1358,16 +1383,13 @@
             "assets/products/508/00-main.webp",
             "assets/products/508/02.webp",
             "assets/products/508/01.webp",
-            "assets/products/508/03.webp",
-            "assets/products/515/00-main.webp",
-            "assets/products/515/02.webp",
-            "assets/products/515/01.webp",
-            "assets/products/515/03.webp"
+            "assets/products/508/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24804",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 512,
@@ -1385,16 +1407,13 @@
             "assets/products/512/00-main.webp",
             "assets/products/512/02.webp",
             "assets/products/512/01.webp",
-            "assets/products/512/03.webp",
-            "assets/products/520/00-main.webp",
-            "assets/products/520/02.webp",
-            "assets/products/520/01.webp",
-            "assets/products/520/03.webp"
+            "assets/products/512/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24843",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 513,
@@ -1412,16 +1431,13 @@
             "assets/products/513/00-main.webp",
             "assets/products/513/02.webp",
             "assets/products/513/01.webp",
-            "assets/products/513/03.webp",
-            "assets/products/519/00-main.webp",
-            "assets/products/519/02.webp",
-            "assets/products/519/01.webp",
-            "assets/products/519/03.webp"
+            "assets/products/513/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24844",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 509,
@@ -1439,16 +1455,13 @@
             "assets/products/509/00-main.webp",
             "assets/products/509/03.webp",
             "assets/products/509/01.webp",
-            "assets/products/509/02.webp",
-            "assets/products/516/00-main.webp",
-            "assets/products/516/03.webp",
-            "assets/products/516/01.webp",
-            "assets/products/516/02.webp"
+            "assets/products/509/02.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24805",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 511,
@@ -1466,20 +1479,13 @@
             "assets/products/511/00-main.webp",
             "assets/products/511/02.webp",
             "assets/products/511/03.webp",
-            "assets/products/511/01.webp",
-            "assets/products/518/00-main.webp",
-            "assets/products/518/02.webp",
-            "assets/products/518/03.webp",
-            "assets/products/518/01.webp",
-            "assets/products/522/00-main.webp",
-            "assets/products/522/02.webp",
-            "assets/products/522/03.webp",
-            "assets/products/522/01.webp"
+            "assets/products/511/01.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24807",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1514,7 +1520,8 @@
             }
           },
           "article": "25707",
-          "supplierName": "Кресло Монклер/Moncler"
+          "supplierName": "Кресло Монклер/Moncler",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 308,
@@ -1542,7 +1549,8 @@
             }
           },
           "article": "25708",
-          "supplierName": "Кресло Монклер/Moncler"
+          "supplierName": "Кресло Монклер/Moncler",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 309,
@@ -1571,7 +1579,8 @@
             }
           },
           "article": "25806",
-          "supplierName": "Кресло Монклер/Moncler"
+          "supplierName": "Кресло Монклер/Moncler",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1789,
@@ -1589,18 +1598,17 @@
             "assets/products/1789/oct-00-main.webp",
             "assets/products/1789/oct-01.webp",
             "assets/products/1789/oct-02.webp",
-            "assets/products/1789/oct-03.webp",
             "assets/products/1789/oct-04.webp",
-            "assets/products/1789/oct-05.webp",
             "assets/products/1789/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25805,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25805",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25805",
-          "supplierName": "Кресло Монклер/Moncler"
+          "supplierName": "Кресло Монклер/Moncler",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1794,
@@ -1629,7 +1637,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26153",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26153",
-          "supplierName": "Кресло Монклер/Moncler"
+          "supplierName": "Кресло Монклер/Moncler",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1795,
@@ -1658,7 +1667,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26154",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26154",
-          "supplierName": "Кресло Монклер/Moncler"
+          "supplierName": "Кресло Монклер/Moncler",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1689,7 +1699,8 @@
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "article": "13067",
-          "supplierName": "Стол обеденный Синди Некст/Cindy Next (мод.70-80 MDF)"
+          "supplierName": "Стол обеденный Синди Некст/Cindy Next (мод.70-80 MDF)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1728,
@@ -1714,7 +1725,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=15854",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "15854",
-          "supplierName": "Стол обеденный Синди Некст/Cindy Next (мод.70-80 MDF)"
+          "supplierName": "Стол обеденный Синди Некст/Cindy Next (мод.70-80 MDF)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1746,7 +1758,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "12828",
-          "supplierName": "Диван Ретро/Retro (мод.CD5021)"
+          "supplierName": "Диван Ретро/Retro (мод.CD5021)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1784,7 +1797,8 @@
             }
           },
           "article": "8301",
-          "supplierName": "Столик кофейный Андреа/Andrea"
+          "supplierName": "Столик кофейный Андреа/Andrea",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1305,
@@ -1813,7 +1827,8 @@
             }
           },
           "article": "10171",
-          "supplierName": "Столик кофейный Андреа/Andrea"
+          "supplierName": "Столик кофейный Андреа/Andrea",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1877,13 +1892,9 @@
             "assets/products/543/00-main.webp",
             "assets/products/543/02.webp",
             "assets/products/543/03.webp",
-            "assets/products/543/01.webp",
-            "assets/products/545/00-main.webp",
-            "assets/products/545/02.webp",
-            "assets/products/545/03.webp",
-            "assets/products/545/01.webp"
+            "assets/products/543/01.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -1896,7 +1907,8 @@
             }
           },
           "article": "25681",
-          "supplierName": "Стул обеденный Белси/Belsay"
+          "supplierName": "Стул обеденный Белси/Belsay",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2040,7 +2052,8 @@
             }
           },
           "article": "25692",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 316,
@@ -2069,7 +2082,8 @@
             }
           },
           "article": "25919",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 317,
@@ -2120,7 +2134,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25213",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25213",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1791,
@@ -2149,7 +2164,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25988",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25988",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2181,7 +2197,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20650",
-          "supplierName": "Стол обеденный раздвижной Диамант/Diamante"
+          "supplierName": "Стол обеденный раздвижной Диамант/Diamante",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1743,
@@ -2208,7 +2225,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26349",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26349",
-          "supplierName": "Стол обеденный раздвижной Диамант/Diamante"
+          "supplierName": "Стол обеденный раздвижной Диамант/Diamante",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2240,7 +2258,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25442",
-          "supplierName": "Кресло Релакс/Relax с пуфом"
+          "supplierName": "Кресло Релакс/Relax с пуфом",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 898,
@@ -2306,7 +2325,8 @@
             "view": "category-appropriate-full",
             "gitBlobSha": "4b6c30400382e333dac28dab5731dfc24aad6463",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2336,7 +2356,8 @@
             "assets/products/546/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 550,
@@ -2354,16 +2375,13 @@
             "assets/products/550/00-main.webp",
             "assets/products/550/02.webp",
             "assets/products/550/01.webp",
-            "assets/products/550/03.webp",
-            "assets/products/554/00-main.webp",
-            "assets/products/554/02.webp",
-            "assets/products/554/01.webp",
-            "assets/products/554/03.webp"
+            "assets/products/550/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24788",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 548,
@@ -2409,7 +2427,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24789",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 553,
@@ -2427,16 +2446,13 @@
             "assets/products/553/00-main.webp",
             "assets/products/553/03.webp",
             "assets/products/553/02.webp",
-            "assets/products/553/01.webp",
-            "assets/products/557/00-main.webp",
-            "assets/products/557/03.webp",
-            "assets/products/557/02.webp",
-            "assets/products/557/01.webp"
+            "assets/products/553/01.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24791",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 549,
@@ -2550,7 +2566,8 @@
               "label": "черный",
               "hex": "#171717"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2587,7 +2604,8 @@
             }
           },
           "article": "15186",
-          "supplierName": "Стол обеденный Марс/Mars (мод.T1004)"
+          "supplierName": "Стол обеденный Марс/Mars (мод.T1004)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 52,
@@ -2615,7 +2633,8 @@
             }
           },
           "article": "15187",
-          "supplierName": "Стол обеденный Марс/Mars (мод.T1004)"
+          "supplierName": "Стол обеденный Марс/Mars (мод.T1004)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2647,7 +2666,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "curated-local-cover",
           "article": "25506",
-          "supplierName": "Кресло Рефлекс/Reflex с пуфом"
+          "supplierName": "Кресло Рефлекс/Reflex с пуфом",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1854,
@@ -2665,18 +2685,18 @@
             "assets/products/1854/oct-00-main.webp",
             "assets/products/1854/oct-01.webp",
             "assets/products/1854/oct-02.webp",
-            "assets/products/1854/oct-03.webp",
             "assets/products/1854/oct-04.webp",
             "assets/products/1854/oct-05.webp",
             "assets/products/1854/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25507,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25507",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25507",
-          "supplierName": "Кресло Рефлекс/Reflex с пуфом"
+          "supplierName": "Кресло Рефлекс/Reflex с пуфом",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2706,7 +2726,8 @@
             "assets/products/560/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 561,
@@ -2733,7 +2754,8 @@
               "label": "бежевый",
               "hex": "#cbbb9f"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 563,
@@ -2754,7 +2776,8 @@
             "assets/products/563/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 562,
@@ -2781,7 +2804,8 @@
               "label": "темно-серый",
               "hex": "#565854"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2811,7 +2835,8 @@
             "assets/products/320/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 321,
@@ -2874,7 +2899,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20577",
-          "supplierName": "Стол обеденный раздвижной Стефано/Stefano круглый"
+          "supplierName": "Стол обеденный раздвижной Стефано/Stefano круглый",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1736,
@@ -2901,7 +2927,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14119",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "14119",
-          "supplierName": "Стол обеденный раздвижной Стефано/Stefano круглый"
+          "supplierName": "Стол обеденный раздвижной Стефано/Stefano круглый",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2933,7 +2960,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "curated-local-cover",
           "article": "25118",
-          "supplierName": "Пуф Чарли Люкс/Charli Lux"
+          "supplierName": "Пуф Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 909,
@@ -2956,7 +2984,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25123",
-          "supplierName": "Пуф Чарли Люкс/Charli Lux"
+          "supplierName": "Пуф Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1858,
@@ -2981,7 +3010,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25182",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25182",
-          "supplierName": "Пуф Чарли Люкс/Charli Lux"
+          "supplierName": "Пуф Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1859,
@@ -3006,7 +3036,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25183",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25183",
-          "supplierName": "Пуф Чарли Люкс/Charli Lux"
+          "supplierName": "Пуф Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3031,13 +3062,13 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
           "images": [
             "assets/products/1399/02.webp",
-            "assets/products/1399/03.webp",
             "assets/products/1399/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 2,
           "primaryImageStatus": "verified-manifest",
           "article": "2633",
-          "supplierName": "Стол журнальный со стеклом Беноа/Benoa 5005"
+          "supplierName": "Стол журнальный со стеклом Беноа/Benoa 5005",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1400,
@@ -3060,7 +3091,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "10886",
-          "supplierName": "Стол журнальный со стеклом Беноа/Benoa 5005"
+          "supplierName": "Стол журнальный со стеклом Беноа/Benoa 5005",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3115,7 +3147,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24648",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 572,
@@ -3133,16 +3166,13 @@
             "assets/products/572/00-main.webp",
             "assets/products/572/03.webp",
             "assets/products/572/02.webp",
-            "assets/products/572/01.webp",
-            "assets/products/582/00-main.webp",
-            "assets/products/582/03.webp",
-            "assets/products/582/02.webp",
-            "assets/products/582/01.webp"
+            "assets/products/572/01.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24811",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 565,
@@ -3165,7 +3195,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "21849",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 571,
@@ -3183,16 +3214,13 @@
             "assets/products/571/00-main.webp",
             "assets/products/571/02.webp",
             "assets/products/571/03.webp",
-            "assets/products/571/01.webp",
-            "assets/products/581/00-main.webp",
-            "assets/products/581/02.webp",
-            "assets/products/581/03.webp",
-            "assets/products/581/01.webp"
+            "assets/products/571/01.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24810",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 566,
@@ -3219,7 +3247,8 @@
               "label": "изумрудный",
               "hex": "#356c5b"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 570,
@@ -3237,16 +3266,13 @@
             "assets/products/570/00-main.webp",
             "assets/products/570/03.webp",
             "assets/products/570/02.webp",
-            "assets/products/570/01.webp",
-            "assets/products/580/00-main.webp",
-            "assets/products/580/03.webp",
-            "assets/products/580/02.webp",
-            "assets/products/580/01.webp"
+            "assets/products/570/01.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24809",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 567,
@@ -3291,7 +3317,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24812",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 569,
@@ -3309,16 +3336,13 @@
             "assets/products/569/00-main.webp",
             "assets/products/569/01.webp",
             "assets/products/569/02.webp",
-            "assets/products/569/03.webp",
-            "assets/products/579/00-main.webp",
-            "assets/products/579/01.webp",
-            "assets/products/579/02.webp",
-            "assets/products/579/03.webp"
+            "assets/products/569/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24808",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 578,
@@ -3361,12 +3385,11 @@
           "primaryImageSourceId": 584,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
-            "assets/products/584/01.webp",
-            "assets/products/584/03.webp",
-            "assets/products/584/02.webp"
+            "assets/products/584/01.webp"
           ],
-          "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest"
+          "localImageCount": 1,
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3406,7 +3429,8 @@
               "label": "черный",
               "hex": "#171717"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3425,19 +3449,20 @@
           "specs": "бук, МДФ, 300-350-400х110х78см, коричневый",
           "wholesalePrice": 166120,
           "retailPrice": 224700,
-          "primaryImage": "assets/products/62/01.webp",
+          "primaryImage": "assets/products/62/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 62,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
-            "assets/products/62/01.webp",
             "assets/products/62/03.webp",
+            "assets/products/62/01.webp",
             "assets/products/62/02.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "article": "20567",
-          "supplierName": "Стол обеденный раздвижной Версаль/Versal"
+          "supplierName": "Стол обеденный раздвижной Версаль/Versal",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1740,

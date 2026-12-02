@@ -33,4 +33,5 @@ jobs:
           if git diff --cached --quiet; then echo 'No media changes'; exit 0; fi
           git commit -m 'Enrich computer chair photos batches 1-19'
           git pull --rebase origin main
+          python scripts/audit-catalog-media.py --gate
           git push origin HEAD:main

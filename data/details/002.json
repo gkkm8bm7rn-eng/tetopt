@@ -71,7 +71,8 @@
             }
           },
           "article": "10085",
-          "supplierName": "Комплект Нью Богота/New Bogota (диван + 2 кресла + стол со стеклом) /с подушками/"
+          "supplierName": "Комплект Нью Богота/New Bogota (диван + 2 кресла + стол со стеклом) /с подушками/",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1314,
@@ -100,7 +101,8 @@
             }
           },
           "article": "12107",
-          "supplierName": "Комплект Нью Богота/New Bogota (диван + 2 кресла + стол со стеклом) /с подушками/"
+          "supplierName": "Комплект Нью Богота/New Bogota (диван + 2 кресла + стол со стеклом) /с подушками/",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -214,7 +216,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "eb802c2409fa2efcbcc724d0448485b0849e17ae",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 854,
@@ -224,19 +227,23 @@
           "specs": "велюр/букле, vt шейп какао",
           "wholesalePrice": 17290,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/854/02.webp",
+          "primaryImage": "assets/products/854/supplier-25272-edae372a61c8.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 854,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/854/supplier-25272-edae372a61c8.webp",
             "assets/products/854/02.webp",
             "assets/products/854/03.webp",
-            "assets/products/854/01.webp"
+            "assets/products/854/01.webp",
+            "assets/products/854/supplier-25272-f2f12d33f282.webp",
+            "assets/products/854/supplier-25272-b641a6db3337.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "25272",
-          "supplierName": "Кресло лаунж Космо/Cosmo"
+          "supplierName": "Кресло лаунж Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 855,
@@ -246,20 +253,23 @@
           "specs": "велюр/букле, vt шейп бежевый",
           "wholesalePrice": 17290,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/855/00-front.webp",
+          "primaryImage": "assets/products/855/supplier-25273-b6be8a690c07.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 855,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/855/supplier-25273-b6be8a690c07.webp",
             "assets/products/855/00-front.webp",
             "assets/products/855/02.webp",
             "assets/products/855/01.webp",
-            "assets/products/855/03.webp"
+            "assets/products/855/03.webp",
+            "assets/products/855/supplier-25273-f8cbb1e0af60.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 6,
           "primaryImageStatus": "curated-local-cover",
           "article": "25273",
-          "supplierName": "Кресло лаунж Космо/Cosmo"
+          "supplierName": "Кресло лаунж Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 856,
@@ -287,7 +297,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "64ab9b2081357754039472e37a1dba1bf3a14cb0",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 857,
@@ -297,16 +308,19 @@
           "specs": "экокожа, графит",
           "wholesalePrice": 19210,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/857/02.webp",
+          "primaryImage": "assets/products/857/supplier-25275-fab5fd02a1bd.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 857,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/857/supplier-25275-fab5fd02a1bd.webp",
             "assets/products/857/02.webp",
             "assets/products/857/03.webp",
-            "assets/products/857/01.webp"
+            "assets/products/857/01.webp",
+            "assets/products/857/supplier-25275-77d387c81057.webp",
+            "assets/products/857/supplier-25275-ec529cd066ee.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "soft": {
@@ -315,7 +329,8 @@
             }
           },
           "article": "25275",
-          "supplierName": "Кресло лаунж Космо/Cosmo"
+          "supplierName": "Кресло лаунж Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 860,
@@ -347,7 +362,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "39673790af686edb22a4244d130b6c4c71567a45",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 858,
@@ -381,7 +397,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "c02ec1f9c1d6829a6103a19bc3ecd450223da8c3",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 861,
@@ -391,16 +408,19 @@
           "specs": "экокожа, шарп чёрный",
           "wholesalePrice": 19210,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/861/02.webp",
+          "primaryImage": "assets/products/861/supplier-25674-1c753b71cb0b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 861,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/861/supplier-25674-1c753b71cb0b.webp",
             "assets/products/861/02.webp",
             "assets/products/861/03.webp",
-            "assets/products/861/01.webp"
+            "assets/products/861/01.webp",
+            "assets/products/861/supplier-25674-34dabea64a3b.webp",
+            "assets/products/861/supplier-25674-9a1a64e03aa8.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "soft": {
@@ -409,7 +429,8 @@
             }
           },
           "article": "25674",
-          "supplierName": "Кресло лаунж Космо/Cosmo"
+          "supplierName": "Кресло лаунж Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 859,
@@ -437,7 +458,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "e61c6c7de960627ef55a7e720cf64ccb83f4b492",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1841,
@@ -471,7 +493,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "4da5b36cfe4185b14ebe87b5e1bb7760e57099e4",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1842,
@@ -505,7 +528,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "398a67ad83c5563a45ef4a68da40fc4cd86e5e9a",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1843,
@@ -541,7 +565,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "c8c60ff05e6b419d424279337703fb1eff04c4e5",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 20021,
@@ -577,7 +602,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "f90365eb6c97f8302a6147504c32698bdde6bf7b",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2121,15 +2147,15 @@
           "specs": "ткань/флок, серый, Botanica 08 cherry/29 ",
           "wholesalePrice": 5532,
           "retailPrice": 8990,
-          "primaryImage": "assets/products/1036/01.webp",
+          "primaryImage": "assets/products/1036/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1036,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1036/pb-photo-01.webp",
             "assets/products/1036/01.webp",
             "assets/products/1036/03.webp",
             "assets/products/1036/02.webp",
-            "assets/products/1036/pb-photo-01.webp",
             "assets/products/1036/pb-photo-02.webp",
             "assets/products/1036/pb-photo-03.webp",
             "assets/products/1036/pb-photo-04.webp"
@@ -2139,7 +2165,8 @@
           "photoBankCode": 19029,
           "photoBankSource": "https://tetchair.ru/products/kreslo-melody-tkan-flok-seryy-botanica-08-cherry-29-.html",
           "photoBankEnrichedAt": "2026-08-20",
-          "photoBankImageCount": 4
+          "photoBankImageCount": 4,
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1027,
@@ -2149,15 +2176,15 @@
           "specs": "флок , коричневый, 6",
           "wholesalePrice": 8340,
           "retailPrice": 10150,
-          "primaryImage": "assets/products/1027/01.webp",
+          "primaryImage": "assets/products/1027/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1027,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1027/pb-photo-01.webp",
             "assets/products/1027/01.webp",
             "assets/products/1027/02.webp",
             "assets/products/1027/03.webp",
-            "assets/products/1027/pb-photo-01.webp",
             "assets/products/1027/pb-photo-02.webp",
             "assets/products/1027/pb-photo-03.webp",
             "assets/products/1027/pb-photo-04.webp",
@@ -2177,7 +2204,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "15051",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1028,
@@ -2215,7 +2243,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 5,
           "article": "15053",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1029,
@@ -2225,15 +2254,15 @@
           "specs": "флок , молочный, 4",
           "wholesalePrice": 8340,
           "retailPrice": 10150,
-          "primaryImage": "assets/products/1029/03.webp",
+          "primaryImage": "assets/products/1029/pb-photo-01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1029,
           "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
           "images": [
+            "assets/products/1029/pb-photo-01.webp",
             "assets/products/1029/03.webp",
             "assets/products/1029/01.webp",
             "assets/products/1029/02.webp",
-            "assets/products/1029/pb-photo-01.webp",
             "assets/products/1029/pb-photo-02.webp",
             "assets/products/1029/pb-photo-03.webp",
             "assets/products/1029/pb-photo-04.webp",
@@ -2247,7 +2276,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "15054",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1030,
@@ -2285,7 +2315,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 5,
           "article": "15055",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1032,
@@ -2333,15 +2364,15 @@
           "specs": "ткань/флок, олива, Botanica 03 pepper/23 ",
           "wholesalePrice": 5540,
           "retailPrice": 8990,
-          "primaryImage": "assets/products/1034/01.webp",
+          "primaryImage": "assets/products/1034/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1034,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1034/pb-photo-01.webp",
             "assets/products/1034/01.webp",
             "assets/products/1034/03.webp",
             "assets/products/1034/02.webp",
-            "assets/products/1034/pb-photo-01.webp",
             "assets/products/1034/pb-photo-02.webp",
             "assets/products/1034/pb-photo-03.webp",
             "assets/products/1034/pb-photo-04.webp"
@@ -2353,7 +2384,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "19027",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1035,
@@ -2363,15 +2395,15 @@
           "specs": "ткань/флок, фиолетовый, Botanica 06 kiwi/138 ",
           "wholesalePrice": 4485,
           "retailPrice": 7290,
-          "primaryImage": "assets/products/1035/01.webp",
+          "primaryImage": "assets/products/1035/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1035,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1035/pb-photo-01.webp",
             "assets/products/1035/01.webp",
             "assets/products/1035/03.webp",
             "assets/products/1035/02.webp",
-            "assets/products/1035/pb-photo-01.webp",
             "assets/products/1035/pb-photo-02.webp",
             "assets/products/1035/pb-photo-03.webp",
             "assets/products/1035/pb-photo-04.webp"
@@ -2381,7 +2413,8 @@
           "photoBankCode": 19028,
           "photoBankSource": "https://tetchair.ru/products/kreslo-melody-tkan-flok-fioletovyy-botanica-06-kiwi-138-.html",
           "photoBankEnrichedAt": "2026-08-20",
-          "photoBankImageCount": 4
+          "photoBankImageCount": 4,
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1878,
@@ -2410,7 +2443,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=15056",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "15056",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3078,7 +3112,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24903",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 870,
@@ -3101,7 +3136,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24904",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 872,
@@ -3130,7 +3166,8 @@
             }
           },
           "article": "25178",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 873,
@@ -3159,7 +3196,8 @@
             }
           },
           "article": "25179",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 874,
@@ -3188,7 +3226,8 @@
             }
           },
           "article": "25844",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 875,
@@ -3211,7 +3250,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25845",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 876,
@@ -3240,7 +3280,8 @@
             }
           },
           "article": "25846",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 877,
@@ -3269,7 +3310,8 @@
             }
           },
           "article": "25847",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1847,
@@ -3285,20 +3327,20 @@
           "primaryImageManifest": "supplier-photo-bank-2026-10-local",
           "images": [
             "assets/products/1847/oct-00-main.webp",
-            "assets/products/1847/oct-01.webp",
             "assets/products/1847/oct-02.webp",
             "assets/products/1847/oct-03.webp",
             "assets/products/1847/oct-04.webp",
             "assets/products/1847/oct-05.webp",
             "assets/products/1847/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 24945,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=24945",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "24945",
-          "supplierName": "Кресло Чарли Люкс/Charli Lux"
+          "supplierName": "Кресло Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -8955,7 +8997,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25099",
-          "supplierName": "Пуф/стол Эрго/Ergo"
+          "supplierName": "Пуф/стол Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 918,
@@ -8984,7 +9027,8 @@
             }
           },
           "article": "25110",
-          "supplierName": "Пуф/стол Эрго/Ergo"
+          "supplierName": "Пуф/стол Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 919,
@@ -9013,7 +9057,8 @@
             }
           },
           "article": "25111",
-          "supplierName": "Пуф/стол Эрго/Ergo"
+          "supplierName": "Пуф/стол Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 920,
@@ -9036,7 +9081,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25125",
-          "supplierName": "Пуф/стол Эрго/Ergo"
+          "supplierName": "Пуф/стол Эрго/Ergo",
+          "galleryVisuallyReviewed": true
         }
       ]
     },

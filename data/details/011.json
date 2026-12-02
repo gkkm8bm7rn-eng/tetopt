@@ -873,7 +873,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20455",
-          "supplierName": "Шкаф-стеллаж Secret de Maison Росвуд/Rosewood (мод. 9800)"
+          "supplierName": "Шкаф-стеллаж Secret de Maison Росвуд/Rosewood (мод. 9800)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1112,13 +1113,13 @@
           "specs": "металл, 30х70см/25х60см/20х50см, античный белый",
           "wholesalePrice": 4260,
           "retailPrice": 5180,
-          "primaryImage": "assets/products/1455/00-main.webp",
+          "primaryImage": "assets/products/1455/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1455,
           "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
           "images": [
-            "assets/products/1455/00-main.webp",
             "assets/products/1455/03.webp",
+            "assets/products/1455/00-main.webp",
             "assets/products/1455/01.webp",
             "assets/products/1455/02.webp"
           ],
@@ -1131,7 +1132,8 @@
             }
           },
           "article": "21140",
-          "supplierName": "Набор столиков Secret de Maison Бьюти/Beauty 3шт"
+          "supplierName": "Набор столиков Secret de Maison Бьюти/Beauty 3шт",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1173,7 +1175,8 @@
             "view": "category-appropriate-full",
             "gitBlobSha": "2f7ccde6c1fb922e8c5dc08c9e3ee63d4e313dbb",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },

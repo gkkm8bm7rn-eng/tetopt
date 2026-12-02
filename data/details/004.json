@@ -392,7 +392,8 @@
             }
           },
           "article": "24899",
-          "supplierName": "Кресло Чарли/Charli"
+          "supplierName": "Кресло Чарли/Charli",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 879,
@@ -421,7 +422,8 @@
             }
           },
           "article": "24900",
-          "supplierName": "Кресло Чарли/Charli"
+          "supplierName": "Кресло Чарли/Charli",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1855,
@@ -450,7 +452,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26335",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26335",
-          "supplierName": "Кресло Чарли/Charli"
+          "supplierName": "Кресло Чарли/Charli",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1856,
@@ -479,7 +482,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26336",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26336",
-          "supplierName": "Кресло Чарли/Charli"
+          "supplierName": "Кресло Чарли/Charli",
+          "galleryVisuallyReviewed": true
         }
       ]
     },

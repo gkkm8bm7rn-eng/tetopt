@@ -26,4 +26,5 @@ jobs:
           git rm -f .github/workflows/fix-amura-moncler-media.yml scripts/fix-amura-moncler-media.py data/amura-moncler-fix-request.txt
           git commit -m 'Fix Amura and Moncler product media'
           git pull --rebase origin main
+          python scripts/audit-catalog-media.py --gate
           git push origin HEAD:main

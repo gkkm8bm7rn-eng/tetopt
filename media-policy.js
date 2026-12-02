@@ -9,7 +9,7 @@ window.fetch=function(resource,options){
   const url=typeof resource==='string'?resource:resource?.url||'';
   if(!/(?:^|\/)data\/details\/\d+\.json(?:[?#].*)?$/.test(url))return nativeFetch(resource,options);
   const shard=url.match(/data\/details\/(\d+\.json)/)?.[1];
-  if(!shard)return nativeFetch(resource,options);
+  if(!shard || location.hostname !== 'gkkm8bm7rn-eng.github.io' || !location.pathname.startsWith('/tetopt/'))return nativeFetch(resource,options);
   const fallback=`https://raw.githubusercontent.com/gkkm8bm7rn-eng/tetopt/main/data/details/${shard}`;
   return new Promise((resolve,reject)=>{
     let settled=false,primaryError=null,fallbackStarted=false;
@@ -35,22 +35,12 @@ function mediaComplexity(product,variant){
   return'standard';
 }
 
-function mediaRank(path,primary){
-  const name=String(path).split('/').pop().toLocaleLowerCase('ru-RU');
-  if(/00-front|front-?3|three-quarter|3q/.test(name))return 0;
-  if(/00-main/.test(name))return 1;
-  if(path===primary)return 2;
-  if(/(^|\/)01\./.test(path))return 3;
-  if(/(^|\/)02\./.test(path))return 4;
-  return 5;
-}
-
 function curateGallery(product,variant){
   const sourceId=String(variant.sourceId),all=(variant.images?.length?variant.images:[variant.primaryImage]).filter(Boolean);
   const own=all.filter(path=>mediaSourceId(path)===sourceId);
   const isolated=own.length?own:all;
-  const unique=[...new Set(isolated)];
-  unique.sort((a,b)=>mediaRank(a,variant.primaryImage)-mediaRank(b,variant.primaryImage));
+  const unique=[...new Set([variant.primaryImage,...isolated].filter(Boolean))];
+  if(variant.galleryVisuallyReviewed)return unique;
   const complexity=mediaComplexity(product,variant);
   // Technical drawings in a complex product's source folder must never be
   // cut off by a gallery limit. Computer chairs use their dedicated limit above.

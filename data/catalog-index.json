@@ -30,7 +30,7 @@
           "specs": "велюр/букле, vt шейп какао",
           "wholesalePrice": 17290,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/854/02.webp",
+          "primaryImage": "assets/products/854/supplier-25272-edae372a61c8.webp",
           "label": "велюр/букле · vt шейп какао",
           "article": "25272",
           "supplierName": "Кресло лаунж Космо/Cosmo"
@@ -40,7 +40,7 @@
           "specs": "велюр/букле, vt шейп бежевый",
           "wholesalePrice": 17290,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/855/00-front.webp",
+          "primaryImage": "assets/products/855/supplier-25273-b6be8a690c07.webp",
           "label": "велюр/букле · vt шейп бежевый",
           "article": "25273",
           "supplierName": "Кресло лаунж Космо/Cosmo"
@@ -60,7 +60,7 @@
           "specs": "экокожа, графит",
           "wholesalePrice": 19210,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/857/02.webp",
+          "primaryImage": "assets/products/857/supplier-25275-fab5fd02a1bd.webp",
           "label": "экокожа · графит",
           "axes": {
             "soft": {
@@ -106,7 +106,7 @@
           "specs": "экокожа, шарп чёрный",
           "wholesalePrice": 19210,
           "retailPrice": 23380,
-          "primaryImage": "assets/products/861/02.webp",
+          "primaryImage": "assets/products/861/supplier-25674-1c753b71cb0b.webp",
           "label": "экокожа · шарп чёрный",
           "axes": {
             "soft": {
@@ -268,7 +268,7 @@
           "specs": "опора 360, вельвет, бежевый",
           "wholesalePrice": 11090,
           "retailPrice": 13500,
-          "primaryImage": "assets/products/288/01.webp",
+          "primaryImage": "assets/products/288/supplier-25947-a20849576e73.webp",
           "label": "вельвет · бежевый",
           "axes": {
             "hard": {
@@ -284,7 +284,7 @@
           "specs": "опора 360 Д40, вельвет, бежевый",
           "wholesalePrice": 11790,
           "retailPrice": 14350,
-          "primaryImage": "assets/products/293/01.webp",
+          "primaryImage": "assets/products/293/supplier-25977-4b24ceef95e9.webp",
           "label": "вельвет · бежевый",
           "axes": {
             "hard": {
@@ -1444,7 +1444,7 @@
           "specs": "металл, 30х70см/25х60см/20х50см, античный белый",
           "wholesalePrice": 4260,
           "retailPrice": 5180,
-          "primaryImage": "assets/products/1455/00-main.webp",
+          "primaryImage": "assets/products/1455/03.webp",
           "label": "30х70см/25х60см/20х50см · античный белый",
           "axes": {
             "hard": {
@@ -2376,7 +2376,7 @@
           "specs": "ткань/флок, серый, Botanica 08 cherry/29 ",
           "wholesalePrice": 5532,
           "retailPrice": 8990,
-          "primaryImage": "assets/products/1036/01.webp",
+          "primaryImage": "assets/products/1036/pb-photo-01.webp",
           "label": "серый · Botanica 08 cherry/29"
         },
         {
@@ -2384,7 +2384,7 @@
           "specs": "флок , коричневый, 6",
           "wholesalePrice": 8340,
           "retailPrice": 10150,
-          "primaryImage": "assets/products/1027/01.webp",
+          "primaryImage": "assets/products/1027/pb-photo-01.webp",
           "label": "коричневый · 6",
           "axes": {
             "soft": {
@@ -2416,7 +2416,7 @@
           "specs": "флок , молочный, 4",
           "wholesalePrice": 8340,
           "retailPrice": 10150,
-          "primaryImage": "assets/products/1029/03.webp",
+          "primaryImage": "assets/products/1029/pb-photo-01.webp",
           "label": "молочный · 4",
           "article": "15054",
           "supplierName": "Кресло Мелоди/Melody"
@@ -2458,7 +2458,7 @@
           "specs": "ткань/флок, олива, Botanica 03 pepper/23 ",
           "wholesalePrice": 5540,
           "retailPrice": 8990,
-          "primaryImage": "assets/products/1034/01.webp",
+          "primaryImage": "assets/products/1034/pb-photo-01.webp",
           "label": "олива · Botanica 03 pepper/23",
           "article": "19027",
           "supplierName": "Кресло Мелоди/Melody"
@@ -2468,7 +2468,7 @@
           "specs": "ткань/флок, фиолетовый, Botanica 06 kiwi/138 ",
           "wholesalePrice": 4485,
           "retailPrice": 7290,
-          "primaryImage": "assets/products/1035/01.webp",
+          "primaryImage": "assets/products/1035/pb-photo-01.webp",
           "label": "фиолетовый · Botanica 06 kiwi/138"
         },
         {
@@ -3344,7 +3344,7 @@
           "specs": "бук, МДФ, 300-350-400х110х78см, коричневый",
           "wholesalePrice": 166120,
           "retailPrice": 224700,
-          "primaryImage": "assets/products/62/01.webp",
+          "primaryImage": "assets/products/62/03.webp",
           "label": "300-350-400х110х78см · коричневый",
           "article": "20567",
           "supplierName": "Стол обеденный раздвижной Версаль/Versal"

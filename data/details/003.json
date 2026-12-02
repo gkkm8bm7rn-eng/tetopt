@@ -161,7 +161,8 @@
             }
           },
           "article": "24906",
-          "supplierName": "Стул полубарный Бари/Bari"
+          "supplierName": "Стул полубарный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 136,
@@ -247,7 +248,8 @@
             }
           },
           "article": "24915",
-          "supplierName": "Стул полубарный Бари/Bari"
+          "supplierName": "Стул полубарный Бари/Bari",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -657,7 +659,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "10668",
-          "supplierName": "Комплект Secret de Maison Романс/Romance (стол+2 стула)"
+          "supplierName": "Комплект Secret de Maison Романс/Romance (стол+2 стула)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1480,
@@ -680,7 +683,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "10669",
-          "supplierName": "Комплект Secret de Maison Романс/Romance (стол+2 стула)"
+          "supplierName": "Комплект Secret de Maison Романс/Romance (стол+2 стула)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1481,
@@ -703,7 +707,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "10670",
-          "supplierName": "Комплект Secret de Maison Романс/Romance (стол+2 стула)"
+          "supplierName": "Комплект Secret de Maison Романс/Romance (стол+2 стула)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2046,7 +2051,8 @@
             }
           },
           "article": "24917",
-          "supplierName": "Стул полубарный Медео/Medeo"
+          "supplierName": "Стул полубарный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 140,
@@ -2131,7 +2137,8 @@
             }
           },
           "article": "24919",
-          "supplierName": "Стул полубарный Медео/Medeo"
+          "supplierName": "Стул полубарный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3063,16 +3070,18 @@
           "specs": "опора 360, вельвет, бежевый",
           "wholesalePrice": 11090,
           "retailPrice": 13500,
-          "primaryImage": "assets/products/288/01.webp",
+          "primaryImage": "assets/products/288/supplier-25947-a20849576e73.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 288,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/288/supplier-25947-a20849576e73.webp",
             "assets/products/288/01.webp",
             "assets/products/288/02.webp",
-            "assets/products/288/03.webp"
+            "assets/products/288/03.webp",
+            "assets/products/288/supplier-25947-c9992cab0f26.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 5,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -3081,7 +3090,8 @@
             }
           },
           "article": "25947",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 293,
@@ -3091,16 +3101,18 @@
           "specs": "опора 360 Д40, вельвет, бежевый",
           "wholesalePrice": 11790,
           "retailPrice": 14350,
-          "primaryImage": "assets/products/293/01.webp",
+          "primaryImage": "assets/products/293/supplier-25977-4b24ceef95e9.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 293,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/293/supplier-25977-4b24ceef95e9.webp",
             "assets/products/293/01.webp",
             "assets/products/293/02.webp",
-            "assets/products/293/03.webp"
+            "assets/products/293/03.webp",
+            "assets/products/293/supplier-25977-132c51a10a82.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 5,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -3109,7 +3121,8 @@
             }
           },
           "article": "25977",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 290,
@@ -3221,7 +3234,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "587f44e4a775340e8a60d08696ce2f474a5c9c1a",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1782,
@@ -3255,7 +3269,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "aaffcf07d7b6ab3d36ffec73cc7e71c6122c86ac",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1783,
@@ -3289,7 +3304,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "a152e43d014e2172c18c790d496576e105da891a",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 20009,
@@ -3324,7 +3340,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "2d61cf101f96e3c100955245ec5ee38bc1d27633",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3781,7 +3798,8 @@
             }
           },
           "article": "25643",
-          "supplierName": "Комплект (стол + 2 стула) Secret de Maison Амальфи/Amalfi"
+          "supplierName": "Комплект (стол + 2 стула) Secret de Maison Амальфи/Amalfi",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1445,
@@ -3810,7 +3828,8 @@
             }
           },
           "article": "25644",
-          "supplierName": "Комплект (стол + 2 стула) Secret de Maison Амальфи/Amalfi"
+          "supplierName": "Комплект (стол + 2 стула) Secret de Maison Амальфи/Amalfi",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3847,7 +3866,8 @@
             "view": "category-appropriate-full",
             "gitBlobSha": "2e3ec42082eea0ca13f7e2da86fb4e20818e0c7c",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1483,
@@ -3875,7 +3895,8 @@
             "view": "category-appropriate-full",
             "gitBlobSha": "7a53704026b285e73f40f5e12c4f97e69988d45e",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
