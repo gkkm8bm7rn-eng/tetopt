@@ -49,7 +49,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "c63655dc5867caf3cc76b70825762713d77bbbdc",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1267,
@@ -92,7 +93,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "dbcbc7a967f0b84476d555a2649d9ddea0b08c0c",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1269,
@@ -202,7 +204,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "645dbcf1fee18134af2e8e37fbd232556c8bfe0a",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1918,
@@ -236,7 +239,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "49d68d53807ba42dfa58e8206c65af1d1fbb81dd",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -303,7 +307,8 @@
           "photoBankCode": 14441,
           "photoBankSource": "https://tetchair.ru/products/kreslo-urban-kozh-zam-metallik-36.html",
           "photoBankEnrichedAt": "2026-08-20",
-          "photoBankImageCount": 5
+          "photoBankImageCount": 5,
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1100,
@@ -354,7 +359,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14440",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "14440",
-          "supplierName": "Кресло Урбан/Urban"
+          "supplierName": "Кресло Урбан/Urban",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -529,7 +535,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "b45016031905898316c45c7a1bae751170981865",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 947,
@@ -610,7 +617,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "40db1d1987fc7b1d36ffc2176204a74ac2243624",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 950,
@@ -676,7 +684,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "b301515d979060d7515238877c6c145c5a384597",
             "wholeProduct": true
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -703,18 +712,11 @@
             "assets/products/639/00-main.webp",
             "assets/products/639/03.webp",
             "assets/products/639/02.webp",
-            "assets/products/639/01.webp",
-            "assets/products/640/00-main.webp",
-            "assets/products/640/03.webp",
-            "assets/products/640/02.webp",
-            "assets/products/640/01.webp",
-            "assets/products/641/00-main.webp",
-            "assets/products/641/03.webp",
-            "assets/products/641/02.webp",
-            "assets/products/641/01.webp"
+            "assets/products/639/01.webp"
           ],
-          "localImageCount": 12,
-          "primaryImageStatus": "verified-manifest"
+          "localImageCount": 4,
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 642,
@@ -732,17 +734,9 @@
             "assets/products/642/00-main.webp",
             "assets/products/642/03.webp",
             "assets/products/642/02.webp",
-            "assets/products/642/01.webp",
-            "assets/products/643/00-main.webp",
-            "assets/products/643/03.webp",
-            "assets/products/643/02.webp",
-            "assets/products/643/01.webp",
-            "assets/products/644/00-main.webp",
-            "assets/products/644/03.webp",
-            "assets/products/644/02.webp",
-            "assets/products/644/01.webp"
+            "assets/products/642/01.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -751,7 +745,8 @@
             }
           },
           "article": "24824",
-          "supplierName": "Стул Адоре/Adore (мод.XRB-1025)"
+          "supplierName": "Стул Адоре/Adore (мод.XRB-1025)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -809,7 +804,8 @@
             "assets/products/180/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -849,7 +845,8 @@
               "label": "черный",
               "hex": "#171717"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 348,
@@ -882,7 +879,8 @@
             }
           },
           "article": "19947",
-          "supplierName": "Стул Арк/Arc"
+          "supplierName": "Стул Арк/Arc",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1799,
@@ -905,7 +903,8 @@
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 19939,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=19939",
-          "photoBankEnrichedAt": "2026-10-08"
+          "photoBankEnrichedAt": "2026-10-08",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -947,7 +946,8 @@
             }
           },
           "article": "24405",
-          "supplierName": "Стул Балдур/Baldur"
+          "supplierName": "Стул Балдур/Baldur",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 182,
@@ -976,7 +976,8 @@
             }
           },
           "article": "24407",
-          "supplierName": "Стул Балдур/Baldur"
+          "supplierName": "Стул Балдур/Baldur",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1365,7 +1366,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24337",
-          "supplierName": "Стул Вали/Vali"
+          "supplierName": "Стул Вали/Vali",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 252,
@@ -1388,7 +1390,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24338",
-          "supplierName": "Стул Вали/Vali"
+          "supplierName": "Стул Вали/Vali",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1415,13 +1418,9 @@
             "assets/products/270/00-main.webp",
             "assets/products/270/01.webp",
             "assets/products/270/03.webp",
-            "assets/products/270/02.webp",
-            "assets/products/272/00-main.webp",
-            "assets/products/272/01.webp",
-            "assets/products/272/03.webp",
-            "assets/products/272/02.webp"
+            "assets/products/270/02.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1430,7 +1429,8 @@
             }
           },
           "article": "13988",
-          "supplierName": "Стул Верса/Versa (мягкое сиденье)"
+          "supplierName": "Стул Верса/Versa (мягкое сиденье)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 271,
@@ -1459,7 +1459,8 @@
             }
           },
           "article": "13989",
-          "supplierName": "Стул Верса/Versa (мягкое сиденье)"
+          "supplierName": "Стул Верса/Versa (мягкое сиденье)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1491,7 +1492,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "21247",
-          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)"
+          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 479,
@@ -1563,7 +1565,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=21250",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "21250",
-          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)"
+          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1605,7 +1608,8 @@
             }
           },
           "article": "13659",
-          "supplierName": "Стул Вимта/Vimta (мод.8021)"
+          "supplierName": "Стул Вимта/Vimta (мод.8021)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 258,
@@ -1638,7 +1642,8 @@
             }
           },
           "article": "21831",
-          "supplierName": "Стул Вимта/Vimta (мод.8021)"
+          "supplierName": "Стул Вимта/Vimta (мод.8021)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1665,13 +1670,9 @@
             "assets/products/260/00-main.webp",
             "assets/products/260/02.webp",
             "assets/products/260/03.webp",
-            "assets/products/260/01.webp",
-            "assets/products/259/00-main.webp",
-            "assets/products/259/02.webp",
-            "assets/products/259/03.webp",
-            "assets/products/259/01.webp"
+            "assets/products/260/01.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1680,7 +1681,8 @@
             }
           },
           "article": "12826",
-          "supplierName": "Стул Вишбон/Wishbone (мод.CB2212)"
+          "supplierName": "Стул Вишбон/Wishbone (мод.CB2212)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 262,
@@ -1698,13 +1700,9 @@
             "assets/products/262/00-main.webp",
             "assets/products/262/02.webp",
             "assets/products/262/01.webp",
-            "assets/products/262/03.webp",
-            "assets/products/261/00-main.webp",
-            "assets/products/261/02.webp",
-            "assets/products/261/01.webp",
-            "assets/products/261/03.webp"
+            "assets/products/262/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1713,7 +1711,8 @@
             }
           },
           "article": "13904",
-          "supplierName": "Стул Вишбон/Wishbone (мод.CB2212)"
+          "supplierName": "Стул Вишбон/Wishbone (мод.CB2212)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1740,14 +1739,11 @@
             "assets/products/201/00-main.webp",
             "assets/products/201/03.webp",
             "assets/products/201/02.webp",
-            "assets/products/201/01.webp",
-            "assets/products/202/00-main.webp",
-            "assets/products/202/03.webp",
-            "assets/products/202/02.webp",
-            "assets/products/202/01.webp"
+            "assets/products/201/01.webp"
           ],
-          "localImageCount": 8,
-          "primaryImageStatus": "verified-manifest"
+          "localImageCount": 4,
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 203,
@@ -1765,14 +1761,11 @@
             "assets/products/203/00-main.webp",
             "assets/products/203/03.webp",
             "assets/products/203/01.webp",
-            "assets/products/203/02.webp",
-            "assets/products/204/00-main.webp",
-            "assets/products/204/03.webp",
-            "assets/products/204/01.webp",
-            "assets/products/204/02.webp"
+            "assets/products/203/02.webp"
           ],
-          "localImageCount": 8,
-          "primaryImageStatus": "verified-manifest"
+          "localImageCount": 4,
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1810,7 +1803,8 @@
             }
           },
           "article": "10463",
-          "supplierName": "Стул жесткое сиденье Макси/Maxi"
+          "supplierName": "Стул жесткое сиденье Макси/Maxi",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 265,
@@ -1839,7 +1833,8 @@
             }
           },
           "article": "10464",
-          "supplierName": "Стул жесткое сиденье Макси/Maxi"
+          "supplierName": "Стул жесткое сиденье Макси/Maxi",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1869,7 +1864,8 @@
             "assets/products/411/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 412,
@@ -1890,7 +1886,8 @@
             "assets/products/412/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1917,17 +1914,9 @@
             "assets/products/755/00-main.webp",
             "assets/products/755/03.webp",
             "assets/products/755/02.webp",
-            "assets/products/755/01.webp",
-            "assets/products/756/00-main.webp",
-            "assets/products/756/03.webp",
-            "assets/products/756/02.webp",
-            "assets/products/756/01.webp",
-            "assets/products/757/00-main.webp",
-            "assets/products/757/03.webp",
-            "assets/products/757/02.webp",
-            "assets/products/757/01.webp"
+            "assets/products/755/01.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1936,7 +1925,8 @@
             }
           },
           "article": "21244",
-          "supplierName": "Стул КXX/QXX (мод.C1058-1)"
+          "supplierName": "Стул КXX/QXX (мод.C1058-1)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 759,
@@ -1965,7 +1955,8 @@
             }
           },
           "article": "21245",
-          "supplierName": "Стул КXX/QXX (мод.C1058-1)"
+          "supplierName": "Стул КXX/QXX (мод.C1058-1)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2007,7 +1998,8 @@
             }
           },
           "article": "13658",
-          "supplierName": "Стул Ландо/Lando (мод.8036)"
+          "supplierName": "Стул Ландо/Lando (мод.8036)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 223,
@@ -2040,7 +2032,8 @@
             }
           },
           "article": "21830",
-          "supplierName": "Стул Ландо/Lando (мод.8036)"
+          "supplierName": "Стул Ландо/Lando (мод.8036)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2072,7 +2065,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24412",
-          "supplierName": "Стул Локи/Loki"
+          "supplierName": "Стул Локи/Loki",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 225,
@@ -2095,7 +2089,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24413",
-          "supplierName": "Стул Локи/Loki"
+          "supplierName": "Стул Локи/Loki",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2133,7 +2128,8 @@
             }
           },
           "article": "24335",
-          "supplierName": "Стул Мани/Mani"
+          "supplierName": "Стул Мани/Mani",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 227,
@@ -2156,7 +2152,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24336",
-          "supplierName": "Стул Мани/Mani"
+          "supplierName": "Стул Мани/Mani",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2213,16 +2210,12 @@
           "primaryImageSourceId": 267,
           "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
           "images": [
-            "assets/products/269/00-main.webp",
-            "assets/products/269/01.webp",
-            "assets/products/269/03.webp",
-            "assets/products/269/02.webp",
             "assets/products/267/00-main.webp",
             "assets/products/267/01.webp",
             "assets/products/267/03.webp",
             "assets/products/267/02.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -2231,7 +2224,8 @@
             }
           },
           "article": "13985",
-          "supplierName": "Стул мягкое сидение Булл/Bull"
+          "supplierName": "Стул мягкое сидение Булл/Bull",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2267,7 +2261,8 @@
               "label": "слоновая кость",
               "hex": "#e5dcc8"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 232,
@@ -2383,7 +2378,8 @@
               "label": "серый",
               "hex": "#8b8b86"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2410,17 +2406,9 @@
             "assets/products/807/00-main.webp",
             "assets/products/807/03.webp",
             "assets/products/807/02.webp",
-            "assets/products/807/01.webp",
-            "assets/products/808/00-main.webp",
-            "assets/products/808/03.webp",
-            "assets/products/808/02.webp",
-            "assets/products/808/01.webp",
-            "assets/products/809/00-main.webp",
-            "assets/products/809/03.webp",
-            "assets/products/809/02.webp",
-            "assets/products/809/01.webp"
+            "assets/products/807/01.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -2429,7 +2417,8 @@
             }
           },
           "article": "20097",
-          "supplierName": "Стул складной Фолдер/Folder (мод.3016)"
+          "supplierName": "Стул складной Фолдер/Folder (мод.3016)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 810,
@@ -2447,17 +2436,9 @@
             "assets/products/810/00-main.webp",
             "assets/products/810/02.webp",
             "assets/products/810/01.webp",
-            "assets/products/810/03.webp",
-            "assets/products/811/00-main.webp",
-            "assets/products/811/02.webp",
-            "assets/products/811/01.webp",
-            "assets/products/811/03.webp",
-            "assets/products/812/00-main.webp",
-            "assets/products/812/02.webp",
-            "assets/products/812/01.webp",
-            "assets/products/812/03.webp"
+            "assets/products/810/03.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -2466,7 +2447,8 @@
             }
           },
           "article": "20098",
-          "supplierName": "Стул складной Фолдер/Folder (мод.3016)"
+          "supplierName": "Стул складной Фолдер/Folder (мод.3016)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2493,17 +2475,9 @@
             "assets/products/831/00-main.webp",
             "assets/products/831/03.webp",
             "assets/products/831/02.webp",
-            "assets/products/831/01.webp",
-            "assets/products/832/00-main.webp",
-            "assets/products/832/03.webp",
-            "assets/products/832/02.webp",
-            "assets/products/832/01.webp",
-            "assets/products/833/00-main.webp",
-            "assets/products/833/03.webp",
-            "assets/products/833/02.webp",
-            "assets/products/833/01.webp"
+            "assets/products/831/01.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -2512,7 +2486,8 @@
             }
           },
           "article": "21271",
-          "supplierName": "Стул складной Фолдер/Folder (мод.3023(II))"
+          "supplierName": "Стул складной Фолдер/Folder (мод.3023(II))",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 834,
@@ -2530,17 +2505,9 @@
             "assets/products/834/00-main.webp",
             "assets/products/834/02.webp",
             "assets/products/834/03.webp",
-            "assets/products/834/01.webp",
-            "assets/products/835/00-main.webp",
-            "assets/products/835/02.webp",
-            "assets/products/835/03.webp",
-            "assets/products/835/01.webp",
-            "assets/products/836/00-main.webp",
-            "assets/products/836/02.webp",
-            "assets/products/836/03.webp",
-            "assets/products/836/01.webp"
+            "assets/products/834/01.webp"
           ],
-          "localImageCount": 12,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -2549,7 +2516,8 @@
             }
           },
           "article": "21273",
-          "supplierName": "Стул складной Фолдер/Folder (мод.3023(II))"
+          "supplierName": "Стул складной Фолдер/Folder (мод.3023(II))",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2589,7 +2557,8 @@
               "label": "натуральный",
               "hex": "#b99b71"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 250,
@@ -2616,7 +2585,8 @@
               "label": "натуральный",
               "hex": "#b99b71"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2658,7 +2628,8 @@
             }
           },
           "article": "20422",
-          "supplierName": "Стул Чилли/Chilly (мод.7094-1)"
+          "supplierName": "Стул Чилли/Chilly (мод.7094-1)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 415,
@@ -2720,7 +2691,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "14069",
-          "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)"
+          "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1460,
@@ -2774,7 +2746,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "curated-local-cover",
           "article": "25122",
-          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux"
+          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 864,
@@ -2803,7 +2776,8 @@
             }
           },
           "article": "25180",
-          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux"
+          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1844,
@@ -2828,7 +2802,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25117",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25117",
-          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux"
+          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1845,
@@ -2844,16 +2819,16 @@
           "primaryImageManifest": "supplier-photo-bank-2026-10-local",
           "images": [
             "assets/products/1845/oct-00-main.webp",
-            "assets/products/1845/oct-01.webp",
             "assets/products/1845/oct-02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 2,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25181,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25181",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25181",
-          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux"
+          "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2902,15 +2877,15 @@
           "specs": "ткань, серый, KUB 05/W-12",
           "wholesalePrice": 9690,
           "retailPrice": 11790,
-          "primaryImage": "assets/products/1218/02.webp",
+          "primaryImage": "assets/products/1218/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1218,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1218/pb-photo-01.webp",
             "assets/products/1218/02.webp",
             "assets/products/1218/03.webp",
             "assets/products/1218/01.webp",
-            "assets/products/1218/pb-photo-01.webp",
             "assets/products/1218/pb-photo-02.webp",
             "assets/products/1218/pb-photo-03.webp",
             "assets/products/1218/pb-photo-04.webp"
@@ -2928,7 +2903,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25109",
-          "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl"
+          "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1217,
@@ -2938,15 +2914,15 @@
           "specs": "ткань, светло - коричневый / серый, KUB 03/W-12",
           "wholesalePrice": 9690,
           "retailPrice": 11790,
-          "primaryImage": "assets/products/1217/02.webp",
+          "primaryImage": "assets/products/1217/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1217,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1217/pb-photo-01.webp",
             "assets/products/1217/02.webp",
             "assets/products/1217/03.webp",
             "assets/products/1217/01.webp",
-            "assets/products/1217/pb-photo-01.webp",
             "assets/products/1217/pb-photo-02.webp",
             "assets/products/1217/pb-photo-03.webp",
             "assets/products/1217/pb-photo-04.webp"
@@ -2958,7 +2934,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25108",
-          "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl"
+          "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3084,7 +3061,8 @@
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25148,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25148",
-          "photoBankEnrichedAt": "2026-10-08"
+          "photoBankEnrichedAt": "2026-10-08",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3103,15 +3081,15 @@
           "specs": "велюр, коричневый",
           "wholesalePrice": 13720,
           "retailPrice": 16700,
-          "primaryImage": "assets/products/925/01.webp",
+          "primaryImage": "assets/products/925/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 925,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/925/pb-photo-01.webp",
             "assets/products/925/01.webp",
             "assets/products/925/02.webp",
             "assets/products/925/03.webp",
-            "assets/products/925/pb-photo-01.webp",
             "assets/products/925/pb-photo-02.webp",
             "assets/products/925/pb-photo-03.webp",
             "assets/products/925/pb-photo-04.webp"
@@ -3129,7 +3107,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25044",
-          "supplierName": "Кресло Базука Металбл/Bazuka Metalbl"
+          "supplierName": "Кресло Базука Металбл/Bazuka Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 926,
@@ -3139,15 +3118,15 @@
           "specs": "велюр, серый, 29",
           "wholesalePrice": 13720,
           "retailPrice": 16700,
-          "primaryImage": "assets/products/926/01.webp",
+          "primaryImage": "assets/products/926/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 926,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/926/pb-photo-01.webp",
             "assets/products/926/01.webp",
             "assets/products/926/03.webp",
             "assets/products/926/02.webp",
-            "assets/products/926/pb-photo-01.webp",
             "assets/products/926/pb-photo-02.webp",
             "assets/products/926/pb-photo-03.webp",
             "assets/products/926/pb-photo-04.webp"
@@ -3165,7 +3144,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25045",
-          "supplierName": "Кресло Базука Металбл/Bazuka Metalbl"
+          "supplierName": "Кресло Базука Металбл/Bazuka Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 927,
@@ -3175,15 +3155,15 @@
           "specs": "велюр, синий, 32",
           "wholesalePrice": 13720,
           "retailPrice": 16700,
-          "primaryImage": "assets/products/927/01.webp",
+          "primaryImage": "assets/products/927/pb-photo-01.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 927,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/927/pb-photo-01.webp",
             "assets/products/927/01.webp",
             "assets/products/927/02.webp",
             "assets/products/927/03.webp",
-            "assets/products/927/pb-photo-01.webp",
             "assets/products/927/pb-photo-02.webp",
             "assets/products/927/pb-photo-03.webp",
             "assets/products/927/pb-photo-04.webp"
@@ -3201,7 +3181,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25046",
-          "supplierName": "Кресло Базука Металбл/Bazuka Metalbl"
+          "supplierName": "Кресло Базука Металбл/Bazuka Metalbl",
+          "galleryVisuallyReviewed": true
         }
       ]
     }

@@ -3489,7 +3489,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=20068",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "20068",
-          "supplierName": "Стол обеденный раздвижной Версаль/Versal"
+          "supplierName": "Стол обеденный раздвижной Версаль/Versal",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3521,7 +3522,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25511",
-          "supplierName": "Пуф Космо/Cosmo"
+          "supplierName": "Пуф Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 913,
@@ -3544,7 +3546,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25512",
-          "supplierName": "Пуф Космо/Cosmo"
+          "supplierName": "Пуф Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 914,
@@ -3566,7 +3569,8 @@
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "article": "25513",
-          "supplierName": "Пуф Космо/Cosmo"
+          "supplierName": "Пуф Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 915,
@@ -3589,7 +3593,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25514",
-          "supplierName": "Пуф Космо/Cosmo"
+          "supplierName": "Пуф Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1860,
@@ -3614,7 +3619,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25515",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25515",
-          "supplierName": "Пуф Космо/Cosmo"
+          "supplierName": "Пуф Космо/Cosmo",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3652,7 +3658,8 @@
             }
           },
           "article": "10861",
-          "supplierName": "Столик кофейный Secret de Maison Каванто/Kavanto"
+          "supplierName": "Столик кофейный Secret de Maison Каванто/Kavanto",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3684,7 +3691,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24609",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 596,
@@ -3707,7 +3715,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24793",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 594,
@@ -3728,7 +3737,8 @@
             "assets/products/594/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 597,
@@ -3746,16 +3756,13 @@
             "assets/products/597/00-main.webp",
             "assets/products/597/02.webp",
             "assets/products/597/01.webp",
-            "assets/products/597/03.webp",
-            "assets/products/606/00-main.webp",
-            "assets/products/606/02.webp",
-            "assets/products/606/01.webp",
-            "assets/products/606/03.webp"
+            "assets/products/597/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24794",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 595,
@@ -3773,16 +3780,13 @@
             "assets/products/595/00-main.webp",
             "assets/products/595/01.webp",
             "assets/products/595/03.webp",
-            "assets/products/595/02.webp",
-            "assets/products/604/00-main.webp",
-            "assets/products/604/01.webp",
-            "assets/products/604/03.webp",
-            "assets/products/604/02.webp"
+            "assets/products/595/02.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24792",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 598,
@@ -3853,7 +3857,8 @@
             }
           },
           "article": "25520",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 599,
@@ -3871,16 +3876,13 @@
             "assets/products/599/00-main.webp",
             "assets/products/599/01.webp",
             "assets/products/599/02.webp",
-            "assets/products/599/03.webp",
-            "assets/products/603/00-main.webp",
-            "assets/products/603/01.webp",
-            "assets/products/603/02.webp",
-            "assets/products/603/03.webp"
+            "assets/products/599/03.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24796",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 600,
@@ -3959,7 +3961,8 @@
             }
           },
           "article": "25521",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3997,7 +4000,8 @@
             }
           },
           "article": "19416",
-          "supplierName": "Кресло Тинто/Tinto (мод.PC59)"
+          "supplierName": "Кресло Тинто/Tinto (мод.PC59)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -4034,7 +4038,8 @@
             }
           },
           "article": "13993",
-          "supplierName": "Стол круглый раскладной обеденный Боско/Вosco"
+          "supplierName": "Стол круглый раскладной обеденный Боско/Вosco",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 64,
@@ -4062,7 +4067,8 @@
             }
           },
           "article": "13997",
-          "supplierName": "Стол круглый раскладной обеденный Боско/Вosco"
+          "supplierName": "Стол круглый раскладной обеденный Боско/Вosco",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -4093,7 +4099,8 @@
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "article": "7316",
-          "supplierName": "Комплект для отдыха Андреа/Andrea (диван + 2 кресла + журн. столик со стеклом + подушки)"
+          "supplierName": "Комплект для отдыха Андреа/Andrea (диван + 2 кресла + журн. столик со стеклом + подушки)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1295,
@@ -4145,7 +4152,8 @@
             "assets/products/1557/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -4181,7 +4189,8 @@
               "label": "синий",
               "hex": "#51657a"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 612,
@@ -4224,7 +4233,8 @@
             "assets/products/615/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 613,
@@ -4247,7 +4257,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24647",
-          "supplierName": "Стул обеденный Свит/Sweet"
+          "supplierName": "Стул обеденный Свит/Sweet",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 614,
@@ -4270,7 +4281,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24814",
-          "supplierName": "Стул обеденный Свит/Sweet"
+          "supplierName": "Стул обеденный Свит/Sweet",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 616,
@@ -4291,7 +4303,8 @@
             "assets/products/616/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 617,
@@ -4312,7 +4325,8 @@
             "assets/products/617/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     }
