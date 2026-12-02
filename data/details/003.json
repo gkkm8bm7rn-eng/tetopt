@@ -3812,7 +3812,7 @@
           "primaryImage": "assets/products/1482/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1482,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-17.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1482/00-main.webp",
             "assets/products/1482/01.webp",
@@ -3820,9 +3820,14 @@
             "assets/products/1482/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "11378",
-          "supplierName": "Комплект Secret de Maison Вальс Цветов/Waltz of Flowers (стол+2 стула)"
+          "supplierName": "Комплект Secret de Maison Вальс Цветов/Waltz of Flowers (стол+2 стула)",
+          "primaryImageAudit": {
+            "view": "category-appropriate-full",
+            "gitBlobSha": "2e3ec42082eea0ca13f7e2da86fb4e20818e0c7c",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1483,
@@ -3835,7 +3840,7 @@
           "primaryImage": "assets/products/1483/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1483,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-17.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1483/00-main.webp",
             "assets/products/1483/01.webp",
@@ -3843,9 +3848,14 @@
             "assets/products/1483/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "11382",
-          "supplierName": "Комплект Secret de Maison Вальс Цветов/Waltz of Flowers (стол+2 стула)"
+          "supplierName": "Комплект Secret de Maison Вальс Цветов/Waltz of Flowers (стол+2 стула)",
+          "primaryImageAudit": {
+            "view": "category-appropriate-full",
+            "gitBlobSha": "7a53704026b285e73f40f5e12c4f97e69988d45e",
+            "wholeProduct": true
+          }
         }
       ]
     },
