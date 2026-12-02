@@ -1156,21 +1156,21 @@
           "specs": "ткань, серый",
           "wholesalePrice": 3670,
           "retailPrice": 5250,
-          "primaryImage": "assets/products/1150/02.webp",
+          "primaryImage": "assets/products/1150/pb-photo-01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1150,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1150/pb-photo-01.webp",
             "assets/products/1150/02.webp",
             "assets/products/1150/03.webp",
             "assets/products/1150/01.webp",
-            "assets/products/1150/pb-photo-01.webp",
             "assets/products/1150/pb-photo-02.webp",
             "assets/products/1150/pb-photo-03.webp",
             "assets/products/1150/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -1182,7 +1182,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "21796",
-          "supplierName": "Кресло Фанни/Funny"
+          "supplierName": "Кресло Фанни/Funny",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "3bcf8284e362c6a6f7e2a4d709b5bce26e7ec56f",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1151,
@@ -1192,21 +1197,21 @@
           "specs": "ткань, розовый",
           "wholesalePrice": 3670,
           "retailPrice": 5250,
-          "primaryImage": "assets/products/1151/02.webp",
+          "primaryImage": "assets/products/1151/pb-photo-01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1151,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1151/pb-photo-01.webp",
             "assets/products/1151/02.webp",
             "assets/products/1151/03.webp",
             "assets/products/1151/01.webp",
-            "assets/products/1151/pb-photo-01.webp",
             "assets/products/1151/pb-photo-02.webp",
             "assets/products/1151/pb-photo-03.webp",
             "assets/products/1151/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "розовый",
@@ -1218,7 +1223,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "21797",
-          "supplierName": "Кресло Фанни/Funny"
+          "supplierName": "Кресло Фанни/Funny",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "41e90921c23bc392f9294dbdc0f9d0ca61347780",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1152,
@@ -1298,25 +1308,30 @@
           "specs": "велюр/букле (HYP), светло-серый",
           "wholesalePrice": 12075,
           "retailPrice": 14000,
-          "primaryImage": "assets/products/1006/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1006/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1006,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1006/pb-photo-01.webp",
             "assets/products/1006/01.webp",
             "assets/products/1006/02.webp",
             "assets/products/1006/03.webp",
-            "assets/products/1006/pb-photo-01.webp",
             "assets/products/1006/pb-photo-02.webp",
             "assets/products/1006/pb-photo-03.webp",
             "assets/products/1006/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25715,
           "photoBankSource": "https://tetchair.ru/products/kreslo-fluffy-velyur-bukle-hyp-svetlo-seryy.html",
           "photoBankEnrichedAt": "2026-08-20",
-          "photoBankImageCount": 4
+          "photoBankImageCount": 4,
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "4049a1b15112439406af03b4ceca026ca4917d94",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1007,
@@ -1326,21 +1341,21 @@
           "specs": "вельвет, коричневый",
           "wholesalePrice": 12075,
           "retailPrice": 14000,
-          "primaryImage": "assets/products/1007/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1007/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1007,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1007/pb-photo-01.webp",
             "assets/products/1007/01.webp",
             "assets/products/1007/02.webp",
             "assets/products/1007/03.webp",
-            "assets/products/1007/pb-photo-01.webp",
             "assets/products/1007/pb-photo-02.webp",
             "assets/products/1007/pb-photo-03.webp",
             "assets/products/1007/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -1350,7 +1365,12 @@
           "photoBankCode": 25848,
           "photoBankSource": "https://tetchair.ru/products/kreslo-fluffy-vel-vet-korichnevyy.html",
           "photoBankEnrichedAt": "2026-08-20",
-          "photoBankImageCount": 4
+          "photoBankImageCount": 4,
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "26366e2a5103f3de11dc24b1d89fb1622296bb83",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1008,
@@ -1360,25 +1380,30 @@
           "specs": "вельвет, оранжевый",
           "wholesalePrice": 12075,
           "retailPrice": 14000,
-          "primaryImage": "assets/products/1008/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1008/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1008,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1008/pb-photo-01.webp",
             "assets/products/1008/01.webp",
             "assets/products/1008/02.webp",
             "assets/products/1008/03.webp",
-            "assets/products/1008/pb-photo-01.webp",
             "assets/products/1008/pb-photo-02.webp",
             "assets/products/1008/pb-photo-03.webp",
             "assets/products/1008/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25909,
           "photoBankSource": "https://tetchair.ru/products/kreslo-fluffy-flaffi-vel-vet-oranzhevyy.html",
           "photoBankEnrichedAt": "2026-08-20",
-          "photoBankImageCount": 4
+          "photoBankImageCount": 4,
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "2f2ced2cfafe9b1e9b8a1edeab945fb5b0b4e3f7",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1009,
@@ -1561,27 +1586,32 @@
           "specs": "кож/зам/ткань, коричневый/коричневый стеганный, 36-36/36-36 стеганный/TW-24",
           "wholesalePrice": 20590,
           "retailPrice": 25060,
-          "primaryImage": "assets/products/951/02.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/951/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 951,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/951/pb-photo-01.webp",
             "assets/products/951/02.webp",
             "assets/products/951/03.webp",
             "assets/products/951/01.webp",
-            "assets/products/951/pb-photo-01.webp",
             "assets/products/951/pb-photo-02.webp",
             "assets/products/951/pb-photo-03.webp",
             "assets/products/951/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25018,
           "photoBankSource": "https://tetchair.ru/products/kreslo-chief-metalbl-kozh-zam-tkan-korichnevyy-korichnevyy-stegannyy-36-36-36-36-stegannyy-tw-24.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25018",
-          "supplierName": "Кресло Чиф Металбл/Chief Metalbl"
+          "supplierName": "Кресло Чиф Металбл/Chief Metalbl",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "8f00bfcec53831729583e3aff748cb17f184e458",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 955,
@@ -2606,21 +2636,21 @@
           "specs": "ткань, серый, KUB 05",
           "wholesalePrice": 13520,
           "retailPrice": 16450,
-          "primaryImage": "assets/products/966/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/966/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 966,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/966/pb-photo-01.webp",
             "assets/products/966/01.webp",
             "assets/products/966/02.webp",
             "assets/products/966/03.webp",
-            "assets/products/966/pb-photo-01.webp",
             "assets/products/966/pb-photo-02.webp",
             "assets/products/966/pb-photo-03.webp",
             "assets/products/966/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -2632,7 +2662,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25249",
-          "supplierName": "Кресло Комфорт Люкс/Comfort Lux (22)"
+          "supplierName": "Кресло Комфорт Люкс/Comfort Lux (22)",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "1c10f7274ca6b3e4a48fba3bcb4c7502c2dbc211",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 968,
@@ -3853,15 +3888,15 @@
           "specs": "флок, ткань , синий/серый/серый, 32/29/W-12",
           "wholesalePrice": 7890,
           "retailPrice": 9600,
-          "primaryImage": "assets/products/1213/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1213/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1213,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1213/pb-photo-01.webp",
             "assets/products/1213/01.webp",
             "assets/products/1213/02.webp",
             "assets/products/1213/03.webp",
-            "assets/products/1213/pb-photo-01.webp",
             "assets/products/1213/pb-photo-02.webp",
             "assets/products/1213/pb-photo-03.webp",
             "assets/products/1213/pb-photo-04.webp",
@@ -3869,13 +3904,18 @@
             "assets/products/1213/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21645,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-flok-tkan-siniy-seryy-seryy-32-29-w2-1.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21645",
-          "supplierName": "Кресло Авиатор/Aviator"
+          "supplierName": "Кресло Авиатор/Aviator",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "e2c78ca10cab7ae76b2b7388da4cefbf9f833256",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1215,
@@ -3885,15 +3925,15 @@
           "specs": "флок, ткань , коричневый/бежевый/серый, 6/7/W-12",
           "wholesalePrice": 7890,
           "retailPrice": 9600,
-          "primaryImage": "assets/products/1215/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1215/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1215,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1215/pb-photo-01.webp",
             "assets/products/1215/01.webp",
             "assets/products/1215/03.webp",
             "assets/products/1215/02.webp",
-            "assets/products/1215/pb-photo-01.webp",
             "assets/products/1215/pb-photo-02.webp",
             "assets/products/1215/pb-photo-03.webp",
             "assets/products/1215/pb-photo-04.webp",
@@ -3901,13 +3941,18 @@
             "assets/products/1215/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21647,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-flok-tkan-korichnevyy-bezhevyy-seryy-6-7-w-12.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21647",
-          "supplierName": "Кресло Авиатор/Aviator"
+          "supplierName": "Кресло Авиатор/Aviator",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "892ec29b205a03e779fcd495d26a906bf6e463be",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -3929,7 +3974,7 @@
           "primaryImage": "assets/products/1153/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1153,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-13.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1153/00-main.webp",
             "assets/products/1153/03.webp",
@@ -3942,13 +3987,18 @@
             "assets/products/1153/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21296,
           "photoBankSource": "https://tetchair.ru/products/kreslo-ibear-tkan-cherno-seryy-black-grey.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 5,
           "article": "21296",
-          "supplierName": "Кресло Айбир/Ibear"
+          "supplierName": "Кресло Айбир/Ibear",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "d3e182ff35f8879255fa6baee736aed8c6f2489a",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1154,
@@ -4002,7 +4052,7 @@
           "primaryImage": "assets/products/1159/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1159,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-13.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1159/00-main.webp",
             "assets/products/1159/02.webp",
@@ -4010,9 +4060,14 @@
             "assets/products/1159/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21596",
-          "supplierName": "Кресло Айволф/Iwolf"
+          "supplierName": "Кресло Айволф/Iwolf",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "e852f9fd513d0c50b3a22cee37e8b64a75147f5e",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1160,
@@ -4054,21 +4109,21 @@
           "specs": "велюр, серый, 29",
           "wholesalePrice": 15530,
           "retailPrice": 18900,
-          "primaryImage": "assets/products/940/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/940/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 940,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/940/pb-photo-01.webp",
             "assets/products/940/01.webp",
             "assets/products/940/02.webp",
             "assets/products/940/03.webp",
-            "assets/products/940/pb-photo-01.webp",
             "assets/products/940/pb-photo-02.webp",
             "assets/products/940/pb-photo-03.webp",
             "assets/products/940/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -4080,7 +4135,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25263",
-          "supplierName": "Кресло Босс Металбл/Boss Metalbl (22)"
+          "supplierName": "Кресло Босс Металбл/Boss Metalbl (22)",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "658c9d0e7a35b203bd67ddf3214c61fbecc11416",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 941,
@@ -4245,7 +4305,7 @@
           "primaryImage": "assets/products/971/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 971,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/971/00-main.webp",
             "assets/products/971/01.webp",
@@ -4256,7 +4316,7 @@
             "assets/products/971/pb-photo-03.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "оливковый",
@@ -4268,7 +4328,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 3,
           "article": "24939",
-          "supplierName": "Кресло Довер/Dover хром"
+          "supplierName": "Кресло Довер/Dover хром",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "cafd418e779190e58c5ea2002b471f4c70622a55",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 972,
@@ -4278,21 +4343,21 @@
           "specs": "букле, серый, барни серый",
           "wholesalePrice": 16330,
           "retailPrice": 19880,
-          "primaryImage": "assets/products/972/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/972/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 972,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/972/pb-photo-01.webp",
             "assets/products/972/01.webp",
             "assets/products/972/02.webp",
             "assets/products/972/03.webp",
-            "assets/products/972/pb-photo-01.webp",
             "assets/products/972/pb-photo-02.webp",
             "assets/products/972/pb-photo-03.webp",
             "assets/products/972/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -4304,7 +4369,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "24940",
-          "supplierName": "Кресло Довер/Dover хром"
+          "supplierName": "Кресло Довер/Dover хром",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "fe2846e5cb60ffe6cc386cbda5110fc2989760b1",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -4397,7 +4467,7 @@
           "primaryImage": "assets/products/1004/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1004,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-12.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1004/00-main.webp",
             "assets/products/1004/02.webp",
@@ -4408,7 +4478,7 @@
             "assets/products/1004/pb-photo-03.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -4420,7 +4490,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 3,
           "article": "25738",
-          "supplierName": "Кресло Итон-Лоу/Eton-Low хром 3Д"
+          "supplierName": "Кресло Итон-Лоу/Eton-Low хром 3Д",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "89e4a005d56eafbd4c8f1f856ecdfc5cc53b0935",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -4745,15 +4820,15 @@
           "specs": "ткань, серо-бежевый, 3M 16/2",
           "wholesalePrice": 8460,
           "retailPrice": 10290,
-          "primaryImage": "assets/products/1258/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1258/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1258,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1258/pb-photo-01.webp",
             "assets/products/1258/01.webp",
             "assets/products/1258/02.webp",
             "assets/products/1258/03.webp",
-            "assets/products/1258/pb-photo-01.webp",
             "assets/products/1258/pb-photo-02.webp",
             "assets/products/1258/pb-photo-03.webp",
             "assets/products/1258/pb-photo-04.webp",
@@ -4761,7 +4836,7 @@
             "assets/products/1258/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -4773,7 +4848,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "24246",
-          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt"
+          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "924b2367666912cf883613dac651620e4870198e",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1259,

@@ -59,15 +59,15 @@
           "specs": "флок , серый, 29",
           "wholesalePrice": 6100,
           "retailPrice": 7420,
-          "primaryImage": "assets/products/1267/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1267/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1267,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1267/pb-photo-01.webp",
             "assets/products/1267/01.webp",
             "assets/products/1267/02.webp",
             "assets/products/1267/03.webp",
-            "assets/products/1267/pb-photo-01.webp",
             "assets/products/1267/pb-photo-02.webp",
             "assets/products/1267/pb-photo-03.webp",
             "assets/products/1267/pb-photo-04.webp",
@@ -75,7 +75,7 @@
             "assets/products/1267/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -87,7 +87,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21292",
-          "supplierName": "Кресло Спарк/Spark"
+          "supplierName": "Кресло Спарк/Spark",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "dbcbc7a967f0b84476d555a2649d9ddea0b08c0c",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1269,
@@ -483,15 +488,15 @@
           "specs": "ткань, серый/серый, F68/C27",
           "wholesalePrice": 15760,
           "retailPrice": 19180,
-          "primaryImage": "assets/products/946/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/946/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 946,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/946/pb-photo-01.webp",
             "assets/products/946/01.webp",
             "assets/products/946/03.webp",
             "assets/products/946/02.webp",
-            "assets/products/946/pb-photo-01.webp",
             "assets/products/946/pb-photo-02.webp",
             "assets/products/946/pb-photo-03.webp",
             "assets/products/946/pb-photo-04.webp",
@@ -499,13 +504,18 @@
             "assets/products/946/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 13246,
           "photoBankSource": "https://tetchair.ru/products/kreslo-charm-tkan-seryy-seryy-f68-c27.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "13246",
-          "supplierName": "Кресло Шарм/Charm"
+          "supplierName": "Кресло Шарм/Charm",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "b45016031905898316c45c7a1bae751170981865",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 947,
