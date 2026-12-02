@@ -35,7 +35,8 @@
             }
           },
           "article": "20457",
-          "supplierName": "Комод Secret de Maison Росвуд/Rosewood (мод. 9802)"
+          "supplierName": "Комод Secret de Maison Росвуд/Rosewood (мод. 9802)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -54,14 +55,14 @@
           "specs": "массив манго/металл, античный белый/черный",
           "wholesalePrice": 58770,
           "retailPrice": 102200,
-          "primaryImage": "assets/products/1719/01.webp",
+          "primaryImage": "assets/products/1719/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1719,
           "primaryImageManifest": "data/confirmed-photo-release-batch-25.json",
           "images": [
+            "assets/products/1719/02.webp",
             "assets/products/1719/01.webp",
-            "assets/products/1719/03.webp",
-            "assets/products/1719/02.webp"
+            "assets/products/1719/03.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
@@ -72,7 +73,8 @@
             }
           },
           "article": "25611",
-          "supplierName": "ТВ тумба Secret de Maison Вайтвуд/Whitewood (мод.7901)"
+          "supplierName": "ТВ тумба Secret de Maison Вайтвуд/Whitewood (мод.7901)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -110,7 +112,8 @@
             }
           },
           "article": "11945",
-          "supplierName": "Лаундж сет [диван+2кресла+столик+подушки] (мод.210013 А)"
+          "supplierName": "Лаундж сет [диван+2кресла+столик+подушки] (мод.210013 А)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1443,
@@ -139,7 +142,8 @@
             }
           },
           "article": "11947",
-          "supplierName": "Лаундж сет [диван+2кресла+столик+подушки] (мод.210013 А)"
+          "supplierName": "Лаундж сет [диван+2кресла+столик+подушки] (мод.210013 А)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -158,19 +162,20 @@
           "specs": "48х37х56см, красный дуб",
           "wholesalePrice": 13860,
           "retailPrice": 16870,
-          "primaryImage": "assets/products/1507/01.webp",
+          "primaryImage": "assets/products/1507/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1507,
           "primaryImageManifest": "data/confirmed-photo-release-batch-24.json",
           "images": [
+            "assets/products/1507/02.webp",
             "assets/products/1507/01.webp",
-            "assets/products/1507/03.webp",
-            "assets/products/1507/02.webp"
+            "assets/products/1507/03.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "article": "10447",
-          "supplierName": "Тумба прикроватная AT-300"
+          "supplierName": "Тумба прикроватная AT-300",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -202,7 +207,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "13081",
-          "supplierName": "Комод Secret de Maison Сити/City (мод. CTY D01)"
+          "supplierName": "Комод Secret de Maison Сити/City (мод. CTY D01)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -321,7 +327,8 @@
             }
           },
           "article": "25141",
-          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)"
+          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1946,
@@ -338,19 +345,18 @@
           "images": [
             "assets/products/1946/oct-00-main.webp",
             "assets/products/1946/oct-01.webp",
-            "assets/products/1946/oct-02.webp",
-            "assets/products/1946/oct-03.webp",
             "assets/products/1946/oct-04.webp",
             "assets/products/1946/oct-05.webp",
             "assets/products/1946/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 14367,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14367",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "14367",
-          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)"
+          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1947,
@@ -367,19 +373,18 @@
           "images": [
             "assets/products/1947/oct-00-main.webp",
             "assets/products/1947/oct-01.webp",
-            "assets/products/1947/oct-02.webp",
-            "assets/products/1947/oct-03.webp",
             "assets/products/1947/oct-04.webp",
             "assets/products/1947/oct-05.webp",
             "assets/products/1947/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 14368,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14368",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "14368",
-          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)"
+          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1948,
@@ -396,19 +401,18 @@
           "images": [
             "assets/products/1948/oct-00-main.webp",
             "assets/products/1948/oct-01.webp",
-            "assets/products/1948/oct-02.webp",
-            "assets/products/1948/oct-03.webp",
             "assets/products/1948/oct-04.webp",
             "assets/products/1948/oct-05.webp",
             "assets/products/1948/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25746,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25746",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25746",
-          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)"
+          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -440,7 +444,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "12531",
-          "supplierName": "Комод Secret de Maison Сити/City (мод. CTY D01ABOIS2-180)"
+          "supplierName": "Комод Secret de Maison Сити/City (мод. CTY D01ABOIS2-180)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -478,7 +483,8 @@
             }
           },
           "article": "12980",
-          "supplierName": "Стеллаж Secret de Maison Крейг/Kreig (мод. G05716)"
+          "supplierName": "Стеллаж Secret de Maison Крейг/Kreig (мод. G05716)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -510,7 +516,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "7995",
-          "supplierName": "Стеллаж Secret de Maison Сити/City (мод. CTY L04-60)"
+          "supplierName": "Стеллаж Secret de Maison Сити/City (мод. CTY L04-60)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -607,7 +614,8 @@
             }
           },
           "article": "12981",
-          "supplierName": "Стеллаж Secret de Maison Сталл/Stall (мод. G05717)"
+          "supplierName": "Стеллаж Secret de Maison Сталл/Stall (мод. G05717)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -639,7 +647,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "12388",
-          "supplierName": "Шкаф винный Secret de Maison Ривьера/Riviera (мод. 257750)"
+          "supplierName": "Шкаф винный Secret de Maison Ривьера/Riviera (мод. 257750)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -671,7 +680,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "12919",
-          "supplierName": "Шкаф книжный Secret de Maison Блэк Лэйбл/Black Label (мод. DA-2289)"
+          "supplierName": "Шкаф книжный Secret de Maison Блэк Лэйбл/Black Label (мод. DA-2289)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -707,7 +717,8 @@
               "label": "орех",
               "hex": "#76563e"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -739,7 +750,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "19218",
-          "supplierName": "Шкаф книжный Secret de Maison Блэк Лэйбл/Black Label (мод. DA-2289)"
+          "supplierName": "Шкаф книжный Secret de Maison Блэк Лэйбл/Black Label (мод. DA-2289)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -771,7 +783,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "11270",
-          "supplierName": "Шкаф книжный Secret de Maison Ривьера/Riviera (мод. 2300А)"
+          "supplierName": "Шкаф книжный Secret de Maison Ривьера/Riviera (мод. 2300А)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -803,7 +816,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "7994",
-          "supplierName": "Шкаф Secret de Maison Сити/City (мод. CTY L03)"
+          "supplierName": "Шкаф Secret de Maison Сити/City (мод. CTY L03)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -841,7 +855,8 @@
             }
           },
           "article": "10849",
-          "supplierName": "Корзина Secret de Maison Намбо/Nambo (набор из 3 штук)"
+          "supplierName": "Корзина Secret de Maison Намбо/Nambo (набор из 3 штук)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -912,7 +927,8 @@
             }
           },
           "article": "20453",
-          "supplierName": "Шкафы для книг (набор 3 шт.) Бомбей-0761A"
+          "supplierName": "Шкафы для книг (набор 3 шт.) Бомбей-0761A",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -950,7 +966,8 @@
             }
           },
           "article": "12979",
-          "supplierName": "Этажерка Secret de Maison Стубе/Stube (мод. G05515А)"
+          "supplierName": "Этажерка Secret de Maison Стубе/Stube (мод. G05515А)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -988,7 +1005,8 @@
             }
           },
           "article": "26064",
-          "supplierName": "Кресло Джамби/Jambi с подушкой"
+          "supplierName": "Кресло Джамби/Jambi с подушкой",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1007,20 +1025,21 @@
           "specs": "палисандр/металл, натуральный тонированный, 60х58х37, 53х45х37, 38х31х37см",
           "wholesalePrice": 18400,
           "retailPrice": 24000,
-          "primaryImage": "assets/products/13/00-main.webp",
+          "primaryImage": "assets/products/13/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 13,
           "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
           "images": [
-            "assets/products/13/00-main.webp",
             "assets/products/13/03.webp",
+            "assets/products/13/00-main.webp",
             "assets/products/13/02.webp",
             "assets/products/13/01.webp"
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25608",
-          "supplierName": "Набор столиков Бомбей-1414-I-SH"
+          "supplierName": "Набор столиков Бомбей-1414-I-SH",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1039,13 +1058,13 @@
           "specs": "массив акации, 195х100х35см, натуральный антик",
           "wholesalePrice": 72680,
           "retailPrice": 126400,
-          "primaryImage": "assets/products/1676/01.webp",
+          "primaryImage": "assets/products/1676/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1676,
           "primaryImageManifest": "data/confirmed-photo-release-batch-25.json",
           "images": [
-            "assets/products/1676/01.webp",
             "assets/products/1676/02.webp",
+            "assets/products/1676/01.webp",
             "assets/products/1676/03.webp"
           ],
           "localImageCount": 3,
@@ -1057,7 +1076,8 @@
             }
           },
           "article": "10934",
-          "supplierName": "Книжный шкаф большой Secret de Maison Авиньон/Avignon (мод. PRO-L02)"
+          "supplierName": "Книжный шкаф большой Secret de Maison Авиньон/Avignon (мод. PRO-L02)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1076,13 +1096,13 @@
           "specs": "массив акации, 132х70х35см, натуральный антик",
           "wholesalePrice": 49110,
           "retailPrice": 85400,
-          "primaryImage": "assets/products/1677/01.webp",
+          "primaryImage": "assets/products/1677/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1677,
           "primaryImageManifest": "data/confirmed-photo-release-batch-19.json",
           "images": [
-            "assets/products/1677/01.webp",
             "assets/products/1677/02.webp",
+            "assets/products/1677/01.webp",
             "assets/products/1677/03.webp"
           ],
           "localImageCount": 3,
@@ -1094,7 +1114,8 @@
             }
           },
           "article": "10946",
-          "supplierName": "Книжный шкаф малый Secret de Maison Авиньон/Avignon (мод. PRO-L01-H132)"
+          "supplierName": "Книжный шкаф малый Secret de Maison Авиньон/Avignon (мод. PRO-L01-H132)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1214,7 +1235,8 @@
             }
           },
           "article": "21269",
-          "supplierName": "Кресло Secret de Maison Каванто/Kavanto"
+          "supplierName": "Кресло Secret de Maison Каванто/Kavanto",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1246,7 +1268,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "15861",
-          "supplierName": "Набор столиков Secret de Maison Руна/Runa (мод. 11870)"
+          "supplierName": "Набор столиков Secret de Maison Руна/Runa (мод. 11870)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1265,18 +1288,19 @@
           "specs": "алюминиевый сплав, 34х17х5,5см, серебряный",
           "wholesalePrice": 1725,
           "retailPrice": 7400,
-          "primaryImage": "assets/products/1546/00-main.webp",
+          "primaryImage": "assets/products/1546/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1546,
           "primaryImageManifest": "data/confirmed-photo-release-batch-17.json",
           "images": [
+            "assets/products/1546/01.webp",
             "assets/products/1546/00-main.webp",
             "assets/products/1546/02.webp",
-            "assets/products/1546/01.webp",
             "assets/products/1546/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1547,
@@ -1286,18 +1310,19 @@
           "specs": "алюминиевый сплав, 34х17х5,5см, золотой",
           "wholesalePrice": 1725,
           "retailPrice": 7400,
-          "primaryImage": "assets/products/1547/00-main.webp",
+          "primaryImage": "assets/products/1547/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1547,
           "primaryImageManifest": "data/confirmed-photo-release-batch-17.json",
           "images": [
-            "assets/products/1547/00-main.webp",
             "assets/products/1547/01.webp",
+            "assets/products/1547/00-main.webp",
             "assets/products/1547/02.webp",
             "assets/products/1547/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1316,13 +1341,13 @@
           "specs": "массив манго/металл, античный белый/черный",
           "wholesalePrice": 61180,
           "retailPrice": 106400,
-          "primaryImage": "assets/products/1718/01.webp",
+          "primaryImage": "assets/products/1718/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1718,
           "primaryImageManifest": "data/confirmed-photo-release-batch-19.json",
           "images": [
-            "assets/products/1718/01.webp",
             "assets/products/1718/02.webp",
+            "assets/products/1718/01.webp",
             "assets/products/1718/03.webp"
           ],
           "localImageCount": 3,
@@ -1334,7 +1359,8 @@
             }
           },
           "article": "25616",
-          "supplierName": "Комод Secret de Maison Вайтвуд/Whitewood (мод.7906)"
+          "supplierName": "Комод Secret de Maison Вайтвуд/Whitewood (мод.7906)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1372,7 +1398,8 @@
             }
           },
           "article": "11287",
-          "supplierName": "Кресло Secret de Maison Мезон/Maison (c подушкой)"
+          "supplierName": "Кресло Secret de Maison Мезон/Maison (c подушкой)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1397,10 +1424,9 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-25.json",
           "images": [
             "assets/products/1692/02.webp",
-            "assets/products/1692/03.webp",
             "assets/products/1692/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 2,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1409,7 +1435,8 @@
             }
           },
           "article": "25627",
-          "supplierName": "Комод Secret de Maison Натурвуд/Naturwood (мод. G07240)"
+          "supplierName": "Комод Secret de Maison Натурвуд/Naturwood (мод. G07240)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1434,17 +1461,17 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-18.json",
           "images": [
             "assets/products/1641/02.webp",
-            "assets/products/1641/03.webp",
             "assets/products/1641/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 2,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
               "label": "натуральный",
               "hex": "#b99b71"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1642,
@@ -1460,17 +1487,17 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-18.json",
           "images": [
             "assets/products/1642/02.webp",
-            "assets/products/1642/03.webp",
             "assets/products/1642/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 2,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
               "label": "натуральный",
               "hex": "#b99b71"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1507,7 +1534,8 @@
             }
           },
           "article": "20460",
-          "supplierName": "Комод Secret de Maison Росвуд/Rosewood (мод. 9806)"
+          "supplierName": "Комод Secret de Maison Росвуд/Rosewood (мод. 9806)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1537,7 +1565,8 @@
             "assets/products/1439/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest"
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1568,7 +1597,8 @@
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "article": "10939",
-          "supplierName": "Стеллаж Secret de Maison Сити/City (мод. CTY L04-80)"
+          "supplierName": "Стеллаж Secret de Maison Сити/City (мод. CTY L04-80)",
+          "galleryVisuallyReviewed": true
         }
       ]
     }
