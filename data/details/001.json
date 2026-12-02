@@ -512,16 +512,16 @@
           "wholesalePrice": 3544,
           "retailPrice": 4790,
           "primaryImage": "assets/products/493/supplier-26023-16ac1ed24f2e.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 493,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/493/supplier-26023-16ac1ed24f2e.webp",
             "assets/products/493/00-front.webp",
             "assets/products/493/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "curated-local-cover",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -529,7 +529,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "2fcc843719f8d80cf70d"
+          "mediaRevision": "2fcc843719f8d80cf70d",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "24b4a535c5041a9ea0aafb9e326a0403555171be",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 491,
@@ -623,12 +628,12 @@
           "primaryImage": "assets/products/495/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 495,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/495/01.webp"
           ],
           "localImageCount": 1,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -636,7 +641,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "f0d906a6bf71a8824819"
+          "mediaRevision": "f0d906a6bf71a8824819",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "cb081b360d44b1dbd145c821b908b0d17e4ae95e",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -3527,14 +3537,19 @@
           "primaryImage": "assets/products/584/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 584,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/584/01.webp"
           ],
           "localImageCount": 1,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "1a74f8b3c90d53eea2dc"
+          "mediaRevision": "1a74f8b3c90d53eea2dc",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "8347ca85935ec8fd5fbba113ce6d5fd600dc21bf",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -3980,19 +3995,24 @@
           "specs": "Тренд, велюр, синий, 49х51х93см",
           "wholesalePrice": 3048,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/602/supplier-24795-54f7c9889e91.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/602/supplier-25231-54f7c9889e91.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 602,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
-            "assets/products/602/supplier-24795-54f7c9889e91.webp",
+            "assets/products/602/supplier-25231-54f7c9889e91.webp",
             "assets/products/602/02.webp",
-            "assets/products/602/supplier-24795-37fa0ac81a35.webp"
+            "assets/products/602/supplier-25231-37fa0ac81a35.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "7c63788621bd4e259122"
+          "mediaRevision": "352425e68da026139a18",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "1df9b2d9e5fc6f3364e6ab17d4c674e43621244c",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 609,
@@ -4515,5 +4535,5 @@
       ]
     }
   },
-  "mediaRevision": "6ccddaf52d21c15a0068"
+  "mediaRevision": "bd52616196837d61754a"
 }

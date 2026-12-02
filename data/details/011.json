@@ -264,19 +264,26 @@
           "specs": "рогожка, меланж, 120х50х10см",
           "wholesalePrice": 2760,
           "retailPrice": 3360,
-          "primaryImage": "assets/products/1418/01.webp",
+          "primaryImage": "assets/products/1418/supplier-25748-73a5dd2d7c6e.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1418,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-24.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1418/supplier-25748-73a5dd2d7c6e.webp",
             "assets/products/1418/01.webp",
-            "assets/products/1418/03.webp",
-            "assets/products/1418/02.webp"
+            "assets/products/1418/03.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25748",
-          "supplierName": "Матрац Виенна/Милано"
+          "supplierName": "Матрац Виенна/Милано",
+          "galleryVisuallyReviewed": true,
+          "primaryImageAudit": {
+            "view": "category-appropriate-full",
+            "gitBlobSha": "e088d783cf5221db8d8338d209ebf5f822dcd7f1",
+            "wholeProduct": true
+          },
+          "mediaRevision": "46e835f464470ea23e46"
         }
       ]
     },
@@ -1657,5 +1664,5 @@
       ]
     }
   },
-  "mediaRevision": "5c038458e1926e52fe27"
+  "mediaRevision": "fe6d2ffcc1b9fd5c7ad1"
 }

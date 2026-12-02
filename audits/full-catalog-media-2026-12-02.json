@@ -4,8 +4,8 @@
   "models": 613,
   "variants": 1466,
   "galleryReferences": 7450,
-  "approvedCovers": 1455,
-  "completedGalleryReviews": 1453,
+  "approvedCovers": 1461,
+  "completedGalleryReviews": 1461,
   "publicationReady": false,
   "rows": [
     {
@@ -2023,7 +2023,11 @@
             "member": "Основное фото.jpg",
             "sha256": "16ac1ed24f2ee5050879d61648653d51318603f9f33cc9afe6ce011795965b55"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-bukle-bezhevyy.html"
       }
     },
     {
@@ -2176,7 +2180,12 @@
         "archiveComplete": true,
         "productPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-bukle-korichnevyy.html",
         "productPageImages": 3,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-bukle-korichnevyy.html",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPageListedImages": 3
       }
     },
     {
@@ -6077,6 +6086,7 @@
         "archiveComplete": true,
         "productPage": "https://tetchair.ru/products/kreslo-kachalka-papasan-w-23-01-b-bez-podushki-cognac-kon-yak-.html",
         "productPageImages": 1,
+        "matchedBy": "catalog-article",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       }
     },
@@ -6119,7 +6129,9 @@
         "archiveComplete": true,
         "productPage": "https://tetchair.ru/products/kreslo-kachalka-papasan-w-23-01-b-bez-podushki-honey-med-.html",
         "productPageImages": 1,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPageListedImages": 1
       }
     },
     {
@@ -6161,7 +6173,9 @@
         "archiveComplete": true,
         "productPage": "https://tetchair.ru/products/kreslo-kachalka-papasan-w-23-01-b-bez-podushki-antique-brown-antichnyy-cherno-korichnevyy-.html",
         "productPageImages": 1,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPageListedImages": 1
       }
     },
     {
@@ -6328,7 +6342,11 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "a4e2b32afd04ea8bbd6d4366e642656c37e9d4a8ac9f4eacdcf9e7786d5a75e0"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-melody-tkan-flok-seryy-cats-29.html"
       }
     },
     {
@@ -9332,6 +9350,10 @@
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 363
         },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-medeo-lt-velyur-korichnevyy-6.html",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       }
     },
@@ -9932,7 +9954,7 @@
       ],
       "decision": {
         "status": "approved-cover",
-        "selected": "assets/products/602/supplier-24795-54f7c9889e91.webp",
+        "selected": "assets/products/602/supplier-25231-54f7c9889e91.webp",
         "gitBlobSha": "1df9b2d9e5fc6f3364e6ab17d4c674e43621244c",
         "view": "front-three-quarter",
         "wholeProduct": true,
@@ -9941,9 +9963,9 @@
       "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "galleryPaths": [
-        "assets/products/602/supplier-24795-54f7c9889e91.webp",
+        "assets/products/602/supplier-25231-54f7c9889e91.webp",
         "assets/products/602/02.webp",
-        "assets/products/602/supplier-24795-37fa0ac81a35.webp"
+        "assets/products/602/supplier-25231-37fa0ac81a35.webp"
       ],
       "galleryBlobs": [
         "1df9b2d9e5fc6f3364e6ab17d4c674e43621244c",
@@ -9951,24 +9973,28 @@
         "70bd055343cfb946da64c537160dccd53de11259"
       ],
       "supplierSearch": {
-        "article": "24795",
-        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=24795&page=1",
-        "supplierName": "Стул обеденный Монте Карло/Monte Carlo Тренд, велюр, синий 24795",
-        "url": "https://price.tetchair.ru/download_photo/?id=24795",
+        "article": "25231",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25231&page=1",
+        "supplierName": "Стул обеденный Монте Карло/Monte Carlo (2шт.в упаковке) Тренд, велюр, синий, 49х51х93см 25231",
+        "url": "https://price.tetchair.ru/download_photo/?id=25231",
         "archiveImagesAvailable": 19,
         "archiveComplete": true,
-        "productPage": "https://tetchair.ru/products/stul-obedennyy-monte-carlo-trend-velyur-blue-siniy-50h55h93.html",
+        "productPage": "https://tetchair.ru/products/stul-obedennyy-monte-carlo-2-sht-v-upakovke-trend-velyur-blue-siniy-49h51h93-sm.html",
         "productPageImages": 19,
         "used": {
-          "assets/products/602/supplier-24795-54f7c9889e91.webp": {
+          "assets/products/602/supplier-25231-54f7c9889e91.webp": {
             "member": "Основное фото.jpg",
             "sha256": "54f7c9889e9197a5ef291f89752fdbfb3163503f46a7851ec7569f367e22e897"
           },
-          "assets/products/602/supplier-24795-37fa0ac81a35.webp": {
+          "assets/products/602/supplier-25231-37fa0ac81a35.webp": {
             "member": "Доп.фото 16.jpg",
             "sha256": "37fa0ac81a3582c4f00783dd5ec48f035776362eb4c56b0194cf8c76f68a8a80"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-monte-carlo-2-sht-v-upakovke-trend-velyur-blue-siniy-49h51h93-sm.html"
       }
     },
     {
@@ -18016,7 +18042,8 @@
             "member": "Доп.фото 10.jpg",
             "sha256": "04b2bb7fa4dc173ac121135e95e06d6bb5a4ade9be5a679278a5b87592100e7d"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -19240,7 +19267,8 @@
             "member": "Доп.фото 13.jpg",
             "sha256": "0c070ca8f9644191f6e2a54a04eb656e52fe949e3bcf3b58387412b9cd5df974"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -20018,7 +20046,8 @@
             "member": "Доп.фото 14.jpg",
             "sha256": "dcd182b9d58ee0085fc9610122a5ca45e9af1c4b92426ca0440d81a665cbb551"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -20678,7 +20707,11 @@
             "member": "Основное фото.jpg",
             "sha256": "33244aabb63bf72a017565905749e4bb4f1848d20a72bec06eedbc2c508e69ba"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-bukle-bezhevyy.html"
       }
     },
     {
@@ -20732,7 +20765,11 @@
             "member": "Доп.фото 10.jpg",
             "sha256": "28d4ae90e814be8e49d6803485970cd7015c913b3cca68dadc4d98ce0b8285c0"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-velyur-bukle-hyp-bezhevyy.html"
       }
     },
     {
@@ -20756,14 +20793,30 @@
         "wholeProduct": true,
         "sourceId": "497"
       },
-      "galleryReview": "awaiting-supplier",
+      "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "galleryBlobs": [
         "d2ecb60af62f172aa17d7ca2e22c4f7b15f281fc"
       ],
       "galleryPaths": [
         "assets/products/497/01.webp"
-      ]
+      ],
+      "singleImageSearchComplete": true,
+      "supplierSearch": {
+        "article": "26027",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=26027&page=1",
+        "supplierName": "Стул обеденный Амура/Amura (2 шт. в упаковке) опора 360, букле, коричневый 26027",
+        "productPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-bukle-korichnevyy.html",
+        "productPageImages": 0,
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-bukle-korichnevyy.html",
+        "productPageListedImages": 1,
+        "archiveSearchResult": "Архив вернул пустой ответ. Единственный кадр карточки подтверждён по миниатюре этой строки фотобанка.",
+        "bankThumbnailSha256": "c9a0544381780416dbfb59b9facfcb330ae2749d7444b423aa3286e172d35fda",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+      }
     },
     {
       "sourceId": "498",
@@ -20816,7 +20869,11 @@
             "member": "Доп.фото 9.jpg",
             "sha256": "8fb5f4ca581bec777b89f180e296e49df0d8904e5d8bb162fe784e094045e99f"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-bukle-olivkovyy.html"
       }
     },
     {
@@ -20864,7 +20921,11 @@
             "member": "Доп.фото 2.jpg",
             "sha256": "429f53c462841e735d7a5fb4792123451deb948cee146e7207e5af90195d828c"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-bukle-seryy.html"
       }
     },
     {
@@ -20918,7 +20979,11 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "b07ff7c9b5a6caeddc487ae251ab047b8381776fc3bb4276884084a7984a54ee"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-amura-amura-2-sht-v-upakovke-opora-360-velyur-bukle-hyp-svetlo-seryy.html"
       }
     },
     {
@@ -21098,6 +21163,7 @@
         "archiveComplete": true,
         "productPage": "https://tetchair.ru/products/kreslo-york-york-velyur-molochnyy-4.html",
         "productPageImages": 1,
+        "matchedBy": "catalog-article",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       }
     },
@@ -22476,7 +22542,8 @@
             "member": "Доп.фото 15.jpg",
             "sha256": "458a0a89a7bed9a9a4b6804b869f8ea04409c0673d1e7f52bf36250326f970a8"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -22530,7 +22597,8 @@
             "member": "Доп.фото 11.jpg",
             "sha256": "ac33b227e481dc01c9205f2f0c9a9ebc40e2cc92c445c91e3a4757cfc1a4357c"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -22621,7 +22689,8 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "5ccb1687688645fa92a4aa8217f903bb1f3f75f40633e04536b541f703f8d9da"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -24025,7 +24094,8 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "dc7fd0b6a631f4a8e786c34a9aff164b02ab4b1d6937b0a979a2ffe0026c37a5"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -24237,7 +24307,8 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "9d494626b09069867ec942a983f38039af50111d12958cb2960ea613b591cddc"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -24468,6 +24539,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=26038",
         "archiveImagesAvailable": 7,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-vel-vet-bezhevyy.html",
+        "productPageImages": 17,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 638
@@ -24485,7 +24558,11 @@
             "member": "Доп.фото 7.jpg",
             "sha256": "dbf97b322ba6e1002a7ba6555a40261369e5f7a72109c9252dfe0f326cef18f2"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-vel-vet-bezhevyy.html"
       }
     },
     {
@@ -24532,6 +24609,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=26039",
         "archiveImagesAvailable": 9,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-vel-vet-seryy.html",
+        "productPageImages": 17,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 639
@@ -24549,7 +24628,11 @@
             "member": "Доп.фото 9.jpg",
             "sha256": "674cc6219f8d7f9dd38a47c706d72b5ac5879f7b5f9d228aefdc468c47cdd912"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-vel-vet-seryy.html"
       }
     },
     {
@@ -24571,10 +24654,44 @@
       ],
       "decision": {
         "status": "search-photobank",
-        "reason": "Confirm exact finish or construction against original supplier material."
+        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
       },
       "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "localReview": "inspected-gallery-and-folder",
+      "supplierSearch": {
+        "article": "25978",
+        "url": "https://price.tetchair.ru/download_photo/?id=25978",
+        "archiveImagesAvailable": 6,
+        "archiveComplete": false,
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25978&page=1",
+        "supplierName": "Кресло Флаффи/Fluffy крестовина 64см, вельвет, бежевый 25978",
+        "matchedBy": "catalog-photoBankCode",
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-krestovina-64sm-vel-vet-bezhevyy.html",
+        "priceListReference": {
+          "date": "2026-12-01",
+          "row": 255,
+          "name": "Кресло Флаффи/Fluffy",
+          "specs": "крестовина 64см, вельвет, бежевый"
+        }
+      },
+      "candidateGallery": [
+        {
+          "path": "assets/products/1784/oct-00-main.webp",
+          "gitBlobSha": "ed5c80ae45916a8522a7b4c6d074fd50d5f3754a"
+        },
+        {
+          "path": "assets/products/1784/oct-02.webp",
+          "gitBlobSha": "85c1e7b9f1798195783089018e50bb7c2140d8f7"
+        },
+        {
+          "path": "assets/products/1784/oct-05.webp",
+          "gitBlobSha": "6523daa586910020333bd6c224e944df6c44931a"
+        },
+        {
+          "path": "assets/products/1784/oct-06.webp",
+          "gitBlobSha": "a6a088fbcf54256c6e182b4580431a6a41acfd8b"
+        }
+      ]
     },
     {
       "sourceId": "1785",
@@ -24595,10 +24712,48 @@
       ],
       "decision": {
         "status": "search-photobank",
-        "reason": "Confirm exact finish or construction against original supplier material."
+        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
       },
       "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "localReview": "inspected-gallery-and-folder",
+      "supplierSearch": {
+        "article": "25979",
+        "url": "https://price.tetchair.ru/download_photo/?id=25979",
+        "archiveImagesAvailable": 18,
+        "archiveComplete": true,
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25979&page=1",
+        "supplierName": "Кресло Флаффи/Fluffy крестовина 64см, вельвет, оранжевый 25979",
+        "matchedBy": "catalog-photoBankCode",
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-krestovina-64sm-vel-vet-oranzhevyy.html",
+        "priceListReference": {
+          "date": "2026-12-01",
+          "row": 256,
+          "name": "Кресло Флаффи/Fluffy",
+          "specs": "крестовина 64см, вельвет, оранжевый"
+        }
+      },
+      "candidateGallery": [
+        {
+          "path": "assets/products/1785/oct-00-main.webp",
+          "gitBlobSha": "0f022e810c77a3eebd70f3cc3ea0b5a3e589074a"
+        },
+        {
+          "path": "assets/products/1785/oct-01.webp",
+          "gitBlobSha": "99bf7352f89dcb2a39c933dbd49aa89a30aba81b"
+        },
+        {
+          "path": "assets/products/1785/oct-02.webp",
+          "gitBlobSha": "aa0b7ccae5e74329b071f37514b8b1ef22e746f7"
+        },
+        {
+          "path": "assets/products/1785/oct-05.webp",
+          "gitBlobSha": "9990fe017a620bda8357c8b9c5e450fe27b94bd5"
+        },
+        {
+          "path": "assets/products/1785/oct-03.webp",
+          "gitBlobSha": "434b0f527724252043a7d951b888714bcc9775b1"
+        }
+      ]
     },
     {
       "sourceId": "1786",
@@ -24619,10 +24774,52 @@
       ],
       "decision": {
         "status": "search-photobank",
-        "reason": "Confirm exact finish or construction against original supplier material."
+        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
       },
       "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "localReview": "inspected-gallery-and-folder",
+      "supplierSearch": {
+        "article": "25980",
+        "url": "https://price.tetchair.ru/download_photo/?id=25980",
+        "archiveImagesAvailable": 18,
+        "archiveComplete": true,
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25980&page=1",
+        "supplierName": "Кресло Флаффи/Fluffy крестовина 64см, вельвет, серый 25980",
+        "matchedBy": "catalog-photoBankCode",
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-krestovina-64sm-vel-vet-seryy.html",
+        "priceListReference": {
+          "date": "2026-12-01",
+          "row": 257,
+          "name": "Кресло Флаффи/Fluffy",
+          "specs": "крестовина 64см, вельвет, серый"
+        }
+      },
+      "candidateGallery": [
+        {
+          "path": "assets/products/1786/oct-00-main.webp",
+          "gitBlobSha": "194324fc4f3ce727a92f5e0102fc5d7443e58860"
+        },
+        {
+          "path": "assets/products/1786/oct-01.webp",
+          "gitBlobSha": "21d7dd38b3ee939a19e14d83533c94295ec4cc9e"
+        },
+        {
+          "path": "assets/products/1786/oct-04.webp",
+          "gitBlobSha": "c4f299c139b3e37791c05bcc63536724c0e82e0d"
+        },
+        {
+          "path": "assets/products/1786/oct-02.webp",
+          "gitBlobSha": "77bc2abf9336b65df68117f14e82402c57b5f08d"
+        },
+        {
+          "path": "assets/products/1786/oct-06.webp",
+          "gitBlobSha": "6da7711377fd5add393b1b90314ae53acc1d2de8"
+        },
+        {
+          "path": "assets/products/1786/oct-05.webp",
+          "gitBlobSha": "434b0f527724252043a7d951b888714bcc9775b1"
+        }
+      ]
     },
     {
       "sourceId": "1787",
@@ -24642,10 +24839,52 @@
       ],
       "decision": {
         "status": "search-photobank",
-        "reason": "Confirm exact finish or construction against original supplier material."
+        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
       },
       "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "localReview": "inspected-gallery-and-folder",
+      "supplierSearch": {
+        "article": "25981",
+        "url": "https://price.tetchair.ru/download_photo/?id=25981",
+        "archiveImagesAvailable": 6,
+        "archiveComplete": false,
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25981&page=1",
+        "supplierName": "Кресло Флаффи/Fluffy крестовина 64см, вельвет, коричневый 25981",
+        "matchedBy": "catalog-article",
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-krestovina-64sm-vel-vet-korichnevyy.html",
+        "priceListReference": {
+          "date": "2026-12-01",
+          "row": 258,
+          "name": "Кресло Флаффи/Fluffy",
+          "specs": "крестовина 64см, вельвет, коричневый"
+        }
+      },
+      "candidateGallery": [
+        {
+          "path": "assets/products/1787/december-20261201-00.webp",
+          "gitBlobSha": "e7fdadd403f3a7687902a02f277ee5c0a5dbee22"
+        },
+        {
+          "path": "assets/products/1787/december-20261201-01.webp",
+          "gitBlobSha": "8d627bbfffcd8c8629a34e39282f936035e91e5d"
+        },
+        {
+          "path": "assets/products/1787/december-20261201-03.webp",
+          "gitBlobSha": "9fc2157922478f56ac858867b8400c27b47b5051"
+        },
+        {
+          "path": "assets/products/1787/december-20261201-02.webp",
+          "gitBlobSha": "ad5e2a27499d25e5e70bcba6aebe9be52452ed41"
+        },
+        {
+          "path": "assets/products/1787/december-20261201-04.webp",
+          "gitBlobSha": "730898cc21537c0f3e467cb5a7a7b07b4d822f16"
+        },
+        {
+          "path": "assets/products/1787/december-20261201-05.webp",
+          "gitBlobSha": "f48e23e8bfe8bd53127b5e55278dd2c7bd3f9958"
+        }
+      ]
     },
     {
       "sourceId": "951",
@@ -24954,6 +25193,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=24992",
         "archiveImagesAvailable": 11,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/stul-obedennyy-medeo-povorotnyy-mehanizm-360-velyur-deep-forest-izumrud-.html",
+        "productPageImages": 14,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 359
@@ -24967,7 +25208,11 @@
             "member": "Доп.фото 11.jpg",
             "sha256": "c8c3c1e3fee23c4bd474ff1d0a8a31e76c933ad870bfee86a2f4bc23bf264054"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-medeo-povorotnyy-mehanizm-360-velyur-deep-forest-izumrud-.html"
       }
     },
     {
@@ -25047,6 +25292,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=24994",
         "archiveImagesAvailable": 10,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/stul-obedennyy-medeo-povorotnyy-mehanizm-360-velyur-seryy-29.html",
+        "productPageImages": 14,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 361
@@ -25060,7 +25307,11 @@
             "member": "Доп.фото 10.jpg",
             "sha256": "b932cfee920b23c6ce9e7ea371d186e7949e42fa9d01a36f722585c906ec34f3"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-medeo-povorotnyy-mehanizm-360-velyur-seryy-29.html"
       }
     },
     {
@@ -25818,7 +26069,14 @@
         "url": "https://price.tetchair.ru/download_photo/?id=18287",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "productPage": "https://tetchair.ru/products/stul-chilly-max-1-sht-v-upakovke-velyur-metall-45-h-59-h-88-sm-slivovyy-16-chernyy-.html",
+        "productPageImages": 1,
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-chilly-max-1-sht-v-upakovke-velyur-metall-45-h-59-h-88-sm-slivovyy-16-chernyy-.html",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPageListedImages": 1
       }
     },
     {
@@ -26454,6 +26712,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=14452",
         "archiveImagesAvailable": 15,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-urban-low-kozh-zam-bezhevyy-36-34.html",
+        "productPageImages": 16,
         "used": {
           "assets/products/1105/supplier-14452-77ca0ad187ed.webp": {
             "member": "Основное фото.jpg",
@@ -26471,7 +26731,8 @@
             "member": "Доп.фото 15.jpg",
             "sha256": "9936b83169f3e46ee20faee8b65d4a3e465f8b5a3adf8a88767f56f1fb2b74fe"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -26518,6 +26779,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=14460",
         "archiveImagesAvailable": 7,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-urban-low-kozh-zam-chernyy-36-6.html",
+        "productPageImages": 15,
         "used": {
           "assets/products/1106/supplier-14460-d9e6d9eec2f5.webp": {
             "member": "Основное фото.jpg",
@@ -26531,7 +26794,8 @@
             "member": "Доп.фото 7.jpg",
             "sha256": "41833bb4657bdb31d9bb029df04cd344bdc3590227e765ef70ebadaa547ef23c"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -26574,6 +26838,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25978",
         "archiveImagesAvailable": 6,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-fluffy-flaffi-krestovina-64sm-vel-vet-bezhevyy.html",
+        "productPageImages": 18,
         "used": {
           "assets/products/294/supplier-25978-49143a3d299f.webp": {
             "member": "Основное фото.jpg",
@@ -26583,7 +26849,8 @@
             "member": "Доп.фото 5.jpg",
             "sha256": "d974a2df3a42ec2b2b1d5e972f1ccadb138c9c69ce7026ae109ea4acaf62af59"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -26750,6 +27017,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=24996",
         "archiveImagesAvailable": 14,
         "archiveComplete": true,
+        "productPage": "https://tetchair.ru/products/stul-obedennyy-sweet-povorotnyy-mehanizm-360-velyur-deep-forest-izumrud-.html",
+        "productPageImages": 14,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 380
@@ -26763,7 +27032,11 @@
             "member": "Доп.фото 11.jpg",
             "sha256": "c8c3c1e3fee23c4bd474ff1d0a8a31e76c933ad870bfee86a2f4bc23bf264054"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-sweet-povorotnyy-mehanizm-360-velyur-deep-forest-izumrud-.html"
       }
     },
     {
@@ -26806,6 +27079,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=24997",
         "archiveImagesAvailable": 10,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/stul-obedennyy-sweet-povorotnyy-mehanizm-360-velyur-bezhevyy-7.html",
+        "productPageImages": 13,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 381
@@ -26819,7 +27094,11 @@
             "member": "Доп.фото 10.jpg",
             "sha256": "c8c3c1e3fee23c4bd474ff1d0a8a31e76c933ad870bfee86a2f4bc23bf264054"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-sweet-povorotnyy-mehanizm-360-velyur-bezhevyy-7.html"
       }
     },
     {
@@ -27120,6 +27399,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=15471",
         "archiveImagesAvailable": 10,
         "archiveComplete": true,
+        "productPage": "https://tetchair.ru/products/stul-revo-mod-7033-tkan-metall-47h54h82-sm-vysota-do-siden-ya-47-sm-korichnevyy-barkhat-11-chernyy.html",
+        "productPageImages": 10,
         "used": {
           "assets/products/474/supplier-15471-c6c911d4e60b.webp": {
             "member": "Основное фото.jpg",
@@ -27129,7 +27410,8 @@
             "member": "Доп.фото 10.jpg",
             "sha256": "129245525709e0e47c70b8f37fba5cbed420a3a4e4d78258ce271b12e65f3667"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -27285,6 +27567,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=21646",
         "archiveImagesAvailable": 8,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-aviator-flok-tkan-oliva-seryy-seryy-23-29-w-12.html",
+        "productPageImages": 15,
         "used": {
           "assets/products/1214/supplier-21646-b55827ce20bd.webp": {
             "member": "Основное фото.jpg",
@@ -27294,7 +27578,8 @@
             "member": "Доп.фото 5.jpg",
             "sha256": "a3dc8a56e1240cce028cfd6d52c5969a89b4ce1ab2f6a60be0a3e84b13020620"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -28104,12 +28389,16 @@
       "galleryPaths": [
         "assets/products/883/supplier-21617-67b28cb2961b.webp",
         "assets/products/883/02.webp",
-        "assets/products/883/01.webp"
+        "assets/products/883/01.webp",
+        "assets/products/883/supplier-21617-2669a2853332.webp",
+        "assets/products/883/supplier-21617-6d8c65304ec5.webp"
       ],
       "galleryBlobs": [
         "6b09274a3fce6ebf7a7b2f84ea3f4941ae150525",
         "ab5d3b2cf520ec73770b65a3229e336b3afea536",
-        "7d73f9be496baa29f134c535069856bbfb68c5cc"
+        "7d73f9be496baa29f134c535069856bbfb68c5cc",
+        "94e459420877baaeab338a2477d55d6b8a365ddd",
+        "d1d608410e8f52b402440dab1edfc89922d038a7"
       ],
       "supplierSearch": {
         "article": "21617",
@@ -28118,12 +28407,23 @@
         "url": "https://price.tetchair.ru/download_photo/?id=21617",
         "archiveImagesAvailable": 2,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-cloude-home-tkan-sero-bezhevyy-3m-16-2.html",
+        "productPageImages": 15,
         "used": {
           "assets/products/883/supplier-21617-67b28cb2961b.webp": {
             "member": "Основное фото.jpg",
             "sha256": "67b28cb2961b0b8c36047f307a9216f20da320d6dcf1528e9e15ac501b3e01c7"
+          },
+          "assets/products/883/supplier-21617-2669a2853332.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/54475/54475-07901124cebc9812cc6f33800715e73c.jpg?r=1769518607",
+            "sha256": "2669a2853332a4742ae887799c02a44ad9cd1211802947351e4c13bc33ef894a"
+          },
+          "assets/products/883/supplier-21617-6d8c65304ec5.webp": {
+            "member": "https://tetchair.ru/netcat_files/960631/387408/Kreslo_CLOUDE_HOME.jpg",
+            "sha256": "6d8c65304ec57ad20f414ceb5860f9f5f021b5dbb43dbfa373d965fc96c492f6"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -28204,6 +28504,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25916",
         "archiveImagesAvailable": 9,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-cloude-home-klaud-houm-metall-kapuchino-bukle-korichnevyy.html",
+        "productPageImages": 14,
         "used": {
           "assets/products/885/supplier-25916-ba71fbdbd44d.webp": {
             "member": "Основное фото.jpg",
@@ -28217,7 +28519,8 @@
             "member": "Доп.фото 8.jpg",
             "sha256": "c7297575d3b9fdd77e8f1f09157c4530a56393d14298f77411965ec01bbaa2de"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -31793,6 +32096,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=12489",
         "archiveImagesAvailable": 12,
         "archiveComplete": true,
+        "productPage": "https://tetchair.ru/products/stul-opera-op-sc-derevo-geveya-45h53h97sm-ivory-white-slonovaya-kost-2-5-tkan-bezhevaya-risunok-zolotistyy-180-9.html",
+        "productPageImages": 12,
         "used": {
           "assets/products/232/supplier-12489-7a58249cd108.webp": {
             "member": "Основное фото.jpg",
@@ -31802,7 +32107,8 @@
             "member": "Доп.фото 7.jpg",
             "sha256": "a77e469689ebcc2dfb6b3b90261309f5cb4b6028052383acc3ae6088063e97e2"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -31820,7 +32126,7 @@
       ],
       "decision": {
         "status": "approved-cover",
-        "selected": "assets/products/233/supplier-12489-7a58249cd108.webp",
+        "selected": "assets/products/233/supplier-19445-7a58249cd108.webp",
         "gitBlobSha": "957927f382ee265df01cfe07186d44fa1fc673d4",
         "view": "front-three-quarter",
         "wholeProduct": true,
@@ -31829,9 +32135,9 @@
       "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "galleryPaths": [
-        "assets/products/233/supplier-12489-7a58249cd108.webp",
+        "assets/products/233/supplier-19445-7a58249cd108.webp",
         "assets/products/233/02.webp",
-        "assets/products/233/supplier-12489-572eb79f7585.webp"
+        "assets/products/233/supplier-19445-572eb79f7585.webp"
       ],
       "galleryBlobs": [
         "957927f382ee265df01cfe07186d44fa1fc673d4",
@@ -31839,22 +32145,26 @@
         "3b5870b495a5df7d697bf3f2007b88ca4e02dfca"
       ],
       "supplierSearch": {
-        "article": "12489",
-        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=12489&page=1",
-        "supplierName": "Стул Опера/Opera (OP-SC) дерево гевея, 45х53х97см, слоновая кость 2-5, ткань бежевая,рисунок золотистый 180-09 12489",
-        "url": "https://price.tetchair.ru/download_photo/?id=12489",
-        "archiveImagesAvailable": 5,
-        "archiveComplete": false,
+        "article": "19445",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=19445&page=1",
+        "supplierName": "Стул Опера/Opera (OP-SC)/1 шт. в упаковке дерево гевея, 45х53х97см, слоновая кость 2-5, ткань бежевая, рисунок золотистый 180-9 19445",
+        "url": "https://price.tetchair.ru/download_photo/?id=19445",
+        "archiveImagesAvailable": 12,
+        "archiveComplete": true,
         "used": {
-          "assets/products/233/supplier-12489-7a58249cd108.webp": {
+          "assets/products/233/supplier-19445-7a58249cd108.webp": {
             "member": "Основное фото.jpg",
             "sha256": "7a58249cd108d8aa820b671fd0f9429a2b4349b590c28e185d7d538c5626417d"
           },
-          "assets/products/233/supplier-12489-572eb79f7585.webp": {
+          "assets/products/233/supplier-19445-572eb79f7585.webp": {
             "member": "Доп.фото 5.jpg",
             "sha256": "572eb79f758516ee006b442f63a57659029cb5b9f13ae3919d460822e9ad8b83"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-opera-op-sc-1-sht-v-upakovke-derevo-geveya-45h53h97sm-ivory-white-slonovaya-kost-2-5-tkan-bezhevaya-risunok-zolotistyy-180-9.html"
       }
     },
     {
@@ -31872,7 +32182,7 @@
       ],
       "decision": {
         "status": "approved-cover",
-        "selected": "assets/products/688/supplier-14179-e08c38113122.webp",
+        "selected": "assets/products/688/supplier-15351-e08c38113122.webp",
         "gitBlobSha": "b9ba63dcf213d448824734ec8d37f7c1d4ff2635",
         "view": "front-three-quarter",
         "wholeProduct": true,
@@ -31881,9 +32191,9 @@
       "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "galleryPaths": [
-        "assets/products/688/supplier-14179-e08c38113122.webp",
+        "assets/products/688/supplier-15351-e08c38113122.webp",
         "assets/products/688/02.webp",
-        "assets/products/688/supplier-14179-0d6593de5c26.webp"
+        "assets/products/688/supplier-15351-0d6593de5c26.webp"
       ],
       "galleryBlobs": [
         "b9ba63dcf213d448824734ec8d37f7c1d4ff2635",
@@ -31891,22 +32201,26 @@
         "4221f71d35d408f188e490cf1e53e77f8d8247b4"
       ],
       "supplierSearch": {
-        "article": "14179",
-        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=14179&page=1",
-        "supplierName": "Стул Синди Айрон Чаир Имс/Cindy Iron Chair Eames (мод.002) металл, пластик, 51х46х82,5, белый 14179",
-        "url": "https://price.tetchair.ru/download_photo/?id=14179",
+        "article": "15351",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=15351&page=1",
+        "supplierName": "Стул Синди Айрон Чаир Имс/Cindy Iron Chair Eames (мод.002)/1 шт. в упаковке металл, пластик, 51х46х82,5, белый 15351",
+        "url": "https://price.tetchair.ru/download_photo/?id=15351",
         "archiveImagesAvailable": 8,
         "archiveComplete": true,
         "used": {
-          "assets/products/688/supplier-14179-e08c38113122.webp": {
+          "assets/products/688/supplier-15351-e08c38113122.webp": {
             "member": "Основное фото.jpg",
             "sha256": "e08c381131225dc732754818ca7e63b371c58675db7905fdcae9f6968254c0a3"
           },
-          "assets/products/688/supplier-14179-0d6593de5c26.webp": {
+          "assets/products/688/supplier-15351-0d6593de5c26.webp": {
             "member": "Доп.фото 7.jpg",
             "sha256": "0d6593de5c26124c3fe3ac13ca790ca97621ff2d34dc4f21c1acce98bc934097"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-secret-de-maison-cindy-iron-chair-eames-mod-002-1-sht-v-upakovke-metall-plastik-51x46x82-5-belyy.html"
       }
     },
     {
@@ -32314,7 +32628,14 @@
         "url": "https://price.tetchair.ru/download_photo/?id=21422",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "productPage": "https://tetchair.ru/products/stul-chilly-mod-7094-1-1-sht-v-upakovke-vel-vet-metall-44-5h52-5h86-sm-beige-bezhevyy-hlr8-chernyy.html",
+        "productPageImages": 1,
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-chilly-mod-7094-1-1-sht-v-upakovke-vel-vet-metall-44-5h52-5h86-sm-beige-bezhevyy-hlr8-chernyy.html",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPageListedImages": 1
       }
     },
     {
@@ -33725,7 +34046,11 @@
             "member": "Основное фото.jpg",
             "sha256": "7d5fbf802b1136cafc402e77680d4bff865035a6b013986fef458c68eb02a7da"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-dublin-dublin-opora-360-bukle-bezhevyy.html"
       }
     },
     {
@@ -34050,7 +34375,11 @@
             "member": "Доп.фото 6.jpg",
             "sha256": "c43e94c64bb08553589f4896dc7d9d9566fc5ad94d49bdf1c278c4e4dd257f9a"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-zero-flok-oranzhevyy-18.html"
       }
     },
     {
@@ -34307,6 +34636,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25531",
         "archiveImagesAvailable": 13,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-eton-metalbl-5d-tkan-seryy-kub-05.html",
+        "productPageImages": 29,
         "used": {
           "assets/products/999/supplier-25531-35152d41198e.webp": {
             "member": "Основное фото.jpg",
@@ -34320,7 +34651,8 @@
             "member": "Доп.фото 13.jpg",
             "sha256": "a24b2b2fd4ff166e009b2079719f4ffde8c5d7648ead9afb2378bed5ac5de1f2"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -34350,13 +34682,19 @@
         "assets/products/1000/supplier-25532-f1c42097dd3d.webp",
         "assets/products/1000/01.webp",
         "assets/products/1000/02.webp",
-        "assets/products/1000/03.webp"
+        "assets/products/1000/03.webp",
+        "assets/products/1000/supplier-25532-ca137b3dabb0.webp",
+        "assets/products/1000/supplier-25532-e15993c323b9.webp",
+        "assets/products/1000/supplier-25532-8c09f7bdcedd.webp"
       ],
       "galleryBlobs": [
         "0ad11ffb5025df0bc559b39c6e6e6eae71b94db9",
         "9292a7f4230036f02a794f1ce3f48b5c74aa7116",
         "2ac030ecb8a477e8e14dff79a8baebf993038cb6",
-        "a6c39cea6932ab4806c9be5a2af8ea2ca79da53f"
+        "a6c39cea6932ab4806c9be5a2af8ea2ca79da53f",
+        "d1ea2dee60b957dbe9c5687323f7a2df5deb45e9",
+        "ce27f0e9c0624a17949c8a66bf9030f1d69c52d9",
+        "87ea6fc58e753775360217f76d24e0bbe3394483"
       ],
       "supplierSearch": {
         "article": "25532",
@@ -34365,12 +34703,27 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25532",
         "archiveImagesAvailable": 6,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-eton-metalbl-5d-tkan-svetlo-korichnevyy-kub-03.html",
+        "productPageImages": 24,
         "used": {
           "assets/products/1000/supplier-25532-f1c42097dd3d.webp": {
             "member": "Основное фото.jpg",
             "sha256": "f1c42097dd3db54b8c43df925ed2dbf8c92930127187e0ffde53b12544d55b75"
+          },
+          "assets/products/1000/supplier-25532-ca137b3dabb0.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/72522/72522-75222863b3518423929b9f40812e13de.jpg?r=1769150543",
+            "sha256": "ca137b3dabb04eda2362e5c580ce5f5a91ef3a7eaa5024f26f9d3e86c4224840"
+          },
+          "assets/products/1000/supplier-25532-e15993c323b9.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/72522/72522-aaae6cfeeb93d7ef054886edff20d9e7.jpg?r=1769150543",
+            "sha256": "e15993c323b9a51d05c553471e668117c094317c04ec17380b71b6c28d1e6bfe"
+          },
+          "assets/products/1000/supplier-25532-8c09f7bdcedd.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/72522/72522-4df3de3b963c5ebe843e06f34a9b95c4.jpg?r=1777473687",
+            "sha256": "8c09f7bdceddaf62abacfe4013d554bedfb5750dc647e0fc62c134d15ac3070c"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -34426,7 +34779,8 @@
             "member": "Доп.фото 8.jpg",
             "sha256": "eb437e721c43fed73d56b6c66fc8b5591341140c389156cf63f8c1cf6220b81a"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -34624,7 +34978,8 @@
             "member": "Доп.фото 6.jpg",
             "sha256": "44eec23818774d9c07ebd592152cf526d9a85a1a2f4809e36ff24df4bb470747"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -34717,6 +35072,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25479",
         "archiveImagesAvailable": 6,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-lutz-luts-hrom-velyur-bukle-vt-shape-wood-rose.html",
+        "productPageImages": 17,
         "used": {
           "assets/products/1025/supplier-25479-2c945b58461f.webp": {
             "member": "Основное фото.jpg",
@@ -34730,7 +35087,8 @@
             "member": "Доп.фото 6.jpg",
             "sha256": "84d36cc2585b82881faaf554ff5b0060600838dc5d1e1352a07519a2991e961f"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -35021,6 +35379,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25043",
         "archiveImagesAvailable": 12,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-oreon-metalbl-velyur-seryy-29.html",
+        "productPageImages": 16,
         "used": {
           "assets/products/1040/supplier-25043-e5b2ab8c37c1.webp": {
             "member": "Основное фото.jpg",
@@ -35038,7 +35398,11 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "61ca61f08f8fd2c0bbcf042ee9cc3c33a5691767550324bc20a439d1b167f31c"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-oreon-metalbl-velyur-seryy-29.html"
       }
     },
     {
@@ -35181,6 +35545,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25083",
         "archiveImagesAvailable": 15,
         "archiveComplete": true,
+        "productPage": "https://tetchair.ru/products/kreslo-parma-22-velyur-tkan-bezhevyy-bronza-7-tw-21.html",
+        "productPageImages": 15,
         "used": {
           "assets/products/1046/supplier-25083-87415fae37e2.webp": {
             "member": "Основное фото.jpg",
@@ -35202,7 +35568,8 @@
             "member": "Доп.фото 15.jpg",
             "sha256": "48e351a19f6ba4a297ac1ab8e8b760a1882c5407c803003f67c15ede6135bc84"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -35291,6 +35658,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=19123",
         "archiveImagesAvailable": 14,
         "archiveComplete": true,
+        "productPage": "https://tetchair.ru/products/stol-obedennyy-oslo-ldsp-110-145x68-6x75-5-sm-belyy-beton.html",
+        "productPageImages": 15,
         "used": {
           "assets/products/71/supplier-19123-cf186c77cbef.webp": {
             "member": "Доп.фото 4.jpg",
@@ -35304,7 +35673,8 @@
             "member": "Доп.фото 15.jpg",
             "sha256": "c7079cac3e8e610cd357845c534bc3afc1227306404270402b4e23700663494a"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -35468,6 +35838,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25679",
         "archiveImagesAvailable": 5,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-planet-metalbl-tkan-svetlo-korichnevyy-kub-03.html",
+        "productPageImages": 18,
         "used": {
           "assets/products/1050/supplier-25679-74e57621667f.webp": {
             "member": "Основное фото.jpg",
@@ -35477,7 +35849,8 @@
             "member": "Доп.фото 5.jpg",
             "sha256": "04d997d42d05f6772c905d43efeb8e37e2acbde56faa2daf37c51db1a40d537e"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -35583,7 +35956,8 @@
             "member": "Доп.фото 6.jpg",
             "sha256": "c92a140b0b0765dfa1283d1b4ca8f29ee6826ff6eefa83727c4f06c09116477d"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -35657,7 +36031,8 @@
             "member": "Доп.фото 14.jpg",
             "sha256": "56fb4f89f69233d85c8aa432147370c736d82e5a6defa197c8c8cc826f057d5d"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -36154,7 +36529,8 @@
             "member": "Доп.фото 15.jpg",
             "sha256": "b558fc6f705a18e7dd5f3915ad6821d249e8c1ef1410410fff301041c750b80a"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -36318,7 +36694,8 @@
             "member": "Основное фото.jpg",
             "sha256": "a4cf81852b5f46cb3c013e994955bb774c1fbe756c9fc24c164ba38989d80411"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -36446,7 +36823,8 @@
             "member": "Основное фото.jpg",
             "sha256": "bd8c629fb36714e57cc62222bf368ad82a3d2ba01c8851ab05358940560e29c7"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -36671,7 +37049,8 @@
             "member": "Доп.фото 14.jpg",
             "sha256": "320b37e9e885dbc790ce13caf1716f2fd45ce1ec88b35935ff86e6b0b47d4633"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -36745,7 +37124,8 @@
             "member": "Доп.фото 14.jpg",
             "sha256": "320b37e9e885dbc790ce13caf1716f2fd45ce1ec88b35935ff86e6b0b47d4633"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -36950,7 +37330,8 @@
             "member": "Доп.фото 15.jpg",
             "sha256": "0b5cb3090636ab0c58674cb7d1c9de109634021f80833e3beaae09adf17f8027"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -37298,7 +37679,8 @@
             "member": "Доп.фото 12.jpg",
             "sha256": "55cdba2516406c34acb25668de36a7ea908c67688cc839ef60da5c8b15b84417"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -37411,7 +37793,7 @@
       ],
       "decision": {
         "status": "approved-cover",
-        "selected": "assets/products/783/supplier-12649-18cfee5e78fb.webp",
+        "selected": "assets/products/783/supplier-14206-18cfee5e78fb.webp",
         "gitBlobSha": "21694380636ad5f4a8bc28b7187b2f8e606654e7",
         "view": "front-three-quarter",
         "wholeProduct": true,
@@ -37420,9 +37802,9 @@
       "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "galleryPaths": [
-        "assets/products/783/supplier-12649-18cfee5e78fb.webp",
+        "assets/products/783/supplier-14206-18cfee5e78fb.webp",
         "assets/products/783/02.webp",
-        "assets/products/783/supplier-12649-6e2adbbcde5e.webp"
+        "assets/products/783/supplier-14206-6e2adbbcde5e.webp"
       ],
       "galleryBlobs": [
         "21694380636ad5f4a8bc28b7187b2f8e606654e7",
@@ -37430,22 +37812,26 @@
         "f211e079e1de24f7705de3663208be3d2f272854"
       ],
       "supplierSearch": {
-        "article": "12649",
-        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=12649&page=1",
-        "supplierName": "Стул Тулип/Tulip (мод.73) дерево/пластик/ПУ, 48,5х52,5х83см, белый 12649",
-        "url": "https://price.tetchair.ru/download_photo/?id=12649",
+        "article": "14206",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=14206&page=1",
+        "supplierName": "Стул Тулип/Tulip (мод.73)/1 шт. в упаковке дерево/пластик/ПУ, 48,5х52,5х83см, белый 14206",
+        "url": "https://price.tetchair.ru/download_photo/?id=14206",
         "archiveImagesAvailable": 13,
         "archiveComplete": true,
         "used": {
-          "assets/products/783/supplier-12649-18cfee5e78fb.webp": {
+          "assets/products/783/supplier-14206-18cfee5e78fb.webp": {
             "member": "Основное фото.jpg",
             "sha256": "18cfee5e78fba472888ceb0cafbcffe4df4d768d98e028417d136d0119cedd61"
           },
-          "assets/products/783/supplier-12649-6e2adbbcde5e.webp": {
+          "assets/products/783/supplier-14206-6e2adbbcde5e.webp": {
             "member": "Доп.фото 11.jpg",
             "sha256": "6e2adbbcde5eea042b269a0b09c30348ec0f4ddd7c962dccc5bc91ec91d67e7f"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-secret-de-maison-tulip-mod-73-1-sht-v-upakovke-derevo-plastik-pu-48-5-52-5-83cm-belyy.html"
       }
     },
     {
@@ -37816,13 +38202,19 @@
         "assets/products/1164/supplier-20516-4aca9b3ab583.webp",
         "assets/products/1164/01.webp",
         "assets/products/1164/02.webp",
-        "assets/products/1164/03.webp"
+        "assets/products/1164/03.webp",
+        "assets/products/1164/supplier-20516-db7892374995.webp",
+        "assets/products/1164/supplier-20516-f5397d654f2c.webp",
+        "assets/products/1164/supplier-20516-3e5c54b16476.webp"
       ],
       "galleryBlobs": [
         "2615759eed59de59c0f07fb289de177e8018ed3c",
         "d55b2bd5344245461c823ee1a6c22ba03d53618c",
         "b7735f3e209e433d8414f73aaa5311522de16a91",
-        "2b81a43db97d1e9b12c6529d2817b3d56ccec104"
+        "2b81a43db97d1e9b12c6529d2817b3d56ccec104",
+        "519a8ff9c140d8bd0a6b3b0cb7b436cab0985dce",
+        "eb00c9c8e181b778bb10874602cc4b7887825fc6",
+        "0c147dfaf5c569145ffc86407ed531cea91014d4"
       ],
       "supplierSearch": {
         "article": "20516",
@@ -37831,6 +38223,8 @@
         "url": "https://price.tetchair.ru/download_photo/?id=20516",
         "archiveImagesAvailable": 3,
         "archiveComplete": false,
+        "productPage": "https://tetchair.ru/products/kreslo-kiddy-kozh-zam-biryuzovyy.html",
+        "productPageImages": 13,
         "priceListReference": {
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 786
@@ -37839,8 +38233,24 @@
           "assets/products/1164/supplier-20516-4aca9b3ab583.webp": {
             "member": "Основное фото.jpg",
             "sha256": "4aca9b3ab583273f010940383468e2ba6417e88113bbea5e570a52c085d3669d"
+          },
+          "assets/products/1164/supplier-20516-db7892374995.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/52094/52094-49b2b0e1a4a8b39e20e404b25a255071.jpg?r=1692378805",
+            "sha256": "db789237499548e0b8ed957d7aa59c70a91c51a48934a61b2d94adcbc48c8dde"
+          },
+          "assets/products/1164/supplier-20516-f5397d654f2c.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/52094/52094-4093a0128cae79afaba903cd4e2eeca6.jpg?r=1697380372",
+            "sha256": "f5397d654f2c2bb2936aed9476f13744d3b0d2c8506612e2483379fe242c00a0"
+          },
+          "assets/products/1164/supplier-20516-3e5c54b16476.webp": {
+            "member": "https://tetchair.ru/netcat_files/multifile/268/52094/52094-0f1b5d739e662dc69605be1c12ae68e4.jpg?r=1697380372",
+            "sha256": "3e5c54b164763104da8858ddaa79d90d5218041e073aad1e759b7c7205de44d5"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-kiddy-kozh-zam-biryuzovyy.html"
       }
     },
     {
@@ -37960,7 +38370,8 @@
             "member": "Доп.фото 17.jpg",
             "sha256": "9479889096178ae1346baa830e4d048e749f18986720cc5a5174595e3182002a"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -38454,7 +38865,8 @@
             "member": "Основное фото.jpg",
             "sha256": "41834fe7db932f3c21f2578d68afe204783051ce8fcee34be09f9efba138f7a1"
           }
-        }
+        },
+        "matchedBy": "catalog-photoBankCode"
       }
     },
     {
@@ -38616,7 +39028,8 @@
             "member": "Доп.фото 5.jpg",
             "sha256": "424e13b88c9205f9149f4771abfbe109905ff9af0467fbb2e3fee297c396db0f"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -39078,7 +39491,8 @@
             "member": "Доп.фото 21.jpg",
             "sha256": "029c519fd6a55014ff025cd158cfca0dfb55b6324dd38d697651432020801234"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -39372,7 +39786,11 @@
             "member": "Доп.фото 7.jpg",
             "sha256": "57cef6e3cd0c56ec3693b26b3b0c130ef8d9ed47060ab6e11f7be4a4da2921a5"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-diamante-myagkoe-sidenie-buk-42x42x85sm-korichnevyy-tkan-rogozhka-seryy.html"
       }
     },
     {
@@ -39424,7 +39842,11 @@
             "member": "Доп.фото 7.jpg",
             "sha256": "57cef6e3cd0c56ec3693b26b3b0c130ef8d9ed47060ab6e11f7be4a4da2921a5"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-diamante-myagkoe-sidenie-1-sht-v-upakovke-buk-42x42x85sm-korichnevyy-tkan-wool-dimgrey-seryy.html"
       }
     },
     {
@@ -42617,7 +43039,8 @@
             "member": "Доп.фото 20.jpg",
             "sha256": "c36e4c363307b37e8729d817f4b70d929a13826e16e9b2a38c584ef4dfde4ebf"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -42949,14 +43372,28 @@
         "wholeProduct": true,
         "sourceId": "1127"
       },
-      "galleryReview": "awaiting-supplier",
+      "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "galleryBlobs": [
         "bed77e47f57f10b7ec2b9eb31fbfb5d517654dfc"
       ],
       "galleryPaths": [
         "assets/products/1127/01.webp"
-      ]
+      ],
+      "singleImageSearchComplete": true,
+      "supplierSearch": {
+        "article": "25172",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25172&page=1",
+        "supplierName": "Кресло СН747 хром ткань, черный, 2603 25172",
+        "url": "https://price.tetchair.ru/download_photo/?id=25172",
+        "archiveImagesAvailable": 1,
+        "archiveComplete": true,
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/kreslo-sn747-hrom-tkan-chernyy-2603.html",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+      }
     },
     {
       "sourceId": "97",
@@ -43362,7 +43799,11 @@
             "member": "Доп.фото 13.jpg",
             "sha256": "16f26fda3eacb506cc20c5145d4cd9a5f1b73fd887946538b0c083bfcfa9526b"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-stuttgart-mod-74--1-sht-v-upakovke-vel-vet-derevo-bereza-metall-50-h-47-h-73-sm-seryy-hlr-24-natural-nyy-.html"
       }
     },
     {
@@ -45500,7 +45941,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=5000",
         "archiveImagesAvailable": 3,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/ct-8162-stul-s-myagkim-siden-em-derevo-geveya-52h42h94sm-temnyy-dub-tkan-bezhevaya.html",
+        "productPageListedImages": 3
       }
     },
     {
@@ -45621,6 +46065,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=1773",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/mebel-nyy-remeshok-57-sm-natur-kozha-svetlo-korichnevyy.html",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       }
     },
@@ -45723,7 +46171,13 @@
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 1028
         },
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/mebel-nyy-remeshok-57-sm-57-sm-ekosherst-korichnevyy-1811-5.html",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/mebel-nyy-remeshok-57-sm-57-sm-ekosherst-korichnevyy-1811-5.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -47602,11 +48056,44 @@
         "assets/products/196/01.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "No confirmed full front three-quarter in local gallery/folder."
+        "status": "approved-cover",
+        "selected": "assets/products/196/supplier-12820-e91435b9ca04.webp",
+        "gitBlobSha": "cda92c4b1a0eb41d71e1f4b02673478b9ba53500",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "196"
       },
-      "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "galleryReview": "approved",
+      "localReview": "inspected-gallery-and-folder",
+      "galleryPaths": [
+        "assets/products/196/supplier-12820-e91435b9ca04.webp",
+        "assets/products/196/02.webp",
+        "assets/products/196/supplier-12820-fa2834289baa.webp"
+      ],
+      "galleryBlobs": [
+        "cda92c4b1a0eb41d71e1f4b02673478b9ba53500",
+        "de99961eed50548587645ecfeaf6d84db1b01b9d",
+        "8e1a8a8ddbd3cace384003f36b14aa4575a5849a"
+      ],
+      "supplierSearch": {
+        "article": "12820",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=12820&page=1",
+        "supplierName": "Стул барный Кросс Бар/Cross Bar (мод.CE6002) дерево вяз, 49,5х52,5х117см, груша №3 12820",
+        "url": "https://price.tetchair.ru/download_photo/?id=12820",
+        "archiveImagesAvailable": 12,
+        "archiveComplete": true,
+        "used": {
+          "assets/products/196/supplier-12820-e91435b9ca04.webp": {
+            "member": "Основное фото.jpg",
+            "sha256": "e91435b9ca0474d3d7b257b065659357c7567a9e1a2d5a019b8cdcddcef15beb"
+          },
+          "assets/products/196/supplier-12820-fa2834289baa.webp": {
+            "member": "Доп.фото 12.jpg",
+            "sha256": "fa2834289baadb40793fa6f0e574698d10d29101c696538dac535f9ad3c388b8"
+          }
+        },
+        "matchedBy": "catalog-article"
+      }
     },
     {
       "sourceId": "254",
@@ -47622,11 +48109,40 @@
         "assets/products/254/01.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "No confirmed full front three-quarter in local gallery/folder."
+        "status": "approved-cover",
+        "selected": "assets/products/254/supplier-24419-c03f697f4dff.webp",
+        "gitBlobSha": "5f672b12b17997368f488a222ac1acc71db1cf00",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "254"
       },
-      "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "galleryReview": "approved",
+      "localReview": "inspected-gallery-and-folder",
+      "galleryPaths": [
+        "assets/products/254/supplier-24419-c03f697f4dff.webp",
+        "assets/products/254/03.webp",
+        "assets/products/254/02.webp"
+      ],
+      "galleryBlobs": [
+        "5f672b12b17997368f488a222ac1acc71db1cf00",
+        "83adc524ac368d1d603c1123bee8f3ee869c12a3",
+        "09dc6cf37bc6b07063ff51941e756fa499bb46d4"
+      ],
+      "supplierSearch": {
+        "article": "24419",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=24419&page=1",
+        "supplierName": "Стул Ванхайм/Vanheim дерево вяз/бечевка, груша №3, 46х45х83см 24419",
+        "url": "https://price.tetchair.ru/download_photo/?id=24419",
+        "archiveImagesAvailable": 2,
+        "archiveComplete": false,
+        "used": {
+          "assets/products/254/supplier-24419-c03f697f4dff.webp": {
+            "member": "Основное фото.jpg",
+            "sha256": "c03f697f4dffe67107db462c6d196fcd9a96320ba4ded1a951b5926dd8aef2cf"
+          }
+        },
+        "matchedBy": "catalog-article"
+      }
     },
     {
       "sourceId": "1673",
@@ -47714,7 +48230,8 @@
             "member": "Доп.фото 8.jpg",
             "sha256": "e974d28df58d13f8fdc86ae72e5159a0135ecc56a65786eeeb0f9cf8721bd850"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -47850,7 +48367,11 @@
             "member": "Доп.фото 9.jpg",
             "sha256": "ea4667d282105b7b858f5fbbd2841413985f3000856334dc761abe3b987ffe6b"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-ebay-mod-03-1-sht-v-upakovke-metall-plastik-52x46x83-5-zheltyy.html"
       }
     },
     {
@@ -47939,7 +48460,11 @@
             "member": "Доп.фото 11.jpg",
             "sha256": "5b0aacfd38c2a051199fcf8c90d4d01b60fa1b714d8286b0113ad2994935ac68"
           }
-        }
+        },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/stul-tulip-iron-chair-mod-ec-123-1-sht-v-upakovke-metall-plastik-54-5-48-83-5sm-white-belyy-.html"
       }
     },
     {
@@ -47991,7 +48516,8 @@
             "member": "Доп.фото 10.jpg",
             "sha256": "66b9550bbfa7f9a85d757e73fb8ab095f1164448eb7dea25a9c106b37c73c9d9"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -48732,11 +49258,36 @@
         "assets/products/1454/02.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "Confirm exact finish or construction against original supplier material."
+        "status": "approved-cover",
+        "selected": "assets/products/1454/00-main.webp",
+        "gitBlobSha": "082241fdd88da59f389bdf6d59198ec8edb65d8b",
+        "view": "category-appropriate-full",
+        "wholeProduct": true,
+        "sourceId": "1454"
       },
-      "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "galleryReview": "approved",
+      "localReview": "inspected-gallery-and-folder",
+      "galleryPaths": [
+        "assets/products/1454/00-main.webp",
+        "assets/products/1454/01.webp",
+        "assets/products/1454/03.webp"
+      ],
+      "galleryBlobs": [
+        "082241fdd88da59f389bdf6d59198ec8edb65d8b",
+        "7fb7b363ce70614871c2e4cd1f8408d8ac814f2c",
+        "874c09c295fcf85a096c932fc8607814f2ac6fa8"
+      ],
+      "supplierSearch": {
+        "article": "25650",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25650&page=1",
+        "supplierName": "Столик Secret de Maison Верона/Verona мозаика/металл, коричневая мозаика/черный металл 25650",
+        "url": "https://price.tetchair.ru/download_photo/?id=25650",
+        "archiveImagesAvailable": 4,
+        "archiveComplete": false,
+        "matchedBy": "catalog-article",
+        "corroboratingProductPage": "https://secretdemaison.ru/products/stolik-secret-de-maison-verona_verona-mozaika_metall-korichnevaya-mozaika_chernyiy-metall.html",
+        "priceListDiscrepancy": "В миниатюре декабрьского прайса другая форма опоры. Архив точного артикула и карточка бренда совпадают по ножкам и мозаичной столешнице с локальным фото."
+      }
     },
     {
       "sourceId": "1647",
@@ -49322,7 +49873,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=5044",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/kreslo-papasan-23-01-w-bez-podushki-cognac-kon-yak-.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -49362,7 +49916,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=5045",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/kreslo-papasan-23-01-w-bez-podushki-honey-med-.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -49402,7 +49959,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=5218",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/kreslo-papasan-23-01-w-bez-podushki-antique-brown-antichnyy-cherno-korichnevyy-.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -49440,7 +50000,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=10522",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/kreslo-papasan-23-01-w-bez-podushki-pecan-oreh-.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -50169,11 +50732,50 @@
         "assets/products/1607/03.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "No confirmed full front three-quarter in local gallery/folder."
+        "status": "approved-cover",
+        "selected": "assets/products/1607/supplier-13019-7d2c4a0fd3bc.webp",
+        "gitBlobSha": "df638896a085c3bca9cb91df37bc11e0a8f3a2cf",
+        "view": "category-appropriate-full",
+        "wholeProduct": true,
+        "sourceId": "1607"
       },
-      "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "galleryReview": "approved",
+      "localReview": "inspected-gallery-and-folder",
+      "galleryPaths": [
+        "assets/products/1607/supplier-13019-7d2c4a0fd3bc.webp",
+        "assets/products/1607/01.webp",
+        "assets/products/1607/supplier-13019-fac5efb159e2.webp",
+        "assets/products/1607/supplier-13019-5b32ff0d063b.webp"
+      ],
+      "galleryBlobs": [
+        "df638896a085c3bca9cb91df37bc11e0a8f3a2cf",
+        "ba6a9a4d02cf3b7ed6f8a58f7b8591d70fe0501e",
+        "bf6da4035e04acab02dce58d8baf645975307048",
+        "5479e5a2a489f726822f82df772b1928d9165ffb"
+      ],
+      "supplierSearch": {
+        "article": "13019",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=13019&page=1",
+        "supplierName": "Стол письменный Secret de Maison Сити/City (мод. CTY L09-3D) металл/массив акации, 140х60х74см, дымчато-коричневый b034 13019",
+        "url": "https://price.tetchair.ru/download_photo/?id=13019",
+        "archiveImagesAvailable": 11,
+        "archiveComplete": false,
+        "used": {
+          "assets/products/1607/supplier-13019-7d2c4a0fd3bc.webp": {
+            "member": "Основное фото.jpg",
+            "sha256": "7d2c4a0fd3bc7f46c9b84c1b8d9e2995bc4dfd1aef20d9c03d22809036746455"
+          },
+          "assets/products/1607/supplier-13019-fac5efb159e2.webp": {
+            "member": "Доп.фото 5.jpg",
+            "sha256": "fac5efb159e27b1821786c0c3387a63270f254cfa34a5d1729f5e580daa5d3fd"
+          },
+          "assets/products/1607/supplier-13019-5b32ff0d063b.webp": {
+            "member": "Доп.фото 7.jpg",
+            "sha256": "5b32ff0d063bca923adb93f67dda0153d9b4ee67e7018b75b532169355064300"
+          }
+        },
+        "matchedBy": "catalog-article"
+      }
     },
     {
       "sourceId": "1291",
@@ -51298,7 +51900,8 @@
             "member": "Доп.фото 5.jpg",
             "sha256": "c114f5fd4c47dc659c6616d4cffabbc6707803101b6c322f1996d76cf231d44a"
           }
-        }
+        },
+        "matchedBy": "catalog-article"
       }
     },
     {
@@ -51846,11 +52449,46 @@
         "assets/products/1303/03.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "No confirmed full front three-quarter in local gallery/folder."
+        "status": "approved-cover",
+        "selected": "assets/products/1303/supplier-10172-f75d263f29cb.webp",
+        "gitBlobSha": "73844ccf1bdf22c1fa7146e155e40917626cd673",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1303"
       },
-      "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "galleryReview": "approved",
+      "localReview": "inspected-gallery-and-folder",
+      "galleryPaths": [
+        "assets/products/1303/supplier-10172-f75d263f29cb.webp",
+        "assets/products/1303/02.webp",
+        "assets/products/1303/01.webp",
+        "assets/products/1303/supplier-10172-a268a0332be7.webp"
+      ],
+      "galleryBlobs": [
+        "73844ccf1bdf22c1fa7146e155e40917626cd673",
+        "ff425f4ae2859fff26fe31aa347f7b857c7fa3c6",
+        "7615964824f5a70e858555c59230dd10ac5d45a2",
+        "2ebee82633d201a6dba2c6c9cbf13d2f10c59890"
+      ],
+      "supplierSearch": {
+        "article": "10172",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=10172&page=1",
+        "supplierName": "Кресло-качалка Андреа Релакс Медиум/Andrea Relax Medium /с подушкой/ 74х82х100см, белый, ткань рубчик, цвет кремовый 10172",
+        "url": "https://price.tetchair.ru/download_photo/?id=10172",
+        "archiveImagesAvailable": 13,
+        "archiveComplete": true,
+        "used": {
+          "assets/products/1303/supplier-10172-f75d263f29cb.webp": {
+            "member": "Основное фото.jpg",
+            "sha256": "f75d263f29cbb3f54e80b79fa8577aa7f6f23aab64fc2633445fb0d63a874e69"
+          },
+          "assets/products/1303/supplier-10172-a268a0332be7.webp": {
+            "member": "Доп.фото 12.jpg",
+            "sha256": "a268a0332be70f6060d90b7c19fdf5f9c444115772b2b374812ad8cd5e4b55f7"
+          }
+        },
+        "matchedBy": "catalog-article"
+      }
     },
     {
       "sourceId": "1493",
@@ -52433,11 +53071,40 @@
         "assets/products/1418/02.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "No confirmed full front three-quarter in local gallery/folder."
+        "status": "approved-cover",
+        "selected": "assets/products/1418/supplier-25748-73a5dd2d7c6e.webp",
+        "gitBlobSha": "e088d783cf5221db8d8338d209ebf5f822dcd7f1",
+        "view": "category-appropriate-full",
+        "wholeProduct": true,
+        "sourceId": "1418"
       },
-      "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "galleryReview": "approved",
+      "localReview": "inspected-gallery-and-folder",
+      "galleryPaths": [
+        "assets/products/1418/supplier-25748-73a5dd2d7c6e.webp",
+        "assets/products/1418/01.webp",
+        "assets/products/1418/03.webp"
+      ],
+      "galleryBlobs": [
+        "e088d783cf5221db8d8338d209ebf5f822dcd7f1",
+        "ad6a5ba2e559fc8deda0b3dd6f6764c11d664e75",
+        "642e943a132b268eb7a719ffcc3d93713259e40a"
+      ],
+      "supplierSearch": {
+        "article": "25748",
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=25748&page=1",
+        "supplierName": "Матрац Виенна/Милано рогожка, меланж, 120х50х10см 25748",
+        "url": "https://price.tetchair.ru/download_photo/?id=25748",
+        "archiveImagesAvailable": 8,
+        "archiveComplete": true,
+        "used": {
+          "assets/products/1418/supplier-25748-73a5dd2d7c6e.webp": {
+            "member": "Основное фото.jpg",
+            "sha256": "73a5dd2d7c6ed9be8f75c548533fdb98e318725e880267fcebaa4f8f41030b0a"
+          }
+        },
+        "matchedBy": "catalog-article"
+      }
     },
     {
       "sourceId": "1407",
@@ -57176,6 +57843,10 @@
           "workbook": "Tetchair_price_n01.10.2026.xlsx",
           "row": 1222
         },
+        "matchedBy": "historical-sourceId-and-photobank",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "sourceProductPage": "https://tetchair.ru/products/podushka-secret-de-maison-britain-mod-m-3943-tkan-hlopok-50-h-50.html",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       }
     },
@@ -57231,10 +57902,33 @@
       ],
       "decision": {
         "status": "search-photobank",
-        "reason": "Confirm exact finish or construction against original supplier material."
+        "reason": "Для серебристого исполнения M-5603 поставщик по артикулу 20642 показывает медный фонарь. Та же фотография в розничной карточке. Нужен подтверждённый снимок серебристой отделки."
       },
       "galleryReview": "awaiting-supplier",
-      "localReview": "inspected-gallery-and-folder"
+      "localReview": "inspected-gallery-and-folder",
+      "supplierSearch": {
+        "article": "20642",
+        "url": "https://price.tetchair.ru/download_photo/?id=20642",
+        "archiveImagesAvailable": 1,
+        "archiveComplete": true,
+        "bankPage": "https://tetchair.ru/about/foto/?catalog_id=&good_id=20642&page=1",
+        "supplierName": "Фонарь для свечей Secret de Maison Лувр/Louvre (мод. M-5603) металл, 37х22х47см, серебристый 20642",
+        "matchedBy": "historical-sourceId-and-photobank",
+        "productPage": "https://tetchair.ru/products/fonar-dlya-svechey-secret-de-maison-louvre-mod-m-5603-metall-37-22-47-serebristyy.html",
+        "productPageImages": 1,
+        "otherListing": "https://bestkanc.ru/fonar-dlya-svechey-secret-de-maison-luvr-louvre-mod-m-5603-metall-37kh22kh47sm-serebristyy/",
+        "sourceCatalogCommit": "019c166a9fbd74daa066d4a8b5413facfee6ab26",
+        "sourceCatalogPath": "index.html",
+        "excludedGalleryPaths": [
+          "assets/products/1640/02.webp",
+          "assets/products/1640/03.webp"
+        ],
+        "priceListReference": {
+          "workbook": "22.08 ПРАЙС для FH_с категориями.xlsx",
+          "row": 1234,
+          "finding": "В строке серебристого исполнения та же фотография медного фонаря, что и в архиве."
+        }
+      }
     },
     {
       "sourceId": "803",
@@ -60539,7 +61233,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=26149",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/matrats-dlya-kresla-charli-charli-velyur-bezhevyy-porshe-2.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -60577,7 +61274,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=26150",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/matrats-dlya-kresla-charli-charli-velyur-korichnevyy-porshe-5.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -60717,7 +61417,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=10270",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/podushka-secret-de-maison-polo-mod-m-1845-kozha-buyvola-60h5h40sm-natural-nyy.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -60755,7 +61458,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=10318",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/podushka-secret-de-maison-thomas-mod-m-7043--kozha-buyvola-tkan-40-h-40sm-korichnevyy-tkan-vintazh.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -60793,7 +61499,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=10271",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/podushka-secret-de-maison-thomas-mod-m-7043-a-kozha-buyvola-tkan-hlopok-62h4h41sm-korichnevyy-tkan-vintazh.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61646,7 +62355,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25787",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-alaria-mod-m-24232-a-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61684,7 +62396,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25788",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-alaria-mod-m-24232-b-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61722,7 +62437,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25784",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-ange-mod-m-24285a-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61760,7 +62478,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25785",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-ange-mod-m-24285b-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61798,7 +62519,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25786",
         "archiveImagesAvailable": 2,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-ange-mod-m-24285s-massiv-mango.html",
+        "productPageListedImages": 3
       }
     },
     {
@@ -61836,7 +62560,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25758",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-hathi-mod-m-24287b-derevo-29h8h41-sm.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61874,7 +62601,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25759",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-hathi-mod-m-24287c-derevo-22h6h32-sm.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61912,7 +62642,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25760",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-oie-mod-m-24271-derevo.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61950,7 +62683,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25781",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-stork-mod-m-24282a-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -61988,7 +62724,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25782",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-stork-mod-m-24282b-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62026,7 +62765,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25783",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/dekor-secret-de-maison-stork-mod-m-24282s-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62064,7 +62806,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25809",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/zhurnal-nyy-stol-secret-de-maison-cloche-mod-m-24126-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62102,7 +62847,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25795",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/zhurnal-nyy-stol-secret-de-maison-lure-mod-m-24261-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62140,7 +62888,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25800",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/zhurnal-nyy-stol-secret-de-maison-putki-mod-m-24187-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62178,7 +62929,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25767",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/komod-secret-de-maison-paret-mod-m-23969-massiv-mango-115h40h81-sm.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62216,7 +62970,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25810",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/kofeynyy-stol-secret-de-maison-cloche-mod-m-24122-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62254,7 +63011,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25794",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/kofeynyy-stolik-secret-de-maison-chef-mod-m-24260-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62292,7 +63052,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25797",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/nastennyy-dekor-secret-de-maison-fram-ii-mod-m-24186-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62330,7 +63093,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25762",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/nastennyy-dekor-secret-de-maison-roya-mod-m-23743-derevo-mango-75h3h92-sm.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62368,7 +63134,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25766",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/pis-mennyy-stol-secret-de-maison-paret-mod-m-24094-massiv-mango-110h40h81-sm.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62406,7 +63175,11 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25793",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "priceListDiscrepancy": "Миниатюра в декабрьском прайсе показывает другой предмет. Единственный кадр архива по артикулу совпадает с локальным изображением столика-сундука.",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/stolik-sunduk-secret-de-maison-rail-mod-m-24226-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62444,7 +63217,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25775",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/tv-tumba-secret-de-maison-paret-mod-m-23968-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62482,7 +63258,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25776",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/tumba-secret-de-maison-paret-mod-m-23966-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62520,7 +63299,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25779",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/tumba-secret-de-maison-rail-mod-m-24221-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62558,7 +63340,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25791",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/tumba-secret-de-maison-rail-mod-m-24223-massiv-mango.html",
+        "productPageListedImages": 1
       }
     },
     {
@@ -62596,7 +63381,10 @@
         "url": "https://price.tetchair.ru/download_photo/?id=25764",
         "archiveImagesAvailable": 1,
         "archiveComplete": true,
-        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
+        "matchedBy": "catalog-article",
+        "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены.",
+        "productPage": "https://tetchair.ru/products/tumba-secret-de-maison-troja-mod-m-24096-derevo-mango-40h30h54-sm.html",
+        "productPageListedImages": 1
       }
     },
     {

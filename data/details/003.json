@@ -1111,9 +1111,9 @@
           "wholesalePrice": 23460,
           "retailPrice": 28560,
           "primaryImage": "assets/products/1095/supplier-25923-a5b28ff86e3b.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1095,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1095/supplier-25923-a5b28ff86e3b.webp",
             "assets/products/1095/01.webp",
@@ -1123,7 +1123,7 @@
             "assets/products/1095/supplier-25923-dc7fd0b6a631.webp"
           ],
           "localImageCount": 6,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -1133,7 +1133,12 @@
           "article": "25923",
           "supplierName": "Кресло Траст Люкс/Trust Lux",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "90d1faa17746c6fe2274"
+          "mediaRevision": "90d1faa17746c6fe2274",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "46c061270c8581c845da7976b6725e160b3e2fed",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1094,
@@ -1279,7 +1284,7 @@
           "primaryImage": "assets/products/1152/supplier-21798-98f0bc3357b6.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1152,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1152/supplier-21798-98f0bc3357b6.webp",
             "assets/products/1152/01.webp",
@@ -1290,7 +1295,7 @@
             "assets/products/1152/supplier-21798-9d494626b090.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "голубой",
@@ -1300,7 +1305,12 @@
           "article": "21798",
           "supplierName": "Кресло Фанни/Funny",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "fa55d778ca24ae759b59"
+          "mediaRevision": "fa55d778ca24ae759b59",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "74f810f55f45d465e9c44315995b61cf8afd3085",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -1466,9 +1476,9 @@
           "wholesalePrice": 12075,
           "retailPrice": 14000,
           "primaryImage": "assets/products/1009/supplier-26038-5defd576d527.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1009,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1009/supplier-26038-5defd576d527.webp",
             "assets/products/1009/01.webp",
@@ -1477,7 +1487,7 @@
             "assets/products/1009/supplier-26038-dbf97b322ba6.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -1485,7 +1495,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "ab3b94b681730aa7ca17"
+          "mediaRevision": "ab3b94b681730aa7ca17",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "ff9d5b24b600f8241a77c3d3ecd19cd94acdc1f8",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1010,
@@ -1496,9 +1511,9 @@
           "wholesalePrice": 12075,
           "retailPrice": 14000,
           "primaryImage": "assets/products/1010/supplier-26039-de2e7457ba61.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1010,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1010/supplier-26039-de2e7457ba61.webp",
             "assets/products/1010/01.webp",
@@ -1507,7 +1522,7 @@
             "assets/products/1010/supplier-26039-674cc6219f8d.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -1515,7 +1530,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "aeed8b6ebd6509abf4ec"
+          "mediaRevision": "aeed8b6ebd6509abf4ec",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "78895eae158ffa7c307be16693dc4eb4a748e651",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1784,
@@ -1888,16 +1908,16 @@
           "wholesalePrice": 6095,
           "retailPrice": 8250,
           "primaryImage": "assets/products/575/supplier-24992-3168ea7e105f.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 575,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/575/supplier-24992-3168ea7e105f.webp",
             "assets/products/575/02.webp",
             "assets/products/575/supplier-24992-c8c3c1e3fee2.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "needs-photo-search",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "изумрудный",
@@ -1905,7 +1925,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "883559572ea8c9d43a82"
+          "mediaRevision": "883559572ea8c9d43a82",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "087534e511f0b8dc2fed648a7fd3dcdf54f19019",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 576,
@@ -1945,16 +1970,16 @@
           "wholesalePrice": 6095,
           "retailPrice": 8250,
           "primaryImage": "assets/products/577/supplier-24994-1fe9cd569ae3.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 577,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/577/supplier-24994-1fe9cd569ae3.webp",
             "assets/products/577/02.webp",
             "assets/products/577/supplier-24994-b932cfee920b.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "needs-photo-search",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "серый",
@@ -1962,7 +1987,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "6b11652fc1c19b55fc21"
+          "mediaRevision": "6b11652fc1c19b55fc21",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "d8841da470934f0c1a94c844d1093d1bdb35e533",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1813,
@@ -2626,12 +2656,12 @@
           "primaryImage": "assets/products/455/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 455,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/455/02.webp"
           ],
           "localImageCount": 1,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -2639,7 +2669,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "cd7f2068b06426e2a20e"
+          "mediaRevision": "cd7f2068b06426e2a20e",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "237774fec45a61a3fc348c7dd3d84dcbb517489b",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -3139,9 +3174,9 @@
           "wholesalePrice": 10150,
           "retailPrice": 13720,
           "primaryImage": "assets/products/1105/supplier-14452-77ca0ad187ed.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1105,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1105/supplier-14452-77ca0ad187ed.webp",
             "assets/products/1105/02.webp",
@@ -3152,11 +3187,16 @@
             "assets/products/1105/supplier-14452-9936b83169f3.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "14452",
           "supplierName": "Кресло Урбан-Лоу/Urban-Low",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "a1f72373ed8892b30de9"
+          "mediaRevision": "a1f72373ed8892b30de9",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "ee94a46c5194fdf99f0f570c2ab4566f651f3281",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1106,
@@ -3167,9 +3207,9 @@
           "wholesalePrice": 10150,
           "retailPrice": 13720,
           "primaryImage": "assets/products/1106/supplier-14460-d9e6d9eec2f5.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1106,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1106/supplier-14460-d9e6d9eec2f5.webp",
             "assets/products/1106/01.webp",
@@ -3178,11 +3218,16 @@
             "assets/products/1106/supplier-14460-41833bb4657b.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "14460",
           "supplierName": "Кресло Урбан-Лоу/Urban-Low",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "a2927d91d21a7dd8a77a"
+          "mediaRevision": "a2927d91d21a7dd8a77a",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "9dc1aeb2c0e4ac5fc7ebb450812904233c742f50",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -3507,20 +3552,25 @@
           "wholesalePrice": 11950,
           "retailPrice": 14540,
           "primaryImage": "assets/products/294/supplier-25978-49143a3d299f.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 294,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/294/supplier-25978-49143a3d299f.webp",
             "assets/products/294/01.webp",
             "assets/products/294/supplier-25978-d974a2df3a42.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25978",
           "supplierName": "Кресло Флаффи/Fluffy",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "8236982e16d57a15d280"
+          "mediaRevision": "8236982e16d57a15d280",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "bcda325f8cbedf039d68f963196ec58dc0401a6d",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 295,
@@ -3620,16 +3670,16 @@
           "wholesalePrice": 6314,
           "retailPrice": 8540,
           "primaryImage": "assets/products/619/supplier-24996-a3b614fc92e5.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 619,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/619/supplier-24996-a3b614fc92e5.webp",
             "assets/products/619/02.webp",
             "assets/products/619/supplier-24996-c8c3c1e3fee2.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "изумрудный",
@@ -3637,7 +3687,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "95a5b8a4f04f071ed4a4"
+          "mediaRevision": "95a5b8a4f04f071ed4a4",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "f1cc9f5452c7ede6fdeaec12bc7d39b3ab629380",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 620,
@@ -3648,16 +3703,16 @@
           "wholesalePrice": 6314,
           "retailPrice": 8540,
           "primaryImage": "assets/products/620/supplier-24997-0231d2797760.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 620,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/620/supplier-24997-0231d2797760.webp",
             "assets/products/620/01.webp",
             "assets/products/620/supplier-24997-c8c3c1e3fee2.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -3665,7 +3720,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "c7ae69d9068eaade3aea"
+          "mediaRevision": "c7ae69d9068eaade3aea",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "fc97a8d438594d903a5d58f9f7a8b7d04ef1a5fe",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 621,
@@ -3881,16 +3941,16 @@
           "wholesalePrice": 3340,
           "retailPrice": 5810,
           "primaryImage": "assets/products/474/supplier-15471-c6c911d4e60b.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 474,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/474/supplier-15471-c6c911d4e60b.webp",
             "assets/products/474/02.webp",
             "assets/products/474/supplier-15471-129245525709.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -3904,7 +3964,12 @@
           "article": "15471",
           "supplierName": "Стул Рево/Revo (мод. 7033)",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "abadb2f0fba01f95cd4d"
+          "mediaRevision": "abadb2f0fba01f95cd4d",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "cc317182dc5207fda01bdd9842dc34a3511e4a44",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 475,
@@ -4122,9 +4187,9 @@
           "wholesalePrice": 7890,
           "retailPrice": 9600,
           "primaryImage": "assets/products/1214/supplier-21646-b55827ce20bd.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1214,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1214/supplier-21646-b55827ce20bd.webp",
             "assets/products/1214/01.webp",
@@ -4134,7 +4199,7 @@
             "assets/products/1214/pb-photo-03.webp"
           ],
           "localImageCount": 6,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21646,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-flok-tkan-oliva-seryy-seryy-23-29-w-12.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -4142,7 +4207,12 @@
           "article": "21646",
           "supplierName": "Кресло Авиатор/Aviator",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "d1e2770ae7993a658fa7"
+          "mediaRevision": "d1e2770ae7993a658fa7",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "8aa38c2f996f423d8393e533544c02badc9dbacb",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1213,
@@ -4831,20 +4901,27 @@
           "wholesalePrice": 10210,
           "retailPrice": 13790,
           "primaryImage": "assets/products/883/supplier-21617-67b28cb2961b.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 883,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/883/supplier-21617-67b28cb2961b.webp",
             "assets/products/883/02.webp",
-            "assets/products/883/01.webp"
+            "assets/products/883/01.webp",
+            "assets/products/883/supplier-21617-2669a2853332.webp",
+            "assets/products/883/supplier-21617-6d8c65304ec5.webp"
           ],
-          "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "localImageCount": 5,
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21617",
           "supplierName": "Кресло Клауд Хоум/Cloude Home",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "1aff2df3ce28807b798c"
+          "mediaRevision": "97daab14effb32cdad70",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "6b09274a3fce6ebf7a7b2f84ea3f4941ae150525",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 884,
@@ -4885,9 +4962,9 @@
           "wholesalePrice": 10210,
           "retailPrice": 13790,
           "primaryImage": "assets/products/885/supplier-25916-ba71fbdbd44d.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 885,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/885/supplier-25916-ba71fbdbd44d.webp",
             "assets/products/885/02.webp",
@@ -4896,7 +4973,7 @@
             "assets/products/885/supplier-25916-c7297575d3b9.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -4906,7 +4983,12 @@
           "article": "25916",
           "supplierName": "Кресло Клауд Хоум/Cloude Home",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "0515ef5b6acc72f04605"
+          "mediaRevision": "0515ef5b6acc72f04605",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "c664f5e610313e4fdab05324cbfc5a0ffe8e807e",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1848,
@@ -5435,5 +5517,5 @@
       ]
     }
   },
-  "mediaRevision": "8a3ca457f1a67a97dc86"
+  "mediaRevision": "68a7dfdd7a45f71373f1"
 }

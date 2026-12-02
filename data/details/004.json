@@ -2350,16 +2350,16 @@
           "wholesalePrice": 7570,
           "retailPrice": 9210,
           "primaryImage": "assets/products/232/supplier-12489-7a58249cd108.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 232,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/232/supplier-12489-7a58249cd108.webp",
             "assets/products/232/02.webp",
             "assets/products/232/supplier-12489-a77e469689eb.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "слоновая кость",
@@ -2369,7 +2369,12 @@
           "article": "12489",
           "supplierName": "Стул Опера/Opera (OP-SC)",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "d09697a629d085c3b875"
+          "mediaRevision": "d09697a629d085c3b875",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "957927f382ee265df01cfe07186d44fa1fc673d4",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 233,
@@ -2379,17 +2384,17 @@
           "specs": "дерево гевея, 45х53х97см, слоновая кость 2-5, ткань бежевая, рисунок золотистый 180-9",
           "wholesalePrice": 7567,
           "retailPrice": 9460,
-          "primaryImage": "assets/products/233/supplier-12489-7a58249cd108.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/233/supplier-19445-7a58249cd108.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 233,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
-            "assets/products/233/supplier-12489-7a58249cd108.webp",
+            "assets/products/233/supplier-19445-7a58249cd108.webp",
             "assets/products/233/02.webp",
-            "assets/products/233/supplier-12489-572eb79f7585.webp"
+            "assets/products/233/supplier-19445-572eb79f7585.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "слоновая кость",
@@ -2397,7 +2402,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "eaec9c503042d2a5879b"
+          "mediaRevision": "189fb22b0ca9af50a2d6",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "957927f382ee265df01cfe07186d44fa1fc673d4",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -2416,17 +2426,17 @@
           "specs": "металл, пластик, 51х46х82,5, белый",
           "wholesalePrice": 1656,
           "retailPrice": 3860,
-          "primaryImage": "assets/products/688/supplier-14179-e08c38113122.webp",
+          "primaryImage": "assets/products/688/supplier-15351-e08c38113122.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 688,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
-            "assets/products/688/supplier-14179-e08c38113122.webp",
+            "assets/products/688/supplier-15351-e08c38113122.webp",
             "assets/products/688/02.webp",
-            "assets/products/688/supplier-14179-0d6593de5c26.webp"
+            "assets/products/688/supplier-15351-0d6593de5c26.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -2434,7 +2444,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "79b84352afc4b60dc56d"
+          "mediaRevision": "9bbb29741b5528ee7d8d",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "b9ba63dcf213d448824734ec8d37f7c1d4ff2635",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 689,
@@ -2733,12 +2748,12 @@
           "primaryImage": "assets/products/415/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 415,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/415/01.webp"
           ],
           "localImageCount": 1,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -2750,7 +2765,12 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "1ccf91558ef73f499a46"
+          "mediaRevision": "1ccf91558ef73f499a46",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "aacf24a50762c9e01661fc63d3177602031a4b52",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -3304,5 +3324,5 @@
       ]
     }
   },
-  "mediaRevision": "4083ce10fc37d056da05"
+  "mediaRevision": "f50be15fe828ffd62657"
 }
