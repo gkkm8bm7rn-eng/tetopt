@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "stats": {
     "models": 612,
-    "variants": 1462,
+    "variants": 1461,
     "pageSize": 24,
     "dualAxisVariants": 69
   },
@@ -16074,7 +16074,7 @@
           "mediaRevision": "e6ffd4f18ba1da10988b"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-248",
@@ -16100,7 +16100,7 @@
           "mediaRevision": "36e72f68a4427c6ee286"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-40",
@@ -16144,7 +16144,7 @@
           "mediaRevision": "6e15fac468be0bce6e9a"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-476",
@@ -16166,7 +16166,7 @@
           "mediaRevision": "686066d04d1bc508bf6d"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-11",
@@ -16194,7 +16194,7 @@
           "mediaRevision": "9d1250d73c0ed4ccdc90"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-35",
@@ -16227,7 +16227,7 @@
           "mediaRevision": "3dea10bfc444ed384fd3"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-12",
@@ -16255,7 +16255,7 @@
           "mediaRevision": "a3c2ef236a2c38609704"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-344",
@@ -16294,7 +16294,7 @@
           "mediaRevision": "788d5a6f32227a0fb394"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-87",
@@ -16314,7 +16314,7 @@
           "mediaRevision": "24807ae8489769faff0c"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-18",
@@ -16359,7 +16359,7 @@
           "mediaRevision": "eae0b312410840f9c45a"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-455",
@@ -16379,7 +16379,7 @@
           "mediaRevision": "3048685f980915f28a64"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-456",
@@ -16399,14 +16399,14 @@
           "mediaRevision": "ddf961887b7d1fd966d3"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-305",
       "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
       "category": "Ротанг",
       "collection": "РОТАНГ НАТУРАЛЬНЫЙ",
-      "variantCount": 24,
+      "variantCount": 23,
       "detailShard": "details/008.json",
       "variants": [
         {
@@ -16697,19 +16697,9 @@
           "primaryImage": "assets/products/1929/oct-00-main.webp",
           "label": "ткань · старт",
           "mediaRevision": "78b2897dce58b8d30ff0"
-        },
-        {
-          "sourceId": 1930,
-          "specs": "подушка 182х119см, 169х102х80см, пекан орех, ткань, старт",
-          "wholesalePrice": 23896,
-          "retailPrice": 32320,
-          "primaryImage": null,
-          "label": "ткань · старт",
-          "mediaRevision": "e3b0c44298fc1c149afb",
-          "mediaReviewHold": true
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-31",
@@ -16753,7 +16743,7 @@
           "mediaRevision": "3b3383fe53da664ebbe2"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-479",
@@ -16775,7 +16765,7 @@
           "mediaRevision": "e991f1f72f193e8c6049"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-481",
@@ -16797,7 +16787,7 @@
           "mediaRevision": "cd091823a058a5e07141"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-306",
@@ -17080,7 +17070,7 @@
           "mediaRevision": "696a8496831ec0edfe4c"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-36",
@@ -17125,7 +17115,7 @@
           "mediaRevision": "e77974ca980c14bc0fdc"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-65",
@@ -17153,7 +17143,7 @@
           "mediaRevision": "9af0353f064b1765925b"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-254",
@@ -17192,7 +17182,7 @@
           "mediaRevision": "a6340bf2df0e70239c7b"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-322",
@@ -17284,7 +17274,7 @@
           "mediaRevision": "7cc9a3f6a8bf9c2bcbb5"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-37",
@@ -17317,7 +17307,7 @@
           "mediaRevision": "8f62adf4f34bb0f60f76"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-268",
@@ -17339,7 +17329,7 @@
           "mediaRevision": "4466ce1363963fe65252"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-407",
@@ -17361,7 +17351,7 @@
           "mediaRevision": "c26e25a98f2971d13237"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-311",
@@ -17586,7 +17576,7 @@
           "mediaRevision": "f01816468a0e06d8c8e2"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-489",
@@ -17614,7 +17604,7 @@
           "mediaRevision": "17366753b8966018d51b"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-274",
@@ -17640,7 +17630,7 @@
           "mediaRevision": "9a41f04e56326bdef5e4"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-253",
@@ -17673,7 +17663,7 @@
           "mediaRevision": "938f07e18af326e72f95"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-265",
@@ -17695,7 +17685,7 @@
           "mediaRevision": "9ccc773ba4f463e4f178"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-509",
@@ -17723,7 +17713,7 @@
           "mediaRevision": "124663f00e2fc2482d92"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-246",
@@ -17745,7 +17735,7 @@
           "mediaRevision": "dd6d8df3612a19739d28"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-280",
@@ -17778,7 +17768,7 @@
           "mediaRevision": "0fe57891690d41d78c1e"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-279",
@@ -17800,7 +17790,7 @@
           "mediaRevision": "58c298fbc2f66e7d35ba"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-41",
@@ -17820,7 +17810,7 @@
           "mediaRevision": "a76eb98ab82ae09456d8"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-271",
@@ -17853,7 +17843,7 @@
           "mediaRevision": "97eb0adcdeef16532a95"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-72",
@@ -17875,7 +17865,7 @@
           "mediaRevision": "74ca0b8009e0612f4508"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-94",
@@ -17897,7 +17887,7 @@
           "mediaRevision": "180da0f071e2c7652baa"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-491",
@@ -17925,7 +17915,7 @@
           "mediaRevision": "8ecafa53f2afc37b0410"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-76",
@@ -17958,7 +17948,7 @@
           "mediaRevision": "efa3feab18625b3fa74c"
         }
       ],
-      "detailMediaRevision": "67cff8ba89ae7853e50e"
+      "detailMediaRevision": "0ba8b63a7126f68c0ce4"
     },
     {
       "id": "model-164",

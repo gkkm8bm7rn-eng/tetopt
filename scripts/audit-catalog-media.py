@@ -116,9 +116,21 @@ def main():
     index = read(ROOT/'data/catalog-index.json')
     if index['schemaVersion']!=4 or index['stats']['models']!=len(index['products']) or index['stats']['variants']!=len(rows):
         failures.append(('index','stale schema or totals'))
+    archived = rules.get('archivedVariants', {})
+    if not set(archived) <= set(map(str, rules['removedSourceIds'])):
+        failures.append(('archive','archived variant is not excluded'))
     for i in rules['removedSourceIds']:
-        if any((ROOT/'assets/products'/str(i)).glob('*')):
-            failures.append((str(i),'removed product assets remain'))
+        sid = str(i)
+        if sid in archived:
+            doc = read(ROOT / archived[sid])
+            if (doc.get('status') != 'archived' or doc.get('sourceIds') != [i]
+                    or not set(doc.get('articles', [])) <= set(rules['excludedArticles'])
+                    or not doc.get('photoBlobs')
+                    or any(not own(f['path'],sid) or not (ROOT/f['path']).is_file()
+                           or gitsha(ROOT/f['path']) != f['gitBlobSha'] for f in doc['photoBlobs'])):
+                failures.append((sid,'archived record or archived images invalid'))
+        elif any((ROOT/'assets/products'/sid).glob('*')):
+            failures.append((sid,'removed product assets remain'))
     counts = Counter()
     for r in rows:
         sid = r['sourceId']

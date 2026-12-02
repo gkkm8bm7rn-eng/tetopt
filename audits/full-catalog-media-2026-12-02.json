@@ -2,7 +2,7 @@
   "baseCommit": "08db26910427ca130f3cc773f60a0d8079353f94",
   "scope": "all active catalog variants, including non-furniture",
   "models": 612,
-  "variants": 1462,
+  "variants": 1461,
   "galleryReferences": 7450,
   "approvedCovers": 1458,
   "completedGalleryReviews": 1458,
@@ -48104,45 +48104,6 @@
         "coverBlob": "fd4ee294bbd3ab1275911f824782090c361c7284",
         "result": "complete-assembled-normal"
       }
-    },
-    {
-      "sourceId": "1930",
-      "productId": "model-305",
-      "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
-      "article": null,
-      "specs": "подушка 182х119см, 169х102х80см, пекан орех, ткань, старт",
-      "shard": "details/008.json",
-      "previousPrimary": "assets/products/1930/oct-00-main.webp",
-      "existingImages": [
-        "assets/products/1930/oct-00-main.webp",
-        "assets/products/1930/oct-01.webp",
-        "assets/products/1930/oct-02.webp",
-        "assets/products/1930/oct-03.webp",
-        "assets/products/1930/oct-04.webp",
-        "assets/products/1930/oct-05.webp",
-        "assets/products/1930/oct-06.webp"
-      ],
-      "decision": {
-        "status": "manual-review"
-      },
-      "galleryReview": "pending",
-      "localReview": "inspected-gallery-and-folder",
-      "galleryBlobs": [],
-      "galleryPaths": [],
-      "manualReview": {
-        "reason": "В архиве пекан 11971 показан тот же коньячный каркас, что у 5774.",
-        "supplierArchive": "https://price.tetchair.ru/download_photo/?id=11971"
-      },
-      "rejectedBlobs": [
-        "152385c5075f0e69138110e2f403e852adefb517",
-        "476c55e93089171343115ff05299a4be6c5805a7",
-        "5006b4e3de606a325a454521552b15686d5ccd37",
-        "b2497acc26d27a997bf6ce62224e069b997e99f4",
-        "bf89bb5d31a9a4ce6e42cd977241a722cfd21c06",
-        "ce2b91bf48288b49bc49611945eac0e91b84d0cc",
-        "e7f88604e437b2ce1a98763475519abe24e6b63d"
-      ],
-      "identitySha256": "94aea5d0f945bf3e8fdd4043deb6e5ba39b9400ed02193672bcb0044d691031f"
     },
     {
       "sourceId": "69",
