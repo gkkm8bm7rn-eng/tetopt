@@ -80,12 +80,12 @@ async function shellResource(request){
 
 async function savedData(request){
   const cache=await caches.open(DATA_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:true});
+  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
   if(cached)return cached;
   // Upgrade from the old shared caches by copying only this site's exact URLs.
   // Leave those caches intact: another site or an old tab may still need them.
   for(const name of (await caches.keys()).filter(n=>/^forma-(data|shell)-/.test(n))){
-    cached=await (await caches.open(name)).match(request,{ignoreSearch:true});
+    cached=await (await caches.open(name)).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
     if(cached){await safePut(cache,request,cached);return cached}
   }
 }
@@ -113,9 +113,9 @@ async function dataResponse(event,background=false){
 
 async function imageResponse(event){
   const request=event.request,cache=await caches.open(IMAGE_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:true});
+  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
   if(!cached&&(await caches.keys()).includes('forma-images-v1')){
-    cached=await (await caches.open('forma-images-v1')).match(request,{ignoreSearch:true});
+    cached=await (await caches.open('forma-images-v1')).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
     if(cached)await safePut(cache,request,cached);
   }
   if(cached)return cached;

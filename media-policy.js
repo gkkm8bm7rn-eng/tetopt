@@ -10,13 +10,13 @@ window.fetch=function(resource,options){
   if(!/(?:^|\/)data\/details\/\d+\.json(?:[?#].*)?$/.test(url))return nativeFetch(resource,options);
   const shard=url.match(/data\/details\/(\d+\.json)/)?.[1];
   if(!shard || location.hostname !== 'gkkm8bm7rn-eng.github.io' || !location.pathname.startsWith('/tetopt/'))return nativeFetch(resource,options);
-  const fallback=`https://raw.githubusercontent.com/gkkm8bm7rn-eng/tetopt/main/data/details/${shard}`;
+  const fallback=`https://raw.githubusercontent.com/gkkm8bm7rn-eng/tetopt/main/data/details/${shard}`+new URL(url,location.href).search;
   return new Promise((resolve,reject)=>{
     let settled=false,primaryError=null,fallbackStarted=false;
     const finish=response=>{if(settled)return;if(response?.ok){settled=true;resolve(response)}else{primaryError=primaryError||new Error(`HTTP ${response?.status||'error'}`)}};
     const fail=error=>{primaryError=primaryError||error;if(fallbackStarted&&!settled){settled=true;reject(primaryError)}};
     nativeFetch(resource,options).then(finish).catch(error=>{primaryError=error;startFallback()});
-    const startFallback=()=>{if(fallbackStarted||settled)return;fallbackStarted=true;nativeFetch(fallback,{cache:'force-cache'}).then(response=>{if(response.ok){settled=true;resolve(response)}else fail(new Error(`Fallback HTTP ${response.status}`))}).catch(fail)};
+    const startFallback=()=>{if(fallbackStarted||settled)return;fallbackStarted=true;nativeFetch(fallback,{cache:'no-cache'}).then(response=>{if(response.ok){settled=true;resolve(response)}else fail(new Error(`Fallback HTTP ${response.status}`))}).catch(fail)};
     setTimeout(startFallback,1200);
   });
 };

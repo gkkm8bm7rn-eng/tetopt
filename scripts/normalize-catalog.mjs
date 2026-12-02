@@ -112,9 +112,9 @@ for (const ids of components) {
   const survivor = [...products].sort((left, right) => minPrice(left) - minPrice(right) || Number(hasPackaging(left.name)) - Number(hasPackaging(right.name)) || indexById.get(left.id) - indexById.get(right.id))[0];
   const selected = uniqueVariants(products, indexById);
   const fullBySourceId = new Map(products.flatMap(product => detailById.get(product.id).variants).map(variant => [String(variant.sourceId), variant]));
-  const fullVariants = selected.map(({ variant, candidates }) => {
+  const fullVariants = selected.map(({ variant }) => {
     const full = fullBySourceId.get(String(variant.sourceId));
-    const images = [...new Set(candidates.flatMap(candidate => fullBySourceId.get(String(candidate.variant.sourceId))?.images || []))];
+    const images = full.images || [];
     return { ...full, images, localImageCount: images.length };
   });
   const full = detailById.get(survivor.id);

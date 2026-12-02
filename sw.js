@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261202-reviewed-media-271a15a140";
+const SHELL_VERSION="20261202-reviewed-media-3f1aa937f4";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261202-reviewed-media-271a15a140",
+    "url": "index.html?release=20261202-reviewed-media-3f1aa937f4",
     "key": "index.html",
-    "sha256": "3083dbaedf404adfa8e7389faca3a4d991e1020b4227a542b85860c1f2f5952d"
+    "sha256": "56990870f3774dfef578fafb2c4572a44bc573746b5db531f401e2cc94943b63"
   },
   {
-    "url": "storefront.css?v=20261202-reviewed-media-271a15a140",
+    "url": "storefront.css?v=20261202-reviewed-media-3f1aa937f4",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261202-reviewed-media-271a15a140",
-    "sha256": "899e00fcc8ef8c44147f96d9b6f5e34e41f2772f0022b51cbdd22aa4e23b704b"
+    "url": "media-policy.js?v=20261202-reviewed-media-3f1aa937f4",
+    "sha256": "ea33e12e04f93a95672bc5be0710b95b999e56ce6311d439dc30e8e7e54a8413"
   },
   {
-    "url": "variants.js?v=20261202-reviewed-media-271a15a140",
+    "url": "variants.js?v=20261202-reviewed-media-3f1aa937f4",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261202-reviewed-media-271a15a140",
-    "sha256": "485c91cea9247b21c00cce5ffc5270f57e7dc52e58eb65e61485e50c44f58e02"
+    "url": "app.js?v=20261202-reviewed-media-3f1aa937f4",
+    "sha256": "b328140606ef5019837d64be02c4b7b1219a11828afcf8d04bc77574e9236eea"
   },
   {
-    "url": "search-fallback.js?v=20261202-reviewed-media-271a15a140",
+    "url": "search-fallback.js?v=20261202-reviewed-media-3f1aa937f4",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261202-reviewed-media-271a15a140",
+    "url": "cart-feedback.js?v=20261202-reviewed-media-3f1aa937f4",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
@@ -110,12 +110,12 @@ async function shellResource(request){
 
 async function savedData(request){
   const cache=await caches.open(DATA_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:true});
+  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
   if(cached)return cached;
   // Upgrade from the old shared caches by copying only this site's exact URLs.
   // Leave those caches intact: another site or an old tab may still need them.
   for(const name of (await caches.keys()).filter(n=>/^forma-(data|shell)-/.test(n))){
-    cached=await (await caches.open(name)).match(request,{ignoreSearch:true});
+    cached=await (await caches.open(name)).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
     if(cached){await safePut(cache,request,cached);return cached}
   }
 }
@@ -143,9 +143,9 @@ async function dataResponse(event,background=false){
 
 async function imageResponse(event){
   const request=event.request,cache=await caches.open(IMAGE_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:true});
+  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
   if(!cached&&(await caches.keys()).includes('forma-images-v1')){
-    cached=await (await caches.open('forma-images-v1')).match(request,{ignoreSearch:true});
+    cached=await (await caches.open('forma-images-v1')).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
     if(cached)await safePut(cache,request,cached);
   }
   if(cached)return cached;

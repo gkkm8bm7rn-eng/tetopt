@@ -50,7 +50,8 @@
             "gitBlobSha": "c63655dc5867caf3cc76b70825762713d77bbbdc",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "10df1ab3f5856fdd24b5"
         },
         {
           "sourceId": 1267,
@@ -94,7 +95,8 @@
             "gitBlobSha": "dbcbc7a967f0b84476d555a2649d9ddea0b08c0c",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "be5894c88efccbd76a4b"
         },
         {
           "sourceId": 1269,
@@ -134,7 +136,8 @@
           "photoBankImageCount": 6,
           "article": "21418",
           "supplierName": "Кресло Спарк/Spark",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "777a4e94b3ebf8a6458f"
         },
         {
           "sourceId": 1270,
@@ -174,7 +177,8 @@
           "photoBankImageCount": 6,
           "article": "21419",
           "supplierName": "Кресло Спарк/Spark",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "5dc60d6e6a5e14624667"
         },
         {
           "sourceId": 1917,
@@ -209,7 +213,8 @@
             "gitBlobSha": "645dbcf1fee18134af2e8e37fbd232556c8bfe0a",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ea60f4ebf32148dd384d"
         },
         {
           "sourceId": 1918,
@@ -244,7 +249,8 @@
             "gitBlobSha": "49d68d53807ba42dfa58e8206c65af1d1fbb81dd",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "00dfec9b82586ee1cc2b"
         }
       ]
     },
@@ -285,7 +291,8 @@
           },
           "article": "14433",
           "supplierName": "Кресло Урбан/Urban",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "1a7d121e1fbb353f9f76"
         },
         {
           "sourceId": 1099,
@@ -316,7 +323,8 @@
           "photoBankSource": "https://tetchair.ru/products/kreslo-urban-kozh-zam-metallik-36.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 5,
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "3e1615e2c8da5f42f6c2"
         },
         {
           "sourceId": 1100,
@@ -340,7 +348,8 @@
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "14459",
           "supplierName": "Кресло Урбан/Urban",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "c805fb30c3de234f0f49"
         },
         {
           "sourceId": 1884,
@@ -370,7 +379,8 @@
           "photoBankEnrichedAt": "2026-10-08",
           "article": "14440",
           "supplierName": "Кресло Урбан/Urban",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d515d4e7f51a613e9c87"
         }
       ]
     },
@@ -409,7 +419,8 @@
           },
           "article": "24899",
           "supplierName": "Кресло Чарли/Charli",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "6088f01503ea56843563"
         },
         {
           "sourceId": 879,
@@ -439,7 +450,8 @@
           },
           "article": "24900",
           "supplierName": "Кресло Чарли/Charli",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "cf3b5f195089f4c5810e"
         },
         {
           "sourceId": 1855,
@@ -469,7 +481,8 @@
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26335",
           "supplierName": "Кресло Чарли/Charli",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d66d976b293f79cd02d6"
         },
         {
           "sourceId": 1856,
@@ -499,7 +512,8 @@
           "photoBankEnrichedAt": "2026-10-08",
           "article": "26336",
           "supplierName": "Кресло Чарли/Charli",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "f71ebe6812aa45440ff6"
         }
       ]
     },
@@ -546,7 +560,8 @@
             "gitBlobSha": "b45016031905898316c45c7a1bae751170981865",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "9d18b082ba0a2947b297"
         },
         {
           "sourceId": 947,
@@ -586,7 +601,8 @@
           "photoBankImageCount": 6,
           "article": "13910",
           "supplierName": "Кресло Шарм/Charm",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "f4910b1dc72d63bd3f99"
         },
         {
           "sourceId": 948,
@@ -630,7 +646,8 @@
             "gitBlobSha": "40db1d1987fc7b1d36ffc2176204a74ac2243624",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "013842811884b19588a2"
         },
         {
           "sourceId": 950,
@@ -664,7 +681,8 @@
           "photoBankImageCount": 6,
           "article": "13913",
           "supplierName": "Кресло Шарм/Charm",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "650d9c53dcbb7da3c813"
         },
         {
           "sourceId": 1864,
@@ -699,7 +717,8 @@
             "gitBlobSha": "b301515d979060d7515238877c6c145c5a384597",
             "wholeProduct": true
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "cd048a6bf6dd3077c013"
         }
       ]
     },
@@ -730,7 +749,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "3abb11114bb02273a701"
         },
         {
           "sourceId": 642,
@@ -760,7 +780,8 @@
           },
           "article": "24824",
           "supplierName": "Стул Адоре/Adore (мод.XRB-1025)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4b039fdf46d597f7e505"
         }
       ]
     },
@@ -799,7 +820,8 @@
           },
           "article": "12896",
           "supplierName": "Стул Андромеда/Andromeda",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "9a0b2aebe5cb11d91954"
         },
         {
           "sourceId": 180,
@@ -821,7 +843,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "511ce4a299ff58ff8de3"
         }
       ]
     },
@@ -862,7 +885,8 @@
               "hex": "#171717"
             }
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "3acb3ffa1f3129deb6fc"
         },
         {
           "sourceId": 348,
@@ -896,7 +920,8 @@
           },
           "article": "19947",
           "supplierName": "Стул Арк/Arc",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "6bd9e5e1f2d00467bbe8"
         },
         {
           "sourceId": 1799,
@@ -920,7 +945,8 @@
           "photoBankCode": 19939,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=19939",
           "photoBankEnrichedAt": "2026-10-08",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "f7696fe5abc08dc08cd7"
         }
       ]
     },
@@ -963,7 +989,8 @@
           },
           "article": "24405",
           "supplierName": "Стул Балдур/Baldur",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "abd1dde876e8e939d2c8"
         },
         {
           "sourceId": 182,
@@ -993,7 +1020,8 @@
           },
           "article": "24407",
           "supplierName": "Стул Балдур/Baldur",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ad843ee2a55186c6b711"
         }
       ]
     },
@@ -1026,7 +1054,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "15094",
           "supplierName": "Стул барный Барбер/Barber (мод.KY711D)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ee0e557a85719f64fda3"
         },
         {
           "sourceId": 149,
@@ -1060,7 +1089,8 @@
           },
           "article": "19150",
           "supplierName": "Стул барный Барбер/Barber (мод.KY711D)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "378aace8dbad3dc60daf"
         }
       ]
     },
@@ -1103,7 +1133,8 @@
           },
           "article": "15100",
           "supplierName": "Стул барный Биаджио/Biaggio (мод.KY717)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "85482393fd7f71849e1c"
         },
         {
           "sourceId": 153,
@@ -1137,7 +1168,8 @@
           },
           "article": "15101",
           "supplierName": "Стул барный Биаджио/Biaggio (мод.KY717)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "296b12cea8633f54fe2f"
         }
       ]
     },
@@ -1180,7 +1212,8 @@
           },
           "article": "13660",
           "supplierName": "Стул барный Вимта/Vimta (мод.4021S)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "e9c14830dd117714dc3e"
         },
         {
           "sourceId": 134,
@@ -1214,7 +1247,8 @@
           },
           "article": "21829",
           "supplierName": "Стул барный Вимта/Vimta (мод.4021S)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "2221316fafdb1b5e73bb"
         }
       ]
     },
@@ -1257,7 +1291,8 @@
           },
           "article": "13657",
           "supplierName": "Стул барный Ландо/Lando (мод.4036)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "cf172334642494dba7d6"
         },
         {
           "sourceId": 132,
@@ -1291,7 +1326,8 @@
           },
           "article": "21828",
           "supplierName": "Стул барный Ландо/Lando (мод.4036)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "af27f8a6f9973a4b8e54"
         }
       ]
     },
@@ -1324,7 +1360,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "21239",
           "supplierName": "Стул барный Синди Бар Чаир/Cindy Bar Chair (мод.80-1)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "2252b95f146d05bc9967"
         },
         {
           "sourceId": 160,
@@ -1346,7 +1383,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "8c75de17164e818d0c9b"
         }
       ]
     },
@@ -1379,7 +1417,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "24337",
           "supplierName": "Стул Вали/Vali",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "9c6b5cd2b1d20b0636d3"
         },
         {
           "sourceId": 252,
@@ -1403,7 +1442,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "24338",
           "supplierName": "Стул Вали/Vali",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "8c63cff080adb3a9c8d8"
         }
       ]
     },
@@ -1442,7 +1482,8 @@
           },
           "article": "13988",
           "supplierName": "Стул Верса/Versa (мягкое сиденье)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "5a7f3a6dbe04eddfb4a9"
         },
         {
           "sourceId": 271,
@@ -1472,7 +1513,8 @@
           },
           "article": "13989",
           "supplierName": "Стул Верса/Versa (мягкое сиденье)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "2d6668c1f89986f757ba"
         }
       ]
     },
@@ -1505,7 +1547,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "21247",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "0771ad37358bbb085a7e"
         },
         {
           "sourceId": 479,
@@ -1529,7 +1572,8 @@
           "primaryImageStatus": "visually-approved-current",
           "article": "21248",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "69c99b286fa59af95d8c"
         },
         {
           "sourceId": 483,
@@ -1553,7 +1597,8 @@
           "primaryImageStatus": "visually-approved-current",
           "article": "21249",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "bf08a86218e62bbece27"
         },
         {
           "sourceId": 1812,
@@ -1579,7 +1624,8 @@
           "photoBankEnrichedAt": "2026-10-08",
           "article": "21250",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "2985f70fdbe31c5bbbc5"
         }
       ]
     },
@@ -1622,7 +1668,8 @@
           },
           "article": "13659",
           "supplierName": "Стул Вимта/Vimta (мод.8021)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d8c4e71403d3e2976de2"
         },
         {
           "sourceId": 258,
@@ -1656,7 +1703,8 @@
           },
           "article": "21831",
           "supplierName": "Стул Вимта/Vimta (мод.8021)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "c533df0d72973defe5c5"
         }
       ]
     },
@@ -1695,7 +1743,8 @@
           },
           "article": "12826",
           "supplierName": "Стул Вишбон/Wishbone (мод.CB2212)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "75c0388e171ee3f05604"
         },
         {
           "sourceId": 262,
@@ -1725,7 +1774,8 @@
           },
           "article": "13904",
           "supplierName": "Стул Вишбон/Wishbone (мод.CB2212)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "f22f8c47bff33cd42319"
         }
       ]
     },
@@ -1756,7 +1806,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "80734fd1dd0010306fb5"
         },
         {
           "sourceId": 203,
@@ -1778,7 +1829,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "0c5339211668caf592fa"
         }
       ]
     },
@@ -1817,7 +1869,8 @@
           },
           "article": "10463",
           "supplierName": "Стул жесткое сиденье Макси/Maxi",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4a56b318ff695f3fe312"
         },
         {
           "sourceId": 265,
@@ -1847,7 +1900,8 @@
           },
           "article": "10464",
           "supplierName": "Стул жесткое сиденье Макси/Maxi",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "bdb8e8f7b363ac048000"
         }
       ]
     },
@@ -1878,7 +1932,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "5eeaa17a65ef55a4ed76"
         },
         {
           "sourceId": 412,
@@ -1900,7 +1955,8 @@
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "1a3410096e7d14631bbc"
         }
       ]
     },
@@ -1939,7 +1995,8 @@
           },
           "article": "21244",
           "supplierName": "Стул КXX/QXX (мод.C1058-1)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "dcf1a32222c81284ff0e"
         },
         {
           "sourceId": 759,
@@ -1969,7 +2026,8 @@
           },
           "article": "21245",
           "supplierName": "Стул КXX/QXX (мод.C1058-1)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "00e8a87bd0f1ca945fb3"
         }
       ]
     },
@@ -2012,7 +2070,8 @@
           },
           "article": "13658",
           "supplierName": "Стул Ландо/Lando (мод.8036)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4c7d0b268c5881f21977"
         },
         {
           "sourceId": 223,
@@ -2046,7 +2105,8 @@
           },
           "article": "21830",
           "supplierName": "Стул Ландо/Lando (мод.8036)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "5a36cb7dd446f7278563"
         }
       ]
     },
@@ -2079,7 +2139,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "24412",
           "supplierName": "Стул Локи/Loki",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "beb95f4ad1c0931614bd"
         },
         {
           "sourceId": 225,
@@ -2103,7 +2164,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "24413",
           "supplierName": "Стул Локи/Loki",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "55e55141aa264544540c"
         }
       ]
     },
@@ -2142,7 +2204,8 @@
           },
           "article": "24335",
           "supplierName": "Стул Мани/Mani",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "625146a1befc478a6a48"
         },
         {
           "sourceId": 227,
@@ -2166,7 +2229,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "24336",
           "supplierName": "Стул Мани/Mani",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ece4d3cb0968ffa0f6e8"
         }
       ]
     },
@@ -2205,7 +2269,8 @@
           },
           "article": "13983",
           "supplierName": "Стул мягкое сидение Булл/Bull",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "9367c048c5d4649aa082"
         },
         {
           "sourceId": 267,
@@ -2235,7 +2300,8 @@
           },
           "article": "13985",
           "supplierName": "Стул мягкое сидение Булл/Bull",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "f901d95cdb6418d9f1ab"
         }
       ]
     },
@@ -2272,7 +2338,8 @@
               "hex": "#e5dcc8"
             }
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d894f1d18fbf1add4ba1"
         },
         {
           "sourceId": 232,
@@ -2389,7 +2456,8 @@
               "hex": "#8b8b86"
             }
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "b491394ff8b3541005eb"
         }
       ]
     },
@@ -2428,7 +2496,8 @@
           },
           "article": "20097",
           "supplierName": "Стул складной Фолдер/Folder (мод.3016)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "7c7cbb26cb6db36a6e36"
         },
         {
           "sourceId": 810,
@@ -2458,7 +2527,8 @@
           },
           "article": "20098",
           "supplierName": "Стул складной Фолдер/Folder (мод.3016)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "62c554556a7adcfd2d79"
         }
       ]
     },
@@ -2497,7 +2567,8 @@
           },
           "article": "21271",
           "supplierName": "Стул складной Фолдер/Folder (мод.3023(II))",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "1fa3a3a592bf6a9c1f53"
         },
         {
           "sourceId": 834,
@@ -2527,7 +2598,8 @@
           },
           "article": "21273",
           "supplierName": "Стул складной Фолдер/Folder (мод.3023(II))",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "120995083818c17c5aaf"
         }
       ]
     },
@@ -2568,7 +2640,8 @@
               "hex": "#b99b71"
             }
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "b260fd4e8cac85745a72"
         },
         {
           "sourceId": 250,
@@ -2596,7 +2669,8 @@
               "hex": "#b99b71"
             }
           },
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4e471ca6e73aecf2aa21"
         }
       ]
     },
@@ -2639,7 +2713,8 @@
           },
           "article": "20422",
           "supplierName": "Стул Чилли/Chilly (мод.7094-1)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "92d8c4ba2da93efcc174"
         },
         {
           "sourceId": 415,
@@ -2702,7 +2777,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "14069",
           "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ced41e34004c1acaac2d"
         },
         {
           "sourceId": 1460,
@@ -2726,7 +2802,8 @@
           "primaryImageStatus": "verified-manifest",
           "article": "15268",
           "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d54f3871fb7e735102d3"
         }
       ]
     },
@@ -2759,7 +2836,8 @@
           "primaryImageStatus": "curated-local-cover",
           "article": "25122",
           "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "c2f69135de5140399565"
         },
         {
           "sourceId": 864,
@@ -2789,7 +2867,8 @@
           },
           "article": "25180",
           "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "76030566ecc488588f38"
         },
         {
           "sourceId": 1844,
@@ -2815,7 +2894,8 @@
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25117",
           "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "2f02d3f8daed72fd9aac"
         },
         {
           "sourceId": 1845,
@@ -2840,7 +2920,8 @@
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25181",
           "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4d9f278a8bd2fb09a083"
         }
       ]
     },
@@ -2881,7 +2962,8 @@
           "photoBankImageCount": 4,
           "article": "24682",
           "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "6043235b1298d6c5e944"
         },
         {
           "sourceId": 1218,
@@ -2918,7 +3000,8 @@
           "photoBankImageCount": 4,
           "article": "25109",
           "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "adee06e6fceca2a3121f"
         },
         {
           "sourceId": 1217,
@@ -2949,7 +3032,8 @@
           "photoBankImageCount": 4,
           "article": "25108",
           "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "9d965c5a624c7e94dc81"
         }
       ]
     },
@@ -2990,7 +3074,8 @@
           "photoBankImageCount": 4,
           "article": "25026",
           "supplierName": "Кресло Арена Металбл/Arena Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "169670301ff7075b55ee"
         },
         {
           "sourceId": 922,
@@ -3022,7 +3107,8 @@
           "photoBankImageCount": 4,
           "article": "25027",
           "supplierName": "Кресло Арена Металбл/Arena Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "8581c61b1a2ee65cdc6d"
         },
         {
           "sourceId": 923,
@@ -3054,7 +3140,8 @@
           "photoBankImageCount": 4,
           "article": "25028",
           "supplierName": "Кресло Арена Металбл/Arena Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4acef203ebabe90cc1aa"
         },
         {
           "sourceId": 1861,
@@ -3082,7 +3169,8 @@
           "photoBankCode": 25148,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25148",
           "photoBankEnrichedAt": "2026-10-08",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d57e38c313d3d00c4f9f"
         }
       ]
     },
@@ -3128,7 +3216,8 @@
           "photoBankImageCount": 4,
           "article": "25044",
           "supplierName": "Кресло Базука Металбл/Bazuka Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "0fcf9b5535d32fd80ac3"
         },
         {
           "sourceId": 926,
@@ -3165,7 +3254,8 @@
           "photoBankImageCount": 4,
           "article": "25045",
           "supplierName": "Кресло Базука Металбл/Bazuka Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "f8ef509bc8b18c5b376e"
         },
         {
           "sourceId": 927,
@@ -3202,9 +3292,11 @@
           "photoBankImageCount": 4,
           "article": "25046",
           "supplierName": "Кресло Базука Металбл/Bazuka Metalbl",
-          "galleryVisuallyReviewed": true
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "321016fea5e05aadd666"
         }
       ]
     }
-  }
+  },
+  "mediaRevision": "0c3c1719fdaea374cb4d"
 }
