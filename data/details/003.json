@@ -1624,7 +1624,7 @@
           "primaryImage": "assets/products/955/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 955,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/955/00-main.webp",
             "assets/products/955/03.webp",
@@ -1635,7 +1635,7 @@
             "assets/products/955/pb-photo-03.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -1647,7 +1647,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 3,
           "article": "25022",
-          "supplierName": "Кресло Чиф Металбл/Chief Metalbl"
+          "supplierName": "Кресло Чиф Металбл/Chief Metalbl",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "96671d4ffe516b5c4d85c89fbb04c3e664303112",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 952,
@@ -1657,21 +1662,21 @@
           "specs": "кож/зам/ткань, черный/черный стеганный/черный, 36-6/36-6/TW-11",
           "wholesalePrice": 20590,
           "retailPrice": 25060,
-          "primaryImage": "assets/products/952/02.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/952/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 952,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/952/pb-photo-01.webp",
             "assets/products/952/02.webp",
             "assets/products/952/03.webp",
             "assets/products/952/01.webp",
-            "assets/products/952/pb-photo-01.webp",
             "assets/products/952/pb-photo-02.webp",
             "assets/products/952/pb-photo-03.webp",
             "assets/products/952/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "черный",
@@ -1683,7 +1688,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25019",
-          "supplierName": "Кресло Чиф Металбл/Chief Metalbl"
+          "supplierName": "Кресло Чиф Металбл/Chief Metalbl",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "206aeae1ff65f598e6f991c1aa5e31236aaece06",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 953,
@@ -1693,27 +1703,32 @@
           "specs": "велюр/ткань, серый, 29/TW-12",
           "wholesalePrice": 20010,
           "retailPrice": 24360,
-          "primaryImage": "assets/products/953/02.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/953/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 953,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/953/pb-photo-01.webp",
             "assets/products/953/02.webp",
             "assets/products/953/01.webp",
             "assets/products/953/03.webp",
-            "assets/products/953/pb-photo-01.webp",
             "assets/products/953/pb-photo-02.webp",
             "assets/products/953/pb-photo-03.webp",
             "assets/products/953/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25020,
           "photoBankSource": "https://tetchair.ru/products/kreslo-chief-metalbl-velyur-tkan-seryy-29-tw-12.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25020",
-          "supplierName": "Кресло Чиф Металбл/Chief Metalbl"
+          "supplierName": "Кресло Чиф Металбл/Chief Metalbl",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "3742f3988747b4ada467efe674b89b26b5801a05",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 954,
@@ -1723,21 +1738,21 @@
           "specs": "ткань, серый, KUB 05/TW-12",
           "wholesalePrice": 20010,
           "retailPrice": 24360,
-          "primaryImage": "assets/products/954/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/954/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 954,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/954/pb-photo-01.webp",
             "assets/products/954/01.webp",
             "assets/products/954/03.webp",
             "assets/products/954/02.webp",
-            "assets/products/954/pb-photo-01.webp",
             "assets/products/954/pb-photo-02.webp",
             "assets/products/954/pb-photo-03.webp",
             "assets/products/954/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -1749,7 +1764,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25021",
-          "supplierName": "Кресло Чиф Металбл/Chief Metalbl"
+          "supplierName": "Кресло Чиф Металбл/Chief Metalbl",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "dcde70bb9ffb2e98f0f22ef859a6ecc9fb0bd803",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -2677,21 +2697,21 @@
           "specs": "велюр, серый, 29",
           "wholesalePrice": 13520,
           "retailPrice": 16450,
-          "primaryImage": "assets/products/968/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/968/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 968,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/968/pb-photo-01.webp",
             "assets/products/968/01.webp",
             "assets/products/968/03.webp",
             "assets/products/968/02.webp",
-            "assets/products/968/pb-photo-01.webp",
             "assets/products/968/pb-photo-02.webp",
             "assets/products/968/pb-photo-03.webp",
             "assets/products/968/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -2703,7 +2723,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25345",
-          "supplierName": "Кресло Комфорт Люкс/Comfort Lux (22)"
+          "supplierName": "Кресло Комфорт Люкс/Comfort Lux (22)",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "477c1b4377168fc7ff4a87e67dac4c848916829e",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 967,
@@ -2716,7 +2741,7 @@
           "primaryImage": "assets/products/967/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 967,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/967/00-main.webp",
             "assets/products/967/01.webp",
@@ -2727,7 +2752,7 @@
             "assets/products/967/pb-photo-03.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -2739,7 +2764,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 3,
           "article": "25250",
-          "supplierName": "Кресло Комфорт Люкс/Comfort Lux (22)"
+          "supplierName": "Кресло Комфорт Люкс/Comfort Lux (22)",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "ec308164434269f163b5fe48a86e5c34bdb12cb9",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 969,
@@ -4011,7 +4041,7 @@
           "primaryImage": "assets/products/1154/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1154,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-13.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1154/00-main.webp",
             "assets/products/1154/03.webp",
@@ -4024,13 +4054,18 @@
             "assets/products/1154/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21297,
           "photoBankSource": "https://tetchair.ru/products/kreslo-ibear-tkan-korichnevo-bezhevyy-brown-beige.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 5,
           "article": "21297",
-          "supplierName": "Кресло Айбир/Ibear"
+          "supplierName": "Кресло Айбир/Ibear",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "6d57a09db09fbf309c1732d3748da2336a7b255b",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -4080,7 +4115,7 @@
           "primaryImage": "assets/products/1160/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1160,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-13.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1160/00-main.webp",
             "assets/products/1160/03.webp",
@@ -4088,9 +4123,14 @@
             "assets/products/1160/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24836",
-          "supplierName": "Кресло Айволф/Iwolf"
+          "supplierName": "Кресло Айволф/Iwolf",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "c5b7aef7005500a8140e296e4cfde497dd6df07a",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -4150,21 +4190,21 @@
           "specs": "ткань, серый, KUB 05",
           "wholesalePrice": 15530,
           "retailPrice": 18900,
-          "primaryImage": "assets/products/941/02.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/941/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 941,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/941/pb-photo-01.webp",
             "assets/products/941/02.webp",
             "assets/products/941/01.webp",
             "assets/products/941/03.webp",
-            "assets/products/941/pb-photo-01.webp",
             "assets/products/941/pb-photo-02.webp",
             "assets/products/941/pb-photo-03.webp",
             "assets/products/941/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -4176,7 +4216,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25264",
-          "supplierName": "Кресло Босс Металбл/Boss Metalbl (22)"
+          "supplierName": "Кресло Босс Металбл/Boss Metalbl (22)",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "0afe4e3983798473229bbf390687faef835e8d72",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 942,
@@ -4186,21 +4231,21 @@
           "specs": "ткань, светло-коричневый, KUB 03",
           "wholesalePrice": 15530,
           "retailPrice": 18900,
-          "primaryImage": "assets/products/942/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/942/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 942,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/942/pb-photo-01.webp",
             "assets/products/942/01.webp",
             "assets/products/942/03.webp",
             "assets/products/942/02.webp",
-            "assets/products/942/pb-photo-01.webp",
             "assets/products/942/pb-photo-02.webp",
             "assets/products/942/pb-photo-03.webp",
             "assets/products/942/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -4212,7 +4257,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25265",
-          "supplierName": "Кресло Босс Металбл/Boss Metalbl (22)"
+          "supplierName": "Кресло Босс Металбл/Boss Metalbl (22)",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "0d987dbd519bf340c1e4b7ec4aba15a24298dee1",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 943,
@@ -4863,15 +4913,15 @@
           "specs": "ткань, черный, 2603",
           "wholesalePrice": 8460,
           "retailPrice": 10290,
-          "primaryImage": "assets/products/1259/01.webp",
-          "primaryImageVerified": false,
+          "primaryImage": "assets/products/1259/pb-photo-01.webp",
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1259,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
+            "assets/products/1259/pb-photo-01.webp",
             "assets/products/1259/01.webp",
             "assets/products/1259/02.webp",
             "assets/products/1259/03.webp",
-            "assets/products/1259/pb-photo-01.webp",
             "assets/products/1259/pb-photo-02.webp",
             "assets/products/1259/pb-photo-03.webp",
             "assets/products/1259/pb-photo-04.webp",
@@ -4879,7 +4929,7 @@
             "assets/products/1259/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "черный",
@@ -4891,7 +4941,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "24247",
-          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt"
+          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "a02c9d1e5f844036bf23d6f3e296cb14c44e6f8b",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1260,
@@ -4904,7 +4959,7 @@
           "primaryImage": "assets/products/1260/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1260,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-14.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1260/00-main.webp",
             "assets/products/1260/01.webp",
@@ -4917,7 +4972,7 @@
             "assets/products/1260/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -4929,7 +4984,12 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 5,
           "article": "24248",
-          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt"
+          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "b51ba2d977802b74e47e146a916f3e5d02279137",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1915,
@@ -4942,7 +5002,7 @@
           "primaryImage": "assets/products/1915/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1915,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1915/oct-00-main.webp",
             "assets/products/1915/oct-01.webp",
@@ -4953,12 +5013,17 @@
             "assets/products/1915/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 24245,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=24245",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "24245",
-          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt"
+          "supplierName": "Кресло Прагматик Плт/Pragmatic Plt",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "4971d3e46589a4d7a6cacca43ddd294470b30671",
+            "wholeProduct": true
+          }
         }
       ]
     },

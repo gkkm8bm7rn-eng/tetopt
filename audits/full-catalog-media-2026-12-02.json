@@ -4,7 +4,7 @@
   "models": 613,
   "variants": 1466,
   "galleryReferences": 7450,
-  "approvedCovers": 22,
+  "approvedCovers": 39,
   "completedGalleryReviews": 0,
   "publicationReady": false,
   "rows": [
@@ -11496,7 +11496,12 @@
         "assets/products/955/pb-photo-03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/955/00-main.webp",
+        "gitBlobSha": "96671d4ffe516b5c4d85c89fbb04c3e664303112",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "955"
       },
       "galleryReview": "pending"
     },
@@ -11518,7 +11523,12 @@
         "assets/products/952/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/952/pb-photo-01.webp",
+        "gitBlobSha": "206aeae1ff65f598e6f991c1aa5e31236aaece06",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "952"
       },
       "galleryReview": "pending"
     },
@@ -11540,7 +11550,12 @@
         "assets/products/953/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/953/pb-photo-01.webp",
+        "gitBlobSha": "3742f3988747b4ada467efe674b89b26b5801a05",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "953"
       },
       "galleryReview": "pending"
     },
@@ -11562,7 +11577,12 @@
         "assets/products/954/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/954/pb-photo-01.webp",
+        "gitBlobSha": "dcde70bb9ffb2e98f0f22ef859a6ecc9fb0bd803",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "954"
       },
       "galleryReview": "pending"
     },
@@ -12118,7 +12138,12 @@
         "assets/products/968/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/968/pb-photo-01.webp",
+        "gitBlobSha": "477c1b4377168fc7ff4a87e67dac4c848916829e",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "968"
       },
       "galleryReview": "pending"
     },
@@ -12140,7 +12165,12 @@
         "assets/products/967/pb-photo-03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/967/00-main.webp",
+        "gitBlobSha": "ec308164434269f163b5fe48a86e5c34bdb12cb9",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "967"
       },
       "galleryReview": "pending"
     },
@@ -12158,7 +12188,8 @@
         "assets/products/969/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Three photos: side and rear only. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -12749,7 +12780,12 @@
         "assets/products/1154/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1154/00-main.webp",
+        "gitBlobSha": "6d57a09db09fbf309c1732d3748da2336a7b255b",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1154"
       },
       "galleryReview": "pending"
     },
@@ -12792,7 +12828,12 @@
         "assets/products/1160/01.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1160/00-main.webp",
+        "gitBlobSha": "c5b7aef7005500a8140e296e4cfde497dd6df07a",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1160"
       },
       "galleryReview": "pending"
     },
@@ -12841,7 +12882,12 @@
         "assets/products/941/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/941/pb-photo-01.webp",
+        "gitBlobSha": "0afe4e3983798473229bbf390687faef835e8d72",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "941"
       },
       "galleryReview": "pending"
     },
@@ -12863,7 +12909,12 @@
         "assets/products/942/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/942/pb-photo-01.webp",
+        "gitBlobSha": "0d987dbd519bf340c1e4b7ec4aba15a24298dee1",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "942"
       },
       "galleryReview": "pending"
     },
@@ -12885,7 +12936,8 @@
         "assets/products/943/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Straight front available (pb-photo-02.webp); no full front three-quarter in reviewed photos. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -13015,7 +13067,8 @@
         "assets/products/1003/pb-photo-04.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Side/rear and detail crops only. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -13306,7 +13359,12 @@
         "assets/products/1259/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1259/pb-photo-01.webp",
+        "gitBlobSha": "a02c9d1e5f844036bf23d6f3e296cb14c44e6f8b",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1259"
       },
       "galleryReview": "pending"
     },
@@ -13330,7 +13388,12 @@
         "assets/products/1260/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1260/00-main.webp",
+        "gitBlobSha": "b51ba2d977802b74e47e146a916f3e5d02279137",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1260"
       },
       "galleryReview": "pending"
     },
@@ -13352,7 +13415,12 @@
         "assets/products/1915/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1915/oct-00-main.webp",
+        "gitBlobSha": "4971d3e46589a4d7a6cacca43ddd294470b30671",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1915"
       },
       "galleryReview": "pending"
     },
@@ -13499,7 +13567,8 @@
         "assets/products/1269/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Straight front available (pb-photo-01.webp); other photos side/rear or detail. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -13523,7 +13592,8 @@
         "assets/products/1270/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Straight front available (pb-photo-01.webp); other photos side/rear or detail. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -13545,7 +13615,12 @@
         "assets/products/1917/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1917/oct-00-main.webp",
+        "gitBlobSha": "645dbcf1fee18134af2e8e37fbd232556c8bfe0a",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1917"
       },
       "galleryReview": "pending"
     },
@@ -13567,7 +13642,12 @@
         "assets/products/1918/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1918/oct-00-main.webp",
+        "gitBlobSha": "49d68d53807ba42dfa58e8206c65af1d1fbb81dd",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1918"
       },
       "galleryReview": "pending"
     },
@@ -13703,7 +13783,8 @@
         "assets/products/947/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Straight front available (pb-photo-01.webp); other photos side/rear or detail. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -13727,7 +13808,12 @@
         "assets/products/948/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/948/pb-photo-01.webp",
+        "gitBlobSha": "40db1d1987fc7b1d36ffc2176204a74ac2243624",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "948"
       },
       "galleryReview": "pending"
     },
@@ -13751,7 +13837,8 @@
         "assets/products/950/pb-info-02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "Straight front available (pb-photo-01.webp); other photos side/rear or detail. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -13773,7 +13860,12 @@
         "assets/products/1864/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1864/oct-00-main.webp",
+        "gitBlobSha": "b301515d979060d7515238877c6c145c5a384597",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1864"
       },
       "galleryReview": "pending"
     },
