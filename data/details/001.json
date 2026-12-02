@@ -511,24 +511,25 @@
           "specs": "букле, бежевый",
           "wholesalePrice": 3544,
           "retailPrice": 4790,
-          "primaryImage": "assets/products/493/00-front.webp",
+          "primaryImage": "assets/products/493/supplier-26023-16ac1ed24f2e.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 493,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/493/supplier-26023-16ac1ed24f2e.webp",
             "assets/products/493/00-front.webp",
-            "assets/products/493/02.webp",
-            "assets/products/493/03.webp",
-            "assets/products/493/01.webp"
+            "assets/products/493/02.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 3,
           "primaryImageStatus": "curated-local-cover",
           "axes": {
             "soft": {
               "label": "бежевый",
               "hex": "#cbbb9f"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "2fcc843719f8d80cf70d"
         },
         {
           "sourceId": 491,
@@ -3979,17 +3980,19 @@
           "specs": "Тренд, велюр, синий, 49х51х93см",
           "wholesalePrice": 3048,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/602/02.webp",
+          "primaryImage": "assets/products/602/supplier-24795-54f7c9889e91.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 602,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/602/supplier-24795-54f7c9889e91.webp",
             "assets/products/602/02.webp",
-            "assets/products/602/03.webp",
-            "assets/products/602/01.webp"
+            "assets/products/602/supplier-24795-37fa0ac81a35.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-local-replacement"
+          "primaryImageStatus": "visually-approved-local-replacement",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "7c63788621bd4e259122"
         },
         {
           "sourceId": 609,
@@ -4512,5 +4515,5 @@
       ]
     }
   },
-  "mediaRevision": "49a828de931f8368ad76"
+  "mediaRevision": "6ccddaf52d21c15a0068"
 }

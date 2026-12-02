@@ -1110,16 +1110,19 @@
           "specs": "Экокожа LUX Classic 18-13, св.-коричневый",
           "wholesalePrice": 23460,
           "retailPrice": 28560,
-          "primaryImage": "assets/products/1095/01.webp",
+          "primaryImage": "assets/products/1095/supplier-25923-a5b28ff86e3b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1095,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1095/supplier-25923-a5b28ff86e3b.webp",
             "assets/products/1095/01.webp",
             "assets/products/1095/02.webp",
-            "assets/products/1095/03.webp"
+            "assets/products/1095/supplier-25923-2d315242f7de.webp",
+            "assets/products/1095/supplier-25923-309b3dbfded6.webp",
+            "assets/products/1095/supplier-25923-dc7fd0b6a631.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "soft": {
@@ -1128,7 +1131,9 @@
             }
           },
           "article": "25923",
-          "supplierName": "Кресло Траст Люкс/Trust Lux"
+          "supplierName": "Кресло Траст Люкс/Trust Lux",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "90d1faa17746c6fe2274"
         },
         {
           "sourceId": 1094,
@@ -1271,16 +1276,20 @@
           "specs": "ткань, голубой",
           "wholesalePrice": 3670,
           "retailPrice": 5250,
-          "primaryImage": "assets/products/1152/02.webp",
+          "primaryImage": "assets/products/1152/supplier-21798-98f0bc3357b6.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1152,
           "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
           "images": [
+            "assets/products/1152/supplier-21798-98f0bc3357b6.webp",
+            "assets/products/1152/01.webp",
             "assets/products/1152/02.webp",
-            "assets/products/1152/03.webp",
-            "assets/products/1152/01.webp"
+            "assets/products/1152/supplier-21798-a600b2574fe6.webp",
+            "assets/products/1152/supplier-21798-3a41089942a9.webp",
+            "assets/products/1152/supplier-21798-9d107666ce14.webp",
+            "assets/products/1152/supplier-21798-9d494626b090.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 7,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -1289,7 +1298,9 @@
             }
           },
           "article": "21798",
-          "supplierName": "Кресло Фанни/Funny"
+          "supplierName": "Кресло Фанни/Funny",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "fa55d778ca24ae759b59"
         }
       ]
     },
@@ -1454,23 +1465,27 @@
           "specs": "вельвет, бежевый",
           "wholesalePrice": 12075,
           "retailPrice": 14000,
-          "primaryImage": "assets/products/1009/01.webp",
+          "primaryImage": "assets/products/1009/supplier-26038-5defd576d527.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1009,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1009/supplier-26038-5defd576d527.webp",
             "assets/products/1009/01.webp",
+            "assets/products/1009/supplier-26038-a3da3a639b57.webp",
             "assets/products/1009/02.webp",
-            "assets/products/1009/03.webp"
+            "assets/products/1009/supplier-26038-dbf97b322ba6.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 5,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
               "label": "бежевый",
               "hex": "#cbbb9f"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ab3b94b681730aa7ca17"
         },
         {
           "sourceId": 1010,
@@ -1480,23 +1495,27 @@
           "specs": "вельвет, серый",
           "wholesalePrice": 12075,
           "retailPrice": 14000,
-          "primaryImage": "assets/products/1010/01.webp",
+          "primaryImage": "assets/products/1010/supplier-26039-de2e7457ba61.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1010,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1010/supplier-26039-de2e7457ba61.webp",
             "assets/products/1010/01.webp",
+            "assets/products/1010/supplier-26039-0c515269bf61.webp",
             "assets/products/1010/02.webp",
-            "assets/products/1010/03.webp"
+            "assets/products/1010/supplier-26039-674cc6219f8d.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 5,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
               "label": "серый",
               "hex": "#8b8b86"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "aeed8b6ebd6509abf4ec"
         },
         {
           "sourceId": 1784,
@@ -1868,14 +1887,14 @@
           "specs": "опора 360, велюр, изумрудный",
           "wholesalePrice": 6095,
           "retailPrice": 8250,
-          "primaryImage": "assets/products/575/01.webp",
+          "primaryImage": "assets/products/575/supplier-24992-3168ea7e105f.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 575,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/575/01.webp",
-            "assets/products/575/03.webp",
-            "assets/products/575/02.webp"
+            "assets/products/575/supplier-24992-3168ea7e105f.webp",
+            "assets/products/575/02.webp",
+            "assets/products/575/supplier-24992-c8c3c1e3fee2.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "needs-photo-search",
@@ -1884,7 +1903,9 @@
               "label": "изумрудный",
               "hex": "#356c5b"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "883559572ea8c9d43a82"
         },
         {
           "sourceId": 576,
@@ -1923,14 +1944,14 @@
           "specs": "опора 360, велюр, серый, 29",
           "wholesalePrice": 6095,
           "retailPrice": 8250,
-          "primaryImage": "assets/products/577/01.webp",
+          "primaryImage": "assets/products/577/supplier-24994-1fe9cd569ae3.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 577,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/577/01.webp",
+            "assets/products/577/supplier-24994-1fe9cd569ae3.webp",
             "assets/products/577/02.webp",
-            "assets/products/577/03.webp"
+            "assets/products/577/supplier-24994-b932cfee920b.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "needs-photo-search",
@@ -1939,7 +1960,9 @@
               "label": "серый",
               "hex": "#8b8b86"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "6b11652fc1c19b55fc21"
         },
         {
           "sourceId": 1813,
@@ -3115,19 +3138,25 @@
           "specs": "кож/зам, бежевый, 36-34",
           "wholesalePrice": 10150,
           "retailPrice": 13720,
-          "primaryImage": "assets/products/1105/01.webp",
+          "primaryImage": "assets/products/1105/supplier-14452-77ca0ad187ed.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1105,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/1105/01.webp",
+            "assets/products/1105/supplier-14452-77ca0ad187ed.webp",
+            "assets/products/1105/02.webp",
             "assets/products/1105/03.webp",
-            "assets/products/1105/02.webp"
+            "assets/products/1105/01.webp",
+            "assets/products/1105/supplier-14452-3680bd34a25f.webp",
+            "assets/products/1105/supplier-14452-ad7667928409.webp",
+            "assets/products/1105/supplier-14452-9936b83169f3.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 7,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "14452",
-          "supplierName": "Кресло Урбан-Лоу/Urban-Low"
+          "supplierName": "Кресло Урбан-Лоу/Urban-Low",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "a1f72373ed8892b30de9"
         },
         {
           "sourceId": 1106,
@@ -3137,19 +3166,23 @@
           "specs": "кож/зам, черный, 36-6",
           "wholesalePrice": 10150,
           "retailPrice": 13720,
-          "primaryImage": "assets/products/1106/01.webp",
+          "primaryImage": "assets/products/1106/supplier-14460-d9e6d9eec2f5.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1106,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1106/supplier-14460-d9e6d9eec2f5.webp",
             "assets/products/1106/01.webp",
             "assets/products/1106/02.webp",
-            "assets/products/1106/03.webp"
+            "assets/products/1106/supplier-14460-7ebadc728ae1.webp",
+            "assets/products/1106/supplier-14460-41833bb4657b.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 5,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "14460",
-          "supplierName": "Кресло Урбан-Лоу/Urban-Low"
+          "supplierName": "Кресло Урбан-Лоу/Urban-Low",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "a2927d91d21a7dd8a77a"
         }
       ]
     },
@@ -3473,19 +3506,21 @@
           "specs": "крестовина 64см, вельвет, бежевый",
           "wholesalePrice": 11950,
           "retailPrice": 14540,
-          "primaryImage": "assets/products/294/01.webp",
+          "primaryImage": "assets/products/294/supplier-25978-49143a3d299f.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 294,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/294/supplier-25978-49143a3d299f.webp",
             "assets/products/294/01.webp",
-            "assets/products/294/02.webp",
-            "assets/products/294/03.webp"
+            "assets/products/294/supplier-25978-d974a2df3a42.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-current",
           "article": "25978",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "8236982e16d57a15d280"
         },
         {
           "sourceId": 295,
@@ -3584,14 +3619,14 @@
           "specs": "опора 360, велюр, изумрудный",
           "wholesalePrice": 6314,
           "retailPrice": 8540,
-          "primaryImage": "assets/products/619/01.webp",
+          "primaryImage": "assets/products/619/supplier-24996-a3b614fc92e5.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 619,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/619/01.webp",
+            "assets/products/619/supplier-24996-a3b614fc92e5.webp",
             "assets/products/619/02.webp",
-            "assets/products/619/03.webp"
+            "assets/products/619/supplier-24996-c8c3c1e3fee2.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-local-replacement",
@@ -3600,7 +3635,9 @@
               "label": "изумрудный",
               "hex": "#356c5b"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "95a5b8a4f04f071ed4a4"
         },
         {
           "sourceId": 620,
@@ -3610,14 +3647,14 @@
           "specs": "опора 360, велюр, бежевый, 7",
           "wholesalePrice": 6314,
           "retailPrice": 8540,
-          "primaryImage": "assets/products/620/02.webp",
+          "primaryImage": "assets/products/620/supplier-24997-0231d2797760.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 620,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/620/02.webp",
+            "assets/products/620/supplier-24997-0231d2797760.webp",
             "assets/products/620/01.webp",
-            "assets/products/620/03.webp"
+            "assets/products/620/supplier-24997-c8c3c1e3fee2.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-current",
@@ -3626,7 +3663,9 @@
               "label": "бежевый",
               "hex": "#cbbb9f"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "c7ae69d9068eaade3aea"
         },
         {
           "sourceId": 621,
@@ -3841,14 +3880,14 @@
           "specs": "ткань/металл, 47х54х82см, коричневый бархат 12/черный",
           "wholesalePrice": 3340,
           "retailPrice": 5810,
-          "primaryImage": "assets/products/474/02.webp",
+          "primaryImage": "assets/products/474/supplier-15471-c6c911d4e60b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 474,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/474/supplier-15471-c6c911d4e60b.webp",
             "assets/products/474/02.webp",
-            "assets/products/474/03.webp",
-            "assets/products/474/01.webp"
+            "assets/products/474/supplier-15471-129245525709.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-current",
@@ -3863,7 +3902,9 @@
             }
           },
           "article": "15471",
-          "supplierName": "Стул Рево/Revo (мод. 7033)"
+          "supplierName": "Стул Рево/Revo (мод. 7033)",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "abadb2f0fba01f95cd4d"
         },
         {
           "sourceId": 475,
@@ -4080,29 +4121,28 @@
           "specs": "флок, ткань , олива/серый/серый, 23/29/W-12",
           "wholesalePrice": 7890,
           "retailPrice": 9600,
-          "primaryImage": "assets/products/1214/01.webp",
+          "primaryImage": "assets/products/1214/supplier-21646-b55827ce20bd.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1214,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1214/supplier-21646-b55827ce20bd.webp",
             "assets/products/1214/01.webp",
-            "assets/products/1214/03.webp",
             "assets/products/1214/02.webp",
-            "assets/products/1214/pb-photo-01.webp",
+            "assets/products/1214/supplier-21646-a3dc8a56e124.webp",
             "assets/products/1214/pb-photo-02.webp",
-            "assets/products/1214/pb-photo-03.webp",
-            "assets/products/1214/pb-photo-04.webp",
-            "assets/products/1214/pb-info-01.webp",
-            "assets/products/1214/pb-info-02.webp"
+            "assets/products/1214/pb-photo-03.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 21646,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-flok-tkan-oliva-seryy-seryy-23-29-w-12.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21646",
-          "supplierName": "Кресло Авиатор/Aviator"
+          "supplierName": "Кресло Авиатор/Aviator",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d1e2770ae7993a658fa7"
         },
         {
           "sourceId": 1213,
@@ -4790,19 +4830,21 @@
           "specs": "рогожка/металл, 97х98х90-96см, серо-бежевый, 3м16/2",
           "wholesalePrice": 10210,
           "retailPrice": 13790,
-          "primaryImage": "assets/products/883/02.webp",
+          "primaryImage": "assets/products/883/supplier-21617-67b28cb2961b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 883,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/883/supplier-21617-67b28cb2961b.webp",
             "assets/products/883/02.webp",
-            "assets/products/883/01.webp",
-            "assets/products/883/03.webp"
+            "assets/products/883/01.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "21617",
-          "supplierName": "Кресло Клауд Хоум/Cloude Home"
+          "supplierName": "Кресло Клауд Хоум/Cloude Home",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "1aff2df3ce28807b798c"
         },
         {
           "sourceId": 884,
@@ -4842,16 +4884,18 @@
           "specs": "металл капучино, букле, коричневый",
           "wholesalePrice": 10210,
           "retailPrice": 13790,
-          "primaryImage": "assets/products/885/02.webp",
+          "primaryImage": "assets/products/885/supplier-25916-ba71fbdbd44d.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 885,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/885/supplier-25916-ba71fbdbd44d.webp",
             "assets/products/885/02.webp",
+            "assets/products/885/supplier-25916-0d3880abd361.webp",
             "assets/products/885/01.webp",
-            "assets/products/885/03.webp"
+            "assets/products/885/supplier-25916-c7297575d3b9.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 5,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "hard": {
@@ -4860,7 +4904,9 @@
             }
           },
           "article": "25916",
-          "supplierName": "Кресло Клауд Хоум/Cloude Home"
+          "supplierName": "Кресло Клауд Хоум/Cloude Home",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "0515ef5b6acc72f04605"
         },
         {
           "sourceId": 1848,
@@ -5389,5 +5435,5 @@
       ]
     }
   },
-  "mediaRevision": "5c45117f66e8ad80e9c5"
+  "mediaRevision": "8a3ca457f1a67a97dc86"
 }

@@ -2244,17 +2244,22 @@
           "specs": "ткань/флок, серый, Cats/29",
           "wholesalePrice": 6992,
           "retailPrice": 9450,
-          "primaryImage": "assets/products/1033/01.webp",
+          "primaryImage": "assets/products/1033/supplier-19026-fda05151643c.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1033,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1033/supplier-19026-fda05151643c.webp",
             "assets/products/1033/01.webp",
             "assets/products/1033/03.webp",
-            "assets/products/1033/02.webp"
+            "assets/products/1033/supplier-19026-34084a8517cc.webp",
+            "assets/products/1033/supplier-19026-3b2cfb55f8bd.webp",
+            "assets/products/1033/supplier-19026-a4e2b32afd04.webp"
           ],
-          "localImageCount": 3,
-          "primaryImageStatus": "visually-approved-local-replacement"
+          "localImageCount": 6,
+          "primaryImageStatus": "visually-approved-local-replacement",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "df3287b35738e567ed94"
         },
         {
           "sourceId": 1036,
@@ -6254,16 +6259,20 @@
           "specs": "флок , бежевый, 7",
           "wholesalePrice": 5930,
           "retailPrice": 7210,
-          "primaryImage": "assets/products/1241/02.webp",
+          "primaryImage": "assets/products/1241/supplier-21659-2738153315cb.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1241,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1241/supplier-21659-2738153315cb.webp",
+            "assets/products/1241/01.webp",
             "assets/products/1241/02.webp",
-            "assets/products/1241/03.webp",
-            "assets/products/1241/01.webp"
+            "assets/products/1241/supplier-21659-08b9f3510016.webp",
+            "assets/products/1241/supplier-21659-059da3912cba.webp",
+            "assets/products/1241/supplier-21659-e4d99d9a1656.webp",
+            "assets/products/1241/supplier-21659-04b2bb7fa4dc.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 7,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -6272,7 +6281,9 @@
             }
           },
           "article": "21659",
-          "supplierName": "Кресло Ван/One"
+          "supplierName": "Кресло Ван/One",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4db96eaa202b84f08869"
         },
         {
           "sourceId": 1244,
@@ -7133,19 +7144,24 @@
           "specs": "кож/зам/ткань, коричневый/бронзовый, 36-36/21",
           "wholesalePrice": 11160,
           "retailPrice": 13580,
-          "primaryImage": "assets/products/1086/01.webp",
+          "primaryImage": "assets/products/1086/supplier-19516-a413082ef06c.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1086,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1086/supplier-19516-a413082ef06c.webp",
             "assets/products/1086/01.webp",
             "assets/products/1086/02.webp",
-            "assets/products/1086/03.webp"
+            "assets/products/1086/supplier-19516-f33ccc625ad3.webp",
+            "assets/products/1086/supplier-19516-7e9efbaf0023.webp",
+            "assets/products/1086/supplier-19516-0c070ca8f964.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "article": "19516",
-          "supplierName": "Кресло Тренди/Trendy (22)"
+          "supplierName": "Кресло Тренди/Trendy (22)",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ffc35cb64613584b4945"
         },
         {
           "sourceId": 1091,
@@ -7645,18 +7661,18 @@
           "specs": "кож/зам, белый, 36-01",
           "wholesalePrice": 6890,
           "retailPrice": 8390,
-          "primaryImage": "assets/products/1229/02.webp",
+          "primaryImage": "assets/products/1229/supplier-25732-8eaa2ba4c36b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1229,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/1229/02.webp",
+            "assets/products/1229/supplier-25732-8eaa2ba4c36b.webp",
             "assets/products/1229/01.webp",
-            "assets/products/1229/03.webp",
+            "assets/products/1229/02.webp",
             "assets/products/1229/pb-photo-01.webp",
-            "assets/products/1229/pb-photo-02.webp",
-            "assets/products/1229/pb-photo-03.webp",
-            "assets/products/1229/pb-photo-04.webp"
+            "assets/products/1229/pb-photo-04.webp",
+            "assets/products/1229/supplier-25732-484298e57320.webp",
+            "assets/products/1229/supplier-25732-dcd182b9d58e.webp"
           ],
           "localImageCount": 7,
           "primaryImageStatus": "visually-approved-current",
@@ -7665,7 +7681,9 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25732",
-          "supplierName": "Кресло Фиеста/Fiesta"
+          "supplierName": "Кресло Фиеста/Fiesta",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "4a46e01d19be9b593d5f"
         },
         {
           "sourceId": 1230,
@@ -8146,14 +8164,14 @@
           "specs": "опора 360, букле, бежевый",
           "wholesalePrice": 5070,
           "retailPrice": 6860,
-          "primaryImage": "assets/products/496/02.webp",
+          "primaryImage": "assets/products/496/supplier-26026-33244aabb63b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 496,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/496/supplier-26026-33244aabb63b.webp",
             "assets/products/496/02.webp",
-            "assets/products/496/01.webp",
-            "assets/products/496/03.webp"
+            "assets/products/496/01.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-local-replacement",
@@ -8162,7 +8180,9 @@
               "label": "бежевый",
               "hex": "#cbbb9f"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "96fe18fe57712ceaa74c"
         },
         {
           "sourceId": 501,
@@ -8172,14 +8192,14 @@
           "specs": "опора 360, велюр/букле (HYP), бежевый",
           "wholesalePrice": 5300,
           "retailPrice": 7170,
-          "primaryImage": "assets/products/501/02.webp",
+          "primaryImage": "assets/products/501/supplier-26031-a615d6f228e2.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 501,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/501/02.webp",
+            "assets/products/501/supplier-26031-a615d6f228e2.webp",
             "assets/products/501/01.webp",
-            "assets/products/501/03.webp"
+            "assets/products/501/supplier-26031-28d4ae90e814.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-local-replacement",
@@ -8188,7 +8208,9 @@
               "label": "бежевый",
               "hex": "#cbbb9f"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "364ee220756aabba2088"
         },
         {
           "sourceId": 497,
@@ -8229,9 +8251,11 @@
           "primaryImageSourceId": 498,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
-            "assets/products/498/01.webp"
+            "assets/products/498/01.webp",
+            "assets/products/498/supplier-26028-9a19df998563.webp",
+            "assets/products/498/supplier-26028-8fb5f4ca581b.webp"
           ],
-          "localImageCount": 1,
+          "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -8240,7 +8264,7 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "dce2a712f7aeeba776fb"
+          "mediaRevision": "8013b09830d5e61f168e"
         },
         {
           "sourceId": 499,
@@ -8255,9 +8279,10 @@
           "primaryImageSourceId": 499,
           "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
           "images": [
-            "assets/products/499/01.webp"
+            "assets/products/499/01.webp",
+            "assets/products/499/supplier-26029-429f53c46284.webp"
           ],
-          "localImageCount": 1,
+          "localImageCount": 2,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -8266,7 +8291,7 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "72c1d9020ca848a60a4b"
+          "mediaRevision": "469d956c22d35eb2f3d1"
         },
         {
           "sourceId": 500,
@@ -8276,14 +8301,14 @@
           "specs": "опора 360, велюр/букле (HYP), светло-серый",
           "wholesalePrice": 5300,
           "retailPrice": 7170,
-          "primaryImage": "assets/products/500/02.webp",
+          "primaryImage": "assets/products/500/supplier-26030-7997a5c4ce28.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 500,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/500/supplier-26030-7997a5c4ce28.webp",
             "assets/products/500/02.webp",
-            "assets/products/500/01.webp",
-            "assets/products/500/03.webp"
+            "assets/products/500/supplier-26030-b07ff7c9b5a6.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-local-replacement",
@@ -8292,7 +8317,9 @@
               "label": "светло-серый",
               "hex": "#c7c7c2"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "0e2368b25a506032e50d"
         }
       ]
     },
@@ -9686,14 +9713,14 @@
           "specs": "экокожа, бежевый, 45х56х113см",
           "wholesalePrice": 4590,
           "retailPrice": 5880,
-          "primaryImage": "assets/products/130/03.webp",
+          "primaryImage": "assets/products/130/supplier-24913-47cc64d047f9.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 130,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/130/supplier-24913-47cc64d047f9.webp",
             "assets/products/130/03.webp",
-            "assets/products/130/02.webp",
-            "assets/products/130/01.webp"
+            "assets/products/130/supplier-24913-458a0a89a7be.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
@@ -9704,7 +9731,9 @@
             }
           },
           "article": "24913",
-          "supplierName": "Стул барный Медео/Medeo"
+          "supplierName": "Стул барный Медео/Medeo",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "22f49afd60dc1b64c6e4"
         },
         {
           "sourceId": 129,
@@ -9714,14 +9743,14 @@
           "specs": "экокожа, черный, 45х56х113см",
           "wholesalePrice": 4590,
           "retailPrice": 5880,
-          "primaryImage": "assets/products/129/03.webp",
+          "primaryImage": "assets/products/129/supplier-24912-abd4fd67bfbd.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 129,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/129/supplier-24912-abd4fd67bfbd.webp",
             "assets/products/129/03.webp",
-            "assets/products/129/02.webp",
-            "assets/products/129/01.webp"
+            "assets/products/129/supplier-24912-ac33b227e481.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
@@ -9732,7 +9761,9 @@
             }
           },
           "article": "24912",
-          "supplierName": "Стул барный Медео/Medeo"
+          "supplierName": "Стул барный Медео/Medeo",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "935e5c4cbd690b59f6ec"
         }
       ]
     },
@@ -9782,14 +9813,14 @@
           "specs": "дерево вяз, 49,5х53,5х87см, античный белый ",
           "wholesalePrice": 9610,
           "retailPrice": 12530,
-          "primaryImage": "assets/products/193/02.webp",
+          "primaryImage": "assets/products/193/supplier-10978-563b3e7981da.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 193,
           "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
           "images": [
+            "assets/products/193/supplier-10978-563b3e7981da.webp",
             "assets/products/193/02.webp",
-            "assets/products/193/03.webp",
-            "assets/products/193/01.webp"
+            "assets/products/193/supplier-10978-5ccb16876886.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
@@ -9800,7 +9831,9 @@
             }
           },
           "article": "10978",
-          "supplierName": "Стул Кросс/Cross (мод.CB2001)"
+          "supplierName": "Стул Кросс/Cross (мод.CB2001)",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "ef4004189b5cd0647300"
         },
         {
           "sourceId": 194,
@@ -9861,5 +9894,5 @@
       ]
     }
   },
-  "mediaRevision": "34972f127737122c110f"
+  "mediaRevision": "9964ab44f7a92300cf5b"
 }

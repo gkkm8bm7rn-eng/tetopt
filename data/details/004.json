@@ -2349,14 +2349,14 @@
           "specs": "дерево гевея, 45х53х97см, слоновая кость 2-5, ткань бежевая,рисунок золотистый 180-09",
           "wholesalePrice": 7570,
           "retailPrice": 9210,
-          "primaryImage": "assets/products/232/02.webp",
+          "primaryImage": "assets/products/232/supplier-12489-7a58249cd108.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 232,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/232/supplier-12489-7a58249cd108.webp",
             "assets/products/232/02.webp",
-            "assets/products/232/03.webp",
-            "assets/products/232/01.webp"
+            "assets/products/232/supplier-12489-a77e469689eb.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-current",
@@ -2367,7 +2367,9 @@
             }
           },
           "article": "12489",
-          "supplierName": "Стул Опера/Opera (OP-SC)"
+          "supplierName": "Стул Опера/Opera (OP-SC)",
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "d09697a629d085c3b875"
         },
         {
           "sourceId": 233,
@@ -2377,14 +2379,14 @@
           "specs": "дерево гевея, 45х53х97см, слоновая кость 2-5, ткань бежевая, рисунок золотистый 180-9",
           "wholesalePrice": 7567,
           "retailPrice": 9460,
-          "primaryImage": "assets/products/233/02.webp",
+          "primaryImage": "assets/products/233/supplier-12489-7a58249cd108.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 233,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/233/supplier-12489-7a58249cd108.webp",
             "assets/products/233/02.webp",
-            "assets/products/233/03.webp",
-            "assets/products/233/01.webp"
+            "assets/products/233/supplier-12489-572eb79f7585.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "visually-approved-current",
@@ -2393,7 +2395,9 @@
               "label": "слоновая кость",
               "hex": "#e5dcc8"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "eaec9c503042d2a5879b"
         }
       ]
     },
@@ -2412,14 +2416,14 @@
           "specs": "металл, пластик, 51х46х82,5, белый",
           "wholesalePrice": 1656,
           "retailPrice": 3860,
-          "primaryImage": "assets/products/688/02.webp",
+          "primaryImage": "assets/products/688/supplier-14179-e08c38113122.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 688,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
+            "assets/products/688/supplier-14179-e08c38113122.webp",
             "assets/products/688/02.webp",
-            "assets/products/688/01.webp",
-            "assets/products/688/03.webp"
+            "assets/products/688/supplier-14179-0d6593de5c26.webp"
           ],
           "localImageCount": 3,
           "primaryImageStatus": "verified-manifest",
@@ -2428,7 +2432,9 @@
               "label": "белый",
               "hex": "#f5f3ee"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "79b84352afc4b60dc56d"
         },
         {
           "sourceId": 689,
@@ -2729,11 +2735,9 @@
           "primaryImageSourceId": 415,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
-            "assets/products/415/01.webp",
-            "assets/products/415/02.webp",
-            "assets/products/415/03.webp"
+            "assets/products/415/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 1,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -2744,7 +2748,9 @@
               "label": "черный",
               "hex": "#171717"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "1ccf91558ef73f499a46"
         }
       ]
     },
@@ -3298,5 +3304,5 @@
       ]
     }
   },
-  "mediaRevision": "0c3c1719fdaea374cb4d"
+  "mediaRevision": "4083ce10fc37d056da05"
 }
