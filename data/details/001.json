@@ -176,7 +176,7 @@
           "primaryImage": "assets/products/838/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 838,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/838/00-main.webp",
             "assets/products/838/01.webp",
@@ -184,9 +184,14 @@
             "assets/products/838/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25186",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "8b90c613f1c6f01307d068a24831f407f0987628",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 839,
@@ -199,7 +204,7 @@
           "primaryImage": "assets/products/839/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 839,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/839/00-main.webp",
             "assets/products/839/01.webp",
@@ -207,7 +212,7 @@
             "assets/products/839/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "графит",
@@ -215,7 +220,12 @@
             }
           },
           "article": "25215",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "9cbdb0c6faee240701de79f05e1f14315b4163a7",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 840,
@@ -228,7 +238,7 @@
           "primaryImage": "assets/products/840/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 840,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/840/00-main.webp",
             "assets/products/840/03.webp",
@@ -236,7 +246,7 @@
             "assets/products/840/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "чёрный",
@@ -244,7 +254,12 @@
             }
           },
           "article": "25216",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "b73e009732ee61a221df44f961d1075c605ae5d7",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 841,
@@ -257,7 +272,7 @@
           "primaryImage": "assets/products/841/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 841,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/841/00-main.webp",
             "assets/products/841/03.webp",
@@ -265,7 +280,7 @@
             "assets/products/841/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "кремовый",
@@ -273,7 +288,12 @@
             }
           },
           "article": "25840",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "8e26e327019ef202ac93961a76d9850729280aa6",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 842,

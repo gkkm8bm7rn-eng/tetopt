@@ -4,7 +4,7 @@
   "models": 613,
   "variants": 1466,
   "galleryReferences": 7450,
-  "approvedCovers": 52,
+  "approvedCovers": 60,
   "completedGalleryReviews": 0,
   "publicationReady": false,
   "rows": [
@@ -422,7 +422,8 @@
         "assets/products/288/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "All three gallery images visually inspected: side, rear three-quarter and straight rear. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -440,7 +441,8 @@
         "assets/products/293/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "All three gallery images visually inspected: side, rear three-quarter and straight rear. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -458,7 +460,8 @@
         "assets/products/290/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "All three gallery images visually inspected: side, rear three-quarter and straight rear. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -476,7 +479,8 @@
         "assets/products/291/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "All three gallery images visually inspected: side, rear three-quarter and straight rear. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -494,7 +498,8 @@
         "assets/products/292/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "search-photobank",
+        "reason": "All three gallery images visually inspected: side, rear three-quarter and straight rear. Check unlisted local assets then exact supplier article."
       },
       "galleryReview": "pending"
     },
@@ -516,7 +521,12 @@
         "assets/products/1781/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1781/oct-00-main.webp",
+        "gitBlobSha": "587f44e4a775340e8a60d08696ce2f474a5c9c1a",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1781"
       },
       "galleryReview": "pending"
     },
@@ -538,7 +548,12 @@
         "assets/products/1782/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1782/oct-00-main.webp",
+        "gitBlobSha": "aaffcf07d7b6ab3d36ffec73cc7e71c6122c86ac",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1782"
       },
       "galleryReview": "pending"
     },
@@ -560,7 +575,12 @@
         "assets/products/1783/oct-06.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/1783/oct-00-main.webp",
+        "gitBlobSha": "a152e43d014e2172c18c790d496576e105da891a",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1783"
       },
       "galleryReview": "pending"
     },
@@ -581,7 +601,12 @@
         "assets/products/20009/december-20261201-05.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/20009/december-20261201-00.webp",
+        "gitBlobSha": "2d61cf101f96e3c100955245ec5ee38bc1d27633",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "20009"
       },
       "galleryReview": "pending"
     },
@@ -600,7 +625,12 @@
         "assets/products/838/03.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/838/00-main.webp",
+        "gitBlobSha": "8b90c613f1c6f01307d068a24831f407f0987628",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "838"
       },
       "galleryReview": "pending"
     },
@@ -619,7 +649,12 @@
         "assets/products/839/02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/839/00-main.webp",
+        "gitBlobSha": "9cbdb0c6faee240701de79f05e1f14315b4163a7",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "839"
       },
       "galleryReview": "pending"
     },
@@ -638,7 +673,12 @@
         "assets/products/840/02.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/840/00-main.webp",
+        "gitBlobSha": "b73e009732ee61a221df44f961d1075c605ae5d7",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "840"
       },
       "galleryReview": "pending"
     },
@@ -657,7 +697,12 @@
         "assets/products/841/01.webp"
       ],
       "decision": {
-        "status": "pending-visual-review"
+        "status": "approved-cover",
+        "selected": "assets/products/841/00-main.webp",
+        "gitBlobSha": "8e26e327019ef202ac93961a76d9850729280aa6",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "841"
       },
       "galleryReview": "pending"
     },

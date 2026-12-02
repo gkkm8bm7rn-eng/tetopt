@@ -3200,7 +3200,7 @@
           "primaryImage": "assets/products/1781/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1781,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1781/oct-00-main.webp",
             "assets/products/1781/oct-01.webp",
@@ -3211,12 +3211,17 @@
             "assets/products/1781/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25753,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25753",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25753",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "587f44e4a775340e8a60d08696ce2f474a5c9c1a",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1782,
@@ -3229,7 +3234,7 @@
           "primaryImage": "assets/products/1782/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1782,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1782/oct-00-main.webp",
             "assets/products/1782/oct-01.webp",
@@ -3240,12 +3245,17 @@
             "assets/products/1782/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25754,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25754",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25754",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "aaffcf07d7b6ab3d36ffec73cc7e71c6122c86ac",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 1783,
@@ -3258,7 +3268,7 @@
           "primaryImage": "assets/products/1783/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1783,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1783/oct-00-main.webp",
             "assets/products/1783/oct-01.webp",
@@ -3269,12 +3279,17 @@
             "assets/products/1783/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25971,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25971",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25971",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "a152e43d014e2172c18c790d496576e105da891a",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 20009,
@@ -3299,12 +3314,17 @@
           ],
           "primaryImageVerified": true,
           "primaryImageSourceId": 20009,
-          "primaryImageManifest": "data/december-tetopt-release-report.json",
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25973,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25973",
           "photoBankEnrichedAt": "2026-11-29",
-          "localImageCount": 6
+          "localImageCount": 6,
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "2d61cf101f96e3c100955245ec5ee38bc1d27633",
+            "wholeProduct": true
+          }
         }
       ]
     },
