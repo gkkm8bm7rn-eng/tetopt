@@ -146,19 +146,21 @@
           "specs": "алюминиевый сплав, 53х41х89см, античный белый",
           "wholesalePrice": 5060,
           "retailPrice": 6160,
-          "primaryImage": "assets/products/1491/02.webp",
+          "primaryImage": "assets/products/1491/supplier-10678-7b38cb1ec1ca.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1491,
           "primaryImageManifest": "data/confirmed-photo-release-batch-24.json",
           "images": [
+            "assets/products/1491/supplier-10678-7b38cb1ec1ca.webp",
             "assets/products/1491/02.webp",
             "assets/products/1491/03.webp",
             "assets/products/1491/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "10678",
-          "supplierName": "Стул Secret de Maison Моцарт/Mozart"
+          "supplierName": "Стул Secret de Maison Моцарт/Mozart",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1492,
@@ -1896,19 +1898,23 @@
           "specs": "кож/зам, черный, 36-6",
           "wholesalePrice": 11960,
           "retailPrice": 14560,
-          "primaryImage": "assets/products/958/01.webp",
+          "primaryImage": "assets/products/958/supplier-19382-67a8b7229234.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 958,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/958/supplier-19382-67a8b7229234.webp",
             "assets/products/958/01.webp",
             "assets/products/958/02.webp",
-            "assets/products/958/03.webp"
+            "assets/products/958/03.webp",
+            "assets/products/958/supplier-19382-9ed92563f2a5.webp",
+            "assets/products/958/supplier-19382-4f15555b2d51.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "article": "19382",
-          "supplierName": "Кресло Комфорт Лт/Comfort Lt (22)"
+          "supplierName": "Кресло Комфорт Лт/Comfort Lt (22)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 964,
@@ -2141,16 +2147,19 @@
           "specs": "флок , серый, 29",
           "wholesalePrice": 8340,
           "retailPrice": 10150,
-          "primaryImage": "assets/products/1026/03.webp",
+          "primaryImage": "assets/products/1026/supplier-15050-9dddb6ac2f4f.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1026,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1026/supplier-15050-9dddb6ac2f4f.webp",
             "assets/products/1026/03.webp",
             "assets/products/1026/01.webp",
-            "assets/products/1026/02.webp"
+            "assets/products/1026/02.webp",
+            "assets/products/1026/supplier-15050-f65cf1ee0563.webp",
+            "assets/products/1026/supplier-15050-85c91beafc64.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -2159,7 +2168,8 @@
             }
           },
           "article": "15050",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1033,
@@ -2368,22 +2378,19 @@
           "specs": "флок , розовый, 137",
           "wholesalePrice": 8340,
           "retailPrice": 10150,
-          "primaryImage": "assets/products/1032/03.webp",
+          "primaryImage": "assets/products/1032/supplier-15059-fcb467a0c4f8.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1032,
           "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
           "images": [
+            "assets/products/1032/supplier-15059-fcb467a0c4f8.webp",
             "assets/products/1032/03.webp",
             "assets/products/1032/01.webp",
             "assets/products/1032/02.webp",
-            "assets/products/1032/pb-photo-01.webp",
-            "assets/products/1032/pb-photo-02.webp",
-            "assets/products/1032/pb-photo-03.webp",
-            "assets/products/1032/pb-photo-04.webp",
-            "assets/products/1032/pb-info-01.webp",
-            "assets/products/1032/pb-info-02.webp"
+            "assets/products/1032/supplier-15059-b859a4643891.webp",
+            "assets/products/1032/supplier-15059-3dc8a8518815.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 6,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -2396,7 +2403,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "15059",
-          "supplierName": "Кресло Мелоди/Melody"
+          "supplierName": "Кресло Мелоди/Melody",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1034,
@@ -4715,19 +4723,21 @@
           "specs": "велюр, молочный/черный, 4, 46х55х89",
           "wholesalePrice": 2670,
           "retailPrice": 4060,
-          "primaryImage": "assets/products/525/02.webp",
+          "primaryImage": "assets/products/525/supplier-24645-86b8b0aa4d8e.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 525,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/525/supplier-24645-86b8b0aa4d8e.webp",
             "assets/products/525/02.webp",
             "assets/products/525/01.webp",
             "assets/products/525/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24645",
-          "supplierName": "Стул обеденный Бари/Bari"
+          "supplierName": "Стул обеденный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 529,
@@ -4737,22 +4747,21 @@
           "specs": "LT, велюр, молочный/черный, 4, 41х55х89см",
           "wholesalePrice": 3050,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/529/02.webp",
+          "primaryImage": "assets/products/529/supplier-24801-0b94b9e887e2.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 529,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/529/supplier-24801-0b94b9e887e2.webp",
             "assets/products/529/02.webp",
             "assets/products/529/01.webp",
-            "assets/products/529/03.webp",
-            "assets/products/537/02.webp",
-            "assets/products/537/01.webp",
-            "assets/products/537/03.webp"
+            "assets/products/529/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24801",
-          "supplierName": "Стул обеденный Бари/Bari"
+          "supplierName": "Стул обеденный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 527,
@@ -4786,22 +4795,21 @@
           "specs": "LT, экокожа, черная, 41х55х89см",
           "wholesalePrice": 3050,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/531/02.webp",
+          "primaryImage": "assets/products/531/supplier-24841-3bdf6e634fb9.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 531,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/531/supplier-24841-3bdf6e634fb9.webp",
             "assets/products/531/02.webp",
             "assets/products/531/01.webp",
-            "assets/products/531/03.webp",
-            "assets/products/540/02.webp",
-            "assets/products/540/01.webp",
-            "assets/products/540/03.webp"
+            "assets/products/531/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24841",
-          "supplierName": "Стул обеденный Бари/Bari"
+          "supplierName": "Стул обеденный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 532,
@@ -4811,22 +4819,21 @@
           "specs": "LT, экокожа, бежевая, 41х55х89см",
           "wholesalePrice": 3050,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/532/02.webp",
+          "primaryImage": "assets/products/532/supplier-24842-bb5f48a462e0.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 532,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/532/supplier-24842-bb5f48a462e0.webp",
             "assets/products/532/02.webp",
             "assets/products/532/01.webp",
-            "assets/products/532/03.webp",
-            "assets/products/539/02.webp",
-            "assets/products/539/01.webp",
-            "assets/products/539/03.webp"
+            "assets/products/532/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24842",
-          "supplierName": "Стул обеденный Бари/Bari"
+          "supplierName": "Стул обеденный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 528,
@@ -4860,19 +4867,21 @@
           "specs": "LT, велюр, темно-синий, 41х55х89см",
           "wholesalePrice": 2670,
           "retailPrice": 4060,
-          "primaryImage": "assets/products/533/02.webp",
+          "primaryImage": "assets/products/533/supplier-25040-a6e37f3e99fe.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 533,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/533/supplier-25040-a6e37f3e99fe.webp",
             "assets/products/533/02.webp",
             "assets/products/533/03.webp",
             "assets/products/533/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "25040",
-          "supplierName": "Стул обеденный Бари/Bari"
+          "supplierName": "Стул обеденный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 541,
@@ -5815,25 +5824,21 @@
           "specs": "дерево бук/металл/сиденье пластик, 45х51х82см, светло-розовый ",
           "wholesalePrice": 1290,
           "retailPrice": 1960,
-          "primaryImage": "assets/products/673/01.webp",
+          "primaryImage": "assets/products/673/supplier-20655-8d5eff3e3774.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 673,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/673/supplier-20655-8d5eff3e3774.webp",
             "assets/products/673/01.webp",
             "assets/products/673/03.webp",
-            "assets/products/673/02.webp",
-            "assets/products/674/01.webp",
-            "assets/products/674/03.webp",
-            "assets/products/674/02.webp",
-            "assets/products/675/01.webp",
-            "assets/products/675/03.webp",
-            "assets/products/675/02.webp"
+            "assets/products/673/02.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "20655",
-          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)"
+          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 676,
@@ -5843,25 +5848,21 @@
           "specs": "дерево бук/металл/сиденье пластик, 45х51х82см, желтый ",
           "wholesalePrice": 1290,
           "retailPrice": 1960,
-          "primaryImage": "assets/products/676/02.webp",
+          "primaryImage": "assets/products/676/supplier-20656-ad1d96ce2cb6.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 676,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
+            "assets/products/676/supplier-20656-ad1d96ce2cb6.webp",
             "assets/products/676/02.webp",
             "assets/products/676/01.webp",
-            "assets/products/676/03.webp",
-            "assets/products/677/02.webp",
-            "assets/products/677/01.webp",
-            "assets/products/677/03.webp",
-            "assets/products/678/02.webp",
-            "assets/products/678/01.webp",
-            "assets/products/678/03.webp"
+            "assets/products/676/03.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20656",
-          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)"
+          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 679,
@@ -5871,25 +5872,21 @@
           "specs": "дерево бук/металл/сиденье пластик, 45х51х82см, оранжевый ",
           "wholesalePrice": 1450,
           "retailPrice": 1960,
-          "primaryImage": "assets/products/679/02.webp",
+          "primaryImage": "assets/products/679/supplier-20657-5e247a0e51c3.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 679,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
+            "assets/products/679/supplier-20657-5e247a0e51c3.webp",
             "assets/products/679/02.webp",
             "assets/products/679/01.webp",
-            "assets/products/679/03.webp",
-            "assets/products/680/02.webp",
-            "assets/products/680/01.webp",
-            "assets/products/680/03.webp",
-            "assets/products/681/02.webp",
-            "assets/products/681/01.webp",
-            "assets/products/681/03.webp"
+            "assets/products/679/03.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20657",
-          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)"
+          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 682,
@@ -5899,22 +5896,21 @@
           "specs": "дерево бук/металл/сиденье пластик, 45х51х82см, красный ",
           "wholesalePrice": 1450,
           "retailPrice": 1960,
-          "primaryImage": "assets/products/682/02.webp",
+          "primaryImage": "assets/products/682/supplier-20658-690ba1352119.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 682,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
+            "assets/products/682/supplier-20658-690ba1352119.webp",
             "assets/products/682/02.webp",
             "assets/products/682/01.webp",
-            "assets/products/682/03.webp",
-            "assets/products/683/02.webp",
-            "assets/products/683/01.webp",
-            "assets/products/683/03.webp"
+            "assets/products/682/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20658",
-          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)"
+          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 686,
@@ -5924,19 +5920,21 @@
           "specs": "дерево бук/металл/сиденье пластик, 45х51х82см, оливковый ",
           "wholesalePrice": 1450,
           "retailPrice": 1960,
-          "primaryImage": "assets/products/686/02.webp",
+          "primaryImage": "assets/products/686/supplier-20659-4a2b0c1eb110.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 686,
           "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
           "images": [
+            "assets/products/686/supplier-20659-4a2b0c1eb110.webp",
             "assets/products/686/02.webp",
             "assets/products/686/01.webp",
             "assets/products/686/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "20659",
-          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)"
+          "supplierName": "Стул Синди Имс/Cindy Eames (мод.1801)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1825,
@@ -6033,16 +6031,19 @@
           "specs": "флок , серый, 29",
           "wholesalePrice": 5930,
           "retailPrice": 7210,
-          "primaryImage": "assets/products/1240/02.webp",
+          "primaryImage": "assets/products/1240/supplier-21658-29c1c7d2d5f9.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1240,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1240/supplier-21658-29c1c7d2d5f9.webp",
             "assets/products/1240/02.webp",
             "assets/products/1240/01.webp",
-            "assets/products/1240/03.webp"
+            "assets/products/1240/03.webp",
+            "assets/products/1240/supplier-21658-c5c6d6be63b2.webp",
+            "assets/products/1240/supplier-21658-46ccb88d5e14.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -6051,7 +6052,8 @@
             }
           },
           "article": "21658",
-          "supplierName": "Кресло Ван/One"
+          "supplierName": "Кресло Ван/One",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1241,
@@ -6120,29 +6122,27 @@
           "specs": "флок , молочный, 4",
           "wholesalePrice": 5930,
           "retailPrice": 7210,
-          "primaryImage": "assets/products/1242/02.webp",
+          "primaryImage": "assets/products/1242/supplier-21660-04b7ed83cb0f.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1242,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1242/supplier-21660-04b7ed83cb0f.webp",
             "assets/products/1242/02.webp",
             "assets/products/1242/01.webp",
             "assets/products/1242/03.webp",
-            "assets/products/1242/pb-photo-01.webp",
-            "assets/products/1242/pb-photo-02.webp",
-            "assets/products/1242/pb-photo-03.webp",
-            "assets/products/1242/pb-photo-04.webp",
-            "assets/products/1242/pb-info-01.webp",
-            "assets/products/1242/pb-info-02.webp"
+            "assets/products/1242/supplier-21660-f63d7b7f4148.webp",
+            "assets/products/1242/supplier-21660-fdf858bee7fe.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 21660,
           "photoBankSource": "https://tetchair.ru/products/kreslo-one-flok-molochnyy-4.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21660",
-          "supplierName": "Кресло Ван/One"
+          "supplierName": "Кресло Ван/One",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1243,
@@ -7223,27 +7223,27 @@
           "specs": "кож/зам, бежевый, 36-34",
           "wholesalePrice": 6890,
           "retailPrice": 8390,
-          "primaryImage": "assets/products/1228/03.webp",
+          "primaryImage": "assets/products/1228/supplier-25731-ab6b66825e8a.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1228,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1228/supplier-25731-ab6b66825e8a.webp",
             "assets/products/1228/03.webp",
             "assets/products/1228/02.webp",
             "assets/products/1228/01.webp",
-            "assets/products/1228/pb-photo-01.webp",
-            "assets/products/1228/pb-photo-02.webp",
-            "assets/products/1228/pb-photo-03.webp",
-            "assets/products/1228/pb-photo-04.webp"
+            "assets/products/1228/supplier-25731-23ff59eed4cd.webp",
+            "assets/products/1228/supplier-25731-9165c6449e39.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-local-replacement",
           "photoBankCode": 25731,
           "photoBankSource": "https://tetchair.ru/products/kreslo-fiesta-kozh-zam-bezhevyy-36-34.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25731",
-          "supplierName": "Кресло Фиеста/Fiesta"
+          "supplierName": "Кресло Фиеста/Fiesta",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1225,
@@ -9210,16 +9210,17 @@
           "specs": "велюр, серый, 29, 45х56х110см",
           "wholesalePrice": 4370,
           "retailPrice": 5600,
-          "primaryImage": "assets/products/123/02.webp",
+          "primaryImage": "assets/products/123/supplier-24905-2ff398a23ade.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 123,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/123/supplier-24905-2ff398a23ade.webp",
             "assets/products/123/02.webp",
             "assets/products/123/03.webp",
             "assets/products/123/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -9228,7 +9229,8 @@
             }
           },
           "article": "24905",
-          "supplierName": "Стул барный Бари/Bari"
+          "supplierName": "Стул барный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 124,
@@ -9238,16 +9240,17 @@
           "specs": "велюр, бежевый, 7, 45х56х110см",
           "wholesalePrice": 4370,
           "retailPrice": 5600,
-          "primaryImage": "assets/products/124/02.webp",
+          "primaryImage": "assets/products/124/supplier-24907-e63a87d53c81.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 124,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/124/supplier-24907-e63a87d53c81.webp",
             "assets/products/124/02.webp",
             "assets/products/124/01.webp",
             "assets/products/124/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -9256,7 +9259,8 @@
             }
           },
           "article": "24907",
-          "supplierName": "Стул барный Бари/Bari"
+          "supplierName": "Стул барный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 126,
@@ -9266,16 +9270,17 @@
           "specs": "экокожа, бежевый, 45х56х110см",
           "wholesalePrice": 4370,
           "retailPrice": 5600,
-          "primaryImage": "assets/products/126/02.webp",
+          "primaryImage": "assets/products/126/supplier-24909-62b1577d69f6.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 126,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/126/supplier-24909-62b1577d69f6.webp",
             "assets/products/126/02.webp",
             "assets/products/126/01.webp",
             "assets/products/126/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -9284,7 +9289,8 @@
             }
           },
           "article": "24909",
-          "supplierName": "Стул барный Бари/Bari"
+          "supplierName": "Стул барный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 125,
@@ -9294,16 +9300,17 @@
           "specs": "экокожа, черный, 45х56х110см",
           "wholesalePrice": 4370,
           "retailPrice": 5600,
-          "primaryImage": "assets/products/125/02.webp",
+          "primaryImage": "assets/products/125/supplier-24908-b6e6f1b336b2.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 125,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/125/supplier-24908-b6e6f1b336b2.webp",
             "assets/products/125/02.webp",
             "assets/products/125/01.webp",
             "assets/products/125/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -9312,7 +9319,8 @@
             }
           },
           "article": "24908",
-          "supplierName": "Стул барный Бари/Bari"
+          "supplierName": "Стул барный Бари/Bari",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -9331,16 +9339,17 @@
           "specs": "велюр, серый, 29, 45х56х113см",
           "wholesalePrice": 4590,
           "retailPrice": 5880,
-          "primaryImage": "assets/products/127/03.webp",
+          "primaryImage": "assets/products/127/supplier-24910-0ae80fa8d914.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 127,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/127/supplier-24910-0ae80fa8d914.webp",
             "assets/products/127/03.webp",
             "assets/products/127/02.webp",
             "assets/products/127/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -9349,7 +9358,8 @@
             }
           },
           "article": "24910",
-          "supplierName": "Стул барный Медео/Medeo"
+          "supplierName": "Стул барный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 128,
@@ -9359,16 +9369,17 @@
           "specs": "велюр, бежевый, 7, 45х56х113см",
           "wholesalePrice": 4590,
           "retailPrice": 5880,
-          "primaryImage": "assets/products/128/03.webp",
+          "primaryImage": "assets/products/128/supplier-24911-48be085d9add.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 128,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/128/supplier-24911-48be085d9add.webp",
             "assets/products/128/03.webp",
             "assets/products/128/02.webp",
             "assets/products/128/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -9377,7 +9388,8 @@
             }
           },
           "article": "24911",
-          "supplierName": "Стул барный Медео/Medeo"
+          "supplierName": "Стул барный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 130,

@@ -74,11 +74,12 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
           "images": [
             "assets/products/284/00-main.webp",
-            "assets/products/284/02.webp",
-            "assets/products/284/01.webp",
-            "assets/products/284/03.webp"
+            "assets/products/284/supplier-14318-e1ca538a1a21.webp",
+            "assets/products/284/supplier-14318-2bca11d3d3b9.webp",
+            "assets/products/284/supplier-14318-2488fe44efaf.webp",
+            "assets/products/284/supplier-14318-f080a5539ec7.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 5,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -91,7 +92,8 @@
             }
           },
           "article": "14318",
-          "supplierName": "Кресло Бремо/Bremo (мод. 708)"
+          "supplierName": "Кресло Бремо/Bremo (мод. 708)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 285,
@@ -402,20 +404,19 @@
           "primaryImageManifest": "supplier-photo-bank-2026-10-local",
           "images": [
             "assets/products/1837/oct-00-main.webp",
-            "assets/products/1837/oct-01.webp",
-            "assets/products/1837/oct-02.webp",
-            "assets/products/1837/oct-03.webp",
-            "assets/products/1837/oct-04.webp",
-            "assets/products/1837/oct-05.webp",
-            "assets/products/1837/oct-06.webp"
+            "assets/products/1837/supplier-25185-00b6cdeb79a5.webp",
+            "assets/products/1837/supplier-25185-66fb75765ba1.webp",
+            "assets/products/1837/supplier-25185-983667129856.webp",
+            "assets/products/1837/supplier-25185-1421be7dcc9a.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "verified-supplier-photobank-local",
           "photoBankCode": 25185,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25185",
           "photoBankEnrichedAt": "2026-10-08",
           "article": "25185",
-          "supplierName": "Диван Чарли Люкс/Charli Lux"
+          "supplierName": "Диван Чарли Люкс/Charli Lux",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -634,17 +635,18 @@
           "specs": "опора 360, велюр/букле, vt шейп серый",
           "wholesalePrice": 9610,
           "retailPrice": 11690,
-          "primaryImage": "assets/products/298/00-front.webp",
+          "primaryImage": "assets/products/298/supplier-25405-ea0035d36f3c.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 298,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/298/supplier-25405-ea0035d36f3c.webp",
             "assets/products/298/00-front.webp",
             "assets/products/298/03.webp",
             "assets/products/298/02.webp",
             "assets/products/298/01.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 5,
           "primaryImageStatus": "curated-local-cover",
           "axes": {
             "hard": {
@@ -653,7 +655,8 @@
             }
           },
           "article": "25405",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 305,
@@ -693,19 +696,21 @@
           "specs": "опора 360, велюр/букле, vt шейп горчичный",
           "wholesalePrice": 9610,
           "retailPrice": 11690,
-          "primaryImage": "assets/products/300/01.webp",
+          "primaryImage": "assets/products/300/supplier-25407-c963cf80b218.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 300,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/300/supplier-25407-c963cf80b218.webp",
             "assets/products/300/01.webp",
             "assets/products/300/03.webp",
             "assets/products/300/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "25407",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 301,
@@ -715,19 +720,21 @@
           "specs": "опора 360, экокожа люкс модерн 13-07, капучино",
           "wholesalePrice": 9610,
           "retailPrice": 11690,
-          "primaryImage": "assets/products/301/01.webp",
+          "primaryImage": "assets/products/301/supplier-25803-07dd84a02e6c.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 301,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/301/supplier-25803-07dd84a02e6c.webp",
             "assets/products/301/01.webp",
             "assets/products/301/02.webp",
             "assets/products/301/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "25803",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 302,
@@ -737,16 +744,17 @@
           "specs": "опора 360, экокожа люкс классик 18-24, коричневый",
           "wholesalePrice": 9610,
           "retailPrice": 11690,
-          "primaryImage": "assets/products/302/01.webp",
+          "primaryImage": "assets/products/302/supplier-25804-3bb9463fc1c1.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 302,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/302/supplier-25804-3bb9463fc1c1.webp",
             "assets/products/302/01.webp",
             "assets/products/302/02.webp",
             "assets/products/302/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -755,7 +763,8 @@
             }
           },
           "article": "25804",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 306,
@@ -795,16 +804,17 @@
           "specs": "металл белый 360, букле, бежевый",
           "wholesalePrice": 11840,
           "retailPrice": 14410,
-          "primaryImage": "assets/products/303/01.webp",
+          "primaryImage": "assets/products/303/supplier-25921-bcfa9a542ff1.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 303,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/303/supplier-25921-bcfa9a542ff1.webp",
             "assets/products/303/01.webp",
             "assets/products/303/03.webp",
             "assets/products/303/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "hard": {
@@ -813,7 +823,8 @@
             }
           },
           "article": "25921",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 304,
@@ -823,16 +834,17 @@
           "specs": "металл капучино 360, букле, оливковый",
           "wholesalePrice": 11840,
           "retailPrice": 14410,
-          "primaryImage": "assets/products/304/01.webp",
+          "primaryImage": "assets/products/304/supplier-25922-5655f726771c.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 304,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/304/supplier-25922-5655f726771c.webp",
             "assets/products/304/01.webp",
             "assets/products/304/03.webp",
             "assets/products/304/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "hard": {
@@ -841,7 +853,8 @@
             }
           },
           "article": "25922",
-          "supplierName": "Кресло Луц/Lutz"
+          "supplierName": "Кресло Луц/Lutz",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1788,
@@ -1270,9 +1283,9 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
           "images": [
             "assets/products/504/00-main.webp",
-            "assets/products/504/02.webp",
-            "assets/products/504/01.webp",
-            "assets/products/504/03.webp"
+            "assets/products/504/supplier-24294-93676a880393.webp",
+            "assets/products/504/supplier-24294-69245b1e8eda.webp",
+            "assets/products/504/supplier-24294-90d6c0215516.webp"
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
@@ -1283,7 +1296,8 @@
             }
           },
           "article": "24294",
-          "supplierName": "Стул обеденный Асти/Asti"
+          "supplierName": "Стул обеденный Асти/Asti",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 505,
@@ -1509,9 +1523,12 @@
           "primaryImageSourceId": 307,
           "primaryImageManifest": null,
           "images": [
-            "assets/products/307/01.webp"
+            "assets/products/307/01.webp",
+            "assets/products/307/supplier-25707-ed01acbcf38e.webp",
+            "assets/products/307/supplier-25707-9c4b2e080299.webp",
+            "assets/products/307/supplier-25707-02e448eb7bbe.webp"
           ],
-          "localImageCount": 1,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -1853,15 +1870,11 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
           "images": [
             "assets/products/542/00-main.webp",
-            "assets/products/542/01.webp",
-            "assets/products/542/02.webp",
-            "assets/products/542/03.webp",
-            "assets/products/544/00-main.webp",
-            "assets/products/544/01.webp",
-            "assets/products/544/02.webp",
-            "assets/products/544/03.webp"
+            "assets/products/542/supplier-25677-0304ffa4a113.webp",
+            "assets/products/542/supplier-25677-d956a3834b7e.webp",
+            "assets/products/542/supplier-25677-22ee074e9b4b.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -1874,7 +1887,8 @@
             }
           },
           "article": "25677",
-          "supplierName": "Стул обеденный Белси/Belsay"
+          "supplierName": "Стул обеденный Белси/Belsay",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 543,
@@ -1927,16 +1941,17 @@
           "specs": "опора 360, букле, изумрудный-опал (бетси) ",
           "wholesalePrice": 9260,
           "retailPrice": 11270,
-          "primaryImage": "assets/products/310/01.webp",
+          "primaryImage": "assets/products/310/supplier-25115-44c32122fbc9.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 310,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/310/supplier-25115-44c32122fbc9.webp",
             "assets/products/310/01.webp",
             "assets/products/310/03.webp",
             "assets/products/310/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "hard": {
@@ -1945,7 +1960,8 @@
             }
           },
           "article": "25115",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 311,
@@ -1955,16 +1971,17 @@
           "specs": "опора 360, велюр/букле (HYP), светло-серый",
           "wholesalePrice": 7880,
           "retailPrice": 9590,
-          "primaryImage": "assets/products/311/01.webp",
+          "primaryImage": "assets/products/311/supplier-25192-94a84ab3e163.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 311,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/311/supplier-25192-94a84ab3e163.webp",
             "assets/products/311/01.webp",
             "assets/products/311/03.webp",
             "assets/products/311/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -1973,7 +1990,8 @@
             }
           },
           "article": "25192",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 312,
@@ -1983,16 +2001,17 @@
           "specs": "опора 360, велюр/букле (HYP), бежевый",
           "wholesalePrice": 7880,
           "retailPrice": 9590,
-          "primaryImage": "assets/products/312/01.webp",
+          "primaryImage": "assets/products/312/supplier-25193-2c196b234e64.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 312,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/312/supplier-25193-2c196b234e64.webp",
             "assets/products/312/01.webp",
             "assets/products/312/02.webp",
             "assets/products/312/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -2001,7 +2020,8 @@
             }
           },
           "article": "25193",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 314,
@@ -2011,19 +2031,21 @@
           "specs": "опора 360, велюр/букле (HYP) /экокожа, бежевый/коричневый",
           "wholesalePrice": 8460,
           "retailPrice": 10290,
-          "primaryImage": "assets/products/314/01.webp",
+          "primaryImage": "assets/products/314/supplier-25222-9ffea20bd6bd.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 314,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/314/supplier-25222-9ffea20bd6bd.webp",
             "assets/products/314/01.webp",
             "assets/products/314/02.webp",
             "assets/products/314/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "25222",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 315,
@@ -2093,19 +2115,21 @@
           "specs": "металл капучино 360, букле, олива",
           "wholesalePrice": 10870,
           "retailPrice": 13230,
-          "primaryImage": "assets/products/317/01.webp",
+          "primaryImage": "assets/products/317/supplier-25920-7aa6785fa4b4.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 317,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/317/supplier-25920-7aa6785fa4b4.webp",
             "assets/products/317/01.webp",
             "assets/products/317/02.webp",
             "assets/products/317/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "25920",
-          "supplierName": "Кресло Мурано/Murano"
+          "supplierName": "Кресло Мурано/Murano",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1790,
@@ -2275,14 +2299,15 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
           "images": [
             "assets/products/898/00-main.webp",
-            "assets/products/898/01.webp",
-            "assets/products/898/02.webp",
-            "assets/products/898/03.webp"
+            "assets/products/898/supplier-25443-2013d1fb45e6.webp",
+            "assets/products/898/supplier-25443-130f692728c5.webp",
+            "assets/products/898/supplier-25443-90d75dc4b585.webp"
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25443",
-          "supplierName": "Кресло Релакс/Relax с пуфом"
+          "supplierName": "Кресло Релакс/Relax с пуфом",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2397,14 +2422,15 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
           "images": [
             "assets/products/548/00-main.webp",
-            "assets/products/548/03.webp",
-            "assets/products/548/01.webp",
-            "assets/products/548/02.webp"
+            "assets/products/548/supplier-24657-5158db017d4c.webp",
+            "assets/products/548/supplier-24657-f75e061caf7c.webp",
+            "assets/products/548/supplier-24657-5bd0dffe792e.webp"
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "24657",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 551,
@@ -2462,19 +2488,21 @@
           "specs": "велюр, бежевый/черный, 7, 49х50х93",
           "wholesalePrice": 2490,
           "retailPrice": 3780,
-          "primaryImage": "assets/products/549/02.webp",
+          "primaryImage": "assets/products/549/supplier-24659-9d51e886cf00.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 549,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/549/supplier-24659-9d51e886cf00.webp",
             "assets/products/549/02.webp",
             "assets/products/549/01.webp",
             "assets/products/549/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24659",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 552,
@@ -2484,22 +2512,21 @@
           "specs": "Нью, велюр, бежевый/черный, 7, 45х55х93см",
           "wholesalePrice": 2640,
           "retailPrice": 3570,
-          "primaryImage": "assets/products/552/02.webp",
+          "primaryImage": "assets/products/552/supplier-24790-2645aeb3a115.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 552,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/552/supplier-24790-2645aeb3a115.webp",
             "assets/products/552/02.webp",
             "assets/products/552/01.webp",
-            "assets/products/552/03.webp",
-            "assets/products/556/02.webp",
-            "assets/products/556/01.webp",
-            "assets/products/556/03.webp"
+            "assets/products/552/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24790",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 558,
@@ -2515,18 +2542,15 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
           "images": [
             "assets/products/558/00-main.webp",
-            "assets/products/558/03.webp",
-            "assets/products/558/02.webp",
-            "assets/products/558/01.webp",
-            "assets/products/559/00-main.webp",
-            "assets/products/559/03.webp",
-            "assets/products/559/02.webp",
-            "assets/products/559/01.webp"
+            "assets/products/558/supplier-25146-b1bf53992c05.webp",
+            "assets/products/558/supplier-25146-f8ede375a209.webp",
+            "assets/products/558/supplier-25146-604f002ff600.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "25146",
-          "supplierName": "Стул обеденный Ля Русс/La Rousse"
+          "supplierName": "Стул обеденный Ля Русс/La Rousse",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2846,19 +2870,17 @@
           "specs": "металл/экокожа/ткань, 55х58х81см, бирюзовый/серый /чёрный",
           "wholesalePrice": 6040,
           "retailPrice": 10500,
-          "primaryImage": "assets/products/321/01.webp",
+          "primaryImage": "assets/products/321/supplier-19453-f711028aa6e2.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 321,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/321/supplier-19453-f711028aa6e2.webp",
             "assets/products/321/01.webp",
             "assets/products/321/03.webp",
-            "assets/products/321/02.webp",
-            "assets/products/322/03.webp",
-            "assets/products/322/02.webp",
-            "assets/products/322/01.webp"
+            "assets/products/321/02.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "soft": {
@@ -2867,7 +2889,8 @@
             }
           },
           "article": "19453",
-          "supplierName": "Кресло Валентино/Valentino (мод.PC45-2)"
+          "supplierName": "Кресло Валентино/Valentino (мод.PC45-2)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -3117,14 +3140,15 @@
           "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
           "images": [
             "assets/products/564/00-main.webp",
-            "assets/products/564/01.webp",
-            "assets/products/564/03.webp",
-            "assets/products/564/02.webp"
+            "assets/products/564/supplier-21848-5e560cf3154c.webp",
+            "assets/products/564/supplier-21848-1739d6dfe875.webp",
+            "assets/products/564/supplier-21848-ff44dbe63f7a.webp"
           ],
           "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "21848",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 568,
@@ -3282,19 +3306,21 @@
           "specs": "велюр, серый/черный, 29, 47х56х89",
           "wholesalePrice": 3220,
           "retailPrice": 4900,
-          "primaryImage": "assets/products/567/02.webp",
+          "primaryImage": "assets/products/567/supplier-24352-f61d64ca01fb.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 567,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/567/supplier-24352-f61d64ca01fb.webp",
             "assets/products/567/02.webp",
             "assets/products/567/01.webp",
             "assets/products/567/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24352",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 573,
@@ -3352,16 +3378,17 @@
           "specs": "велюр, коричневый, 6, 47х56х89",
           "wholesalePrice": 3220,
           "retailPrice": 4900,
-          "primaryImage": "assets/products/578/02.webp",
+          "primaryImage": "assets/products/578/supplier-25047-b1d4ebab93ea.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 578,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/578/supplier-25047-b1d4ebab93ea.webp",
             "assets/products/578/02.webp",
             "assets/products/578/01.webp",
             "assets/products/578/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -3370,7 +3397,8 @@
             }
           },
           "article": "25047",
-          "supplierName": "Стул обеденный Медео/Medeo"
+          "supplierName": "Стул обеденный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 584,
@@ -3796,19 +3824,21 @@
           "specs": "Тренд, велюр, синий ",
           "wholesalePrice": 3050,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/598/02.webp",
+          "primaryImage": "assets/products/598/supplier-24795-54f7c9889e91.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 598,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/598/supplier-24795-54f7c9889e91.webp",
             "assets/products/598/02.webp",
             "assets/products/598/03.webp",
             "assets/products/598/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "24795",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 602,
@@ -3892,22 +3922,21 @@
           "specs": "Тренд, экокожа, черная, 49х51х93см",
           "wholesalePrice": 3050,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/600/02.webp",
+          "primaryImage": "assets/products/600/supplier-24839-22cb7dc43799.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 600,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/600/supplier-24839-22cb7dc43799.webp",
             "assets/products/600/02.webp",
             "assets/products/600/01.webp",
-            "assets/products/600/03.webp",
-            "assets/products/608/02.webp",
-            "assets/products/608/01.webp",
-            "assets/products/608/03.webp"
+            "assets/products/600/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24839",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 601,
@@ -3917,22 +3946,21 @@
           "specs": "Тренд, экокожа, бежевая, 49х51х93см",
           "wholesalePrice": 3050,
           "retailPrice": 3910,
-          "primaryImage": "assets/products/601/02.webp",
+          "primaryImage": "assets/products/601/supplier-24840-5b8827ada1e2.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 601,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/601/supplier-24840-5b8827ada1e2.webp",
             "assets/products/601/02.webp",
             "assets/products/601/01.webp",
-            "assets/products/601/03.webp",
-            "assets/products/607/02.webp",
-            "assets/products/607/01.webp",
-            "assets/products/607/03.webp"
+            "assets/products/601/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24840",
-          "supplierName": "Стул обеденный Монте Карло/Monte Carlo"
+          "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 610,
@@ -4110,19 +4138,21 @@
           "specs": "белый, ткань рубчик, цвет кремовый",
           "wholesalePrice": 110290,
           "retailPrice": 134260,
-          "primaryImage": "assets/products/1295/01.webp",
+          "primaryImage": "assets/products/1295/supplier-10165-10587659e59d.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1295,
           "primaryImageManifest": "data/confirmed-photo-release-batch-14.json",
           "images": [
+            "assets/products/1295/supplier-10165-10587659e59d.webp",
             "assets/products/1295/01.webp",
             "assets/products/1295/02.webp",
             "assets/products/1295/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "10165",
-          "supplierName": "Комплект для отдыха Андреа/Andrea (диван + 2 кресла + журн. столик со стеклом + подушки)"
+          "supplierName": "Комплект для отдыха Андреа/Andrea (диван + 2 кресла + журн. столик со стеклом + подушки)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -4200,19 +4230,21 @@
           "specs": "велюр, молочный/черный, 4, 46х55х88",
           "wholesalePrice": 3030,
           "retailPrice": 4610,
-          "primaryImage": "assets/products/612/02.webp",
+          "primaryImage": "assets/products/612/supplier-24646-8e105e57edd7.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 612,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/612/supplier-24646-8e105e57edd7.webp",
             "assets/products/612/02.webp",
             "assets/products/612/01.webp",
             "assets/products/612/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "24646",
-          "supplierName": "Стул обеденный Свит/Sweet"
+          "supplierName": "Стул обеденный Свит/Sweet",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 615,

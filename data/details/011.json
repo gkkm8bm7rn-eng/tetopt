@@ -227,16 +227,17 @@
           "specs": "ткань, серо-бежевый, 3м 16/2, 120х50х10см",
           "wholesalePrice": 2420,
           "retailPrice": 3360,
-          "primaryImage": "assets/products/1417/01.webp",
+          "primaryImage": "assets/products/1417/supplier-25219-3924cce4733a.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1417,
           "primaryImageManifest": "data/confirmed-photo-release-batch-24.json",
           "images": [
+            "assets/products/1417/supplier-25219-3924cce4733a.webp",
             "assets/products/1417/01.webp",
             "assets/products/1417/03.webp",
             "assets/products/1417/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -245,7 +246,8 @@
             }
           },
           "article": "25219",
-          "supplierName": "Матрац Виенна/Милано"
+          "supplierName": "Матрац Виенна/Милано",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1418,
@@ -286,19 +288,21 @@
           "specs": "подушка 182х119х15см, ткань, оранжевый, с 23",
           "wholesalePrice": 8530,
           "retailPrice": 10370,
-          "primaryImage": "assets/products/1407/01.webp",
+          "primaryImage": "assets/products/1407/supplier-14281-1b9eb59e2955.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1407,
           "primaryImageManifest": "data/confirmed-photo-release-batch-24.json",
           "images": [
-            "assets/products/1407/01.webp",
-            "assets/products/1407/03.webp",
-            "assets/products/1407/02.webp"
+            "assets/products/1407/supplier-14281-1b9eb59e2955.webp",
+            "assets/products/1407/supplier-14281-2f2a705b0ff4.webp",
+            "assets/products/1407/supplier-14281-b94b8bd3ebec.webp",
+            "assets/products/1407/supplier-14281-6bb19b5c38c3.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "14281",
-          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)"
+          "supplierName": "Матрац для дивана Мамасан/Mamasan подушка (23/02)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1410,
@@ -536,16 +540,17 @@
           "specs": "натуральный ротанг, 58х136х103см, пекан орех ",
           "wholesalePrice": 18060,
           "retailPrice": 21980,
-          "primaryImage": "assets/products/1370/01.webp",
+          "primaryImage": "assets/products/1370/supplier-12996-bad87775ef10.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1370,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1370/supplier-12996-bad87775ef10.webp",
             "assets/products/1370/01.webp",
             "assets/products/1370/02.webp",
             "assets/products/1370/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -554,7 +559,8 @@
             }
           },
           "article": "12996",
-          "supplierName": "Кресло-качалка Милано/Milano (разборная) /без подушки/"
+          "supplierName": "Кресло-качалка Милано/Milano (разборная) /без подушки/",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1371,
@@ -564,19 +570,21 @@
           "specs": "натуральный ротанг, 58х136х103см, коньячный ",
           "wholesalePrice": 18060,
           "retailPrice": 21980,
-          "primaryImage": "assets/products/1371/01.webp",
+          "primaryImage": "assets/products/1371/supplier-13273-9dc5e96d2a4d.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1371,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1371/supplier-13273-9dc5e96d2a4d.webp",
             "assets/products/1371/01.webp",
             "assets/products/1371/03.webp",
             "assets/products/1371/02.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "13273",
-          "supplierName": "Кресло-качалка Милано/Milano (разборная) /без подушки/"
+          "supplierName": "Кресло-качалка Милано/Milano (разборная) /без подушки/",
+          "galleryVisuallyReviewed": true
         }
       ]
     },

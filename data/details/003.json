@@ -177,17 +177,18 @@
           "specs": "велюр, бежевый, 7, 42х55х99см",
           "wholesalePrice": 4270,
           "retailPrice": 5460,
-          "primaryImage": "assets/products/136/00-front.webp",
+          "primaryImage": "assets/products/136/supplier-24914-9e21594451d3.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 136,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/136/supplier-24914-9e21594451d3.webp",
             "assets/products/136/00-front.webp",
             "assets/products/136/01.webp",
             "assets/products/136/03.webp",
             "assets/products/136/02.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 5,
           "primaryImageStatus": "curated-local-cover",
           "axes": {
             "soft": {
@@ -196,7 +197,8 @@
             }
           },
           "article": "24914",
-          "supplierName": "Стул полубарный Бари/Bari"
+          "supplierName": "Стул полубарный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 138,
@@ -206,16 +208,17 @@
           "specs": "экокожа, бежевый, 42х55х99см",
           "wholesalePrice": 4270,
           "retailPrice": 5460,
-          "primaryImage": "assets/products/138/02.webp",
+          "primaryImage": "assets/products/138/supplier-24916-4eb186ca6abf.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 138,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/138/supplier-24916-4eb186ca6abf.webp",
             "assets/products/138/02.webp",
             "assets/products/138/01.webp",
             "assets/products/138/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "soft": {
@@ -224,7 +227,8 @@
             }
           },
           "article": "24916",
-          "supplierName": "Стул полубарный Бари/Bari"
+          "supplierName": "Стул полубарный Бари/Bari",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 137,
@@ -2063,16 +2067,17 @@
           "specs": "велюр, бежевый, 7, 42х56х102см",
           "wholesalePrice": 4540,
           "retailPrice": 5810,
-          "primaryImage": "assets/products/140/02.webp",
+          "primaryImage": "assets/products/140/supplier-24918-7120a61203c4.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 140,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/140/supplier-24918-7120a61203c4.webp",
             "assets/products/140/02.webp",
             "assets/products/140/01.webp",
             "assets/products/140/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -2081,7 +2086,8 @@
             }
           },
           "article": "24918",
-          "supplierName": "Стул полубарный Медео/Medeo"
+          "supplierName": "Стул полубарный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 142,
@@ -2091,16 +2097,17 @@
           "specs": "экокожа, бежевый, 42х56х102см",
           "wholesalePrice": 4540,
           "retailPrice": 5810,
-          "primaryImage": "assets/products/142/02.webp",
+          "primaryImage": "assets/products/142/supplier-24920-75d7c9b786a0.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 142,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/142/supplier-24920-75d7c9b786a0.webp",
             "assets/products/142/02.webp",
             "assets/products/142/01.webp",
             "assets/products/142/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -2109,7 +2116,8 @@
             }
           },
           "article": "24920",
-          "supplierName": "Стул полубарный Медео/Medeo"
+          "supplierName": "Стул полубарный Медео/Medeo",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 141,
@@ -3138,19 +3146,21 @@
           "specs": "опора 360 Д40, вельвет, оранжевый",
           "wholesalePrice": 11790,
           "retailPrice": 14350,
-          "primaryImage": "assets/products/290/01.webp",
+          "primaryImage": "assets/products/290/supplier-25974-bb13c38b356d.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 290,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/290/supplier-25974-bb13c38b356d.webp",
             "assets/products/290/01.webp",
             "assets/products/290/02.webp",
             "assets/products/290/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "25974",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 291,
@@ -3160,16 +3170,17 @@
           "specs": "опора 360 Д40, вельвет, серый",
           "wholesalePrice": 11790,
           "retailPrice": 14350,
-          "primaryImage": "assets/products/291/01.webp",
+          "primaryImage": "assets/products/291/supplier-25975-cca42dd15e8f.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 291,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/291/supplier-25975-cca42dd15e8f.webp",
             "assets/products/291/01.webp",
             "assets/products/291/02.webp",
             "assets/products/291/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -3178,7 +3189,8 @@
             }
           },
           "article": "25975",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 292,
@@ -3188,16 +3200,17 @@
           "specs": "опора 360 Д40, вельвет, коричневый",
           "wholesalePrice": 11790,
           "retailPrice": 14350,
-          "primaryImage": "assets/products/292/01.webp",
+          "primaryImage": "assets/products/292/supplier-25976-79fa40d8765d.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 292,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/292/supplier-25976-79fa40d8765d.webp",
             "assets/products/292/01.webp",
             "assets/products/292/02.webp",
             "assets/products/292/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "hard": {
@@ -3206,7 +3219,8 @@
             }
           },
           "article": "25976",
-          "supplierName": "Кресло Флаффи/Fluffy"
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1781,
@@ -3446,23 +3460,25 @@
           "specs": "опора 360, велюр, синий ",
           "wholesalePrice": 6314,
           "retailPrice": 8540,
-          "primaryImage": "assets/products/618/02.webp",
+          "primaryImage": "assets/products/618/supplier-24995-e40036a1684a.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 618,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/618/supplier-24995-e40036a1684a.webp",
             "assets/products/618/02.webp",
             "assets/products/618/03.webp",
             "assets/products/618/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "axes": {
             "hard": {
               "label": "синий",
               "hex": "#51657a"
             }
-          }
+          },
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 619,
@@ -3930,19 +3946,23 @@
           "specs": "флок, ткань , серый/серый, 29/W-12",
           "wholesalePrice": 7930,
           "retailPrice": 9650,
-          "primaryImage": "assets/products/1212/01.webp",
+          "primaryImage": "assets/products/1212/supplier-21644-39b7759240f6.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1212,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1212/supplier-21644-39b7759240f6.webp",
             "assets/products/1212/01.webp",
             "assets/products/1212/02.webp",
-            "assets/products/1212/03.webp"
+            "assets/products/1212/03.webp",
+            "assets/products/1212/supplier-21644-06779baf80b0.webp",
+            "assets/products/1212/supplier-21644-14fae0bb6475.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "article": "21644",
-          "supplierName": "Кресло Авиатор/Aviator"
+          "supplierName": "Кресло Авиатор/Aviator",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1214,
@@ -4563,11 +4583,12 @@
           "specs": "кож/зам, черный, 36-6",
           "wholesalePrice": 11960,
           "retailPrice": 18200,
-          "primaryImage": "assets/products/1003/01.webp",
+          "primaryImage": "assets/products/1003/supplier-25737-aef904c9bd7c.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1003,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1003/supplier-25737-aef904c9bd7c.webp",
             "assets/products/1003/01.webp",
             "assets/products/1003/02.webp",
             "assets/products/1003/03.webp",
@@ -4576,14 +4597,15 @@
             "assets/products/1003/pb-photo-03.webp",
             "assets/products/1003/pb-photo-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 8,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 25737,
           "photoBankSource": "https://tetchair.ru/products/kreslo-eton-low-hrom-3d-kozh-zam-chernyy-36-6.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25737",
-          "supplierName": "Кресло Итон-Лоу/Eton-Low хром 3Д"
+          "supplierName": "Кресло Итон-Лоу/Eton-Low хром 3Д",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1004,

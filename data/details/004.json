@@ -104,11 +104,12 @@
           "specs": "флок , розовый, 137",
           "wholesalePrice": 6100,
           "retailPrice": 7420,
-          "primaryImage": "assets/products/1269/01.webp",
+          "primaryImage": "assets/products/1269/supplier-21418-9112ad552645.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1269,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1269/supplier-21418-9112ad552645.webp",
             "assets/products/1269/01.webp",
             "assets/products/1269/02.webp",
             "assets/products/1269/03.webp",
@@ -119,7 +120,7 @@
             "assets/products/1269/pb-info-01.webp",
             "assets/products/1269/pb-info-02.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 10,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -132,7 +133,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21418",
-          "supplierName": "Кресло Спарк/Spark"
+          "supplierName": "Кресло Спарк/Spark",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1270,
@@ -142,11 +144,12 @@
           "specs": "флок , синий, 32",
           "wholesalePrice": 6100,
           "retailPrice": 7420,
-          "primaryImage": "assets/products/1270/01.webp",
+          "primaryImage": "assets/products/1270/supplier-21419-4cefde7aa11d.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1270,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1270/supplier-21419-4cefde7aa11d.webp",
             "assets/products/1270/01.webp",
             "assets/products/1270/02.webp",
             "assets/products/1270/03.webp",
@@ -157,7 +160,7 @@
             "assets/products/1270/pb-info-01.webp",
             "assets/products/1270/pb-info-02.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 10,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -170,7 +173,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "21419",
-          "supplierName": "Кресло Спарк/Spark"
+          "supplierName": "Кресло Спарк/Spark",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1917,
@@ -259,16 +263,19 @@
           "specs": "флок , серый, 29",
           "wholesalePrice": 10830,
           "retailPrice": 14630,
-          "primaryImage": "assets/products/1097/03.webp",
+          "primaryImage": "assets/products/1097/supplier-14433-0a591d21352b.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1097,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1097/supplier-14433-0a591d21352b.webp",
             "assets/products/1097/03.webp",
             "assets/products/1097/02.webp",
-            "assets/products/1097/01.webp"
+            "assets/products/1097/01.webp",
+            "assets/products/1097/supplier-14433-d2c21d65d042.webp",
+            "assets/products/1097/supplier-14433-545390480844.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 6,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -277,7 +284,8 @@
             }
           },
           "article": "14433",
-          "supplierName": "Кресло Урбан/Urban"
+          "supplierName": "Кресло Урбан/Urban",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1099,
@@ -318,19 +326,21 @@
           "specs": "кож/зам, черный, 36-6",
           "wholesalePrice": 10830,
           "retailPrice": 14630,
-          "primaryImage": "assets/products/1100/02.webp",
+          "primaryImage": "assets/products/1100/supplier-14459-4b34e7b9d871.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1100,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1100/supplier-14459-4b34e7b9d871.webp",
             "assets/products/1100/02.webp",
             "assets/products/1100/03.webp",
             "assets/products/1100/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-local-replacement",
           "article": "14459",
-          "supplierName": "Кресло Урбан/Urban"
+          "supplierName": "Кресло Урбан/Urban",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1884,
@@ -546,11 +556,12 @@
           "specs": "флок , серый, 29",
           "wholesalePrice": 15760,
           "retailPrice": 19180,
-          "primaryImage": "assets/products/947/02.webp",
+          "primaryImage": "assets/products/947/supplier-13910-083b1b0a5c48.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 947,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/947/supplier-13910-083b1b0a5c48.webp",
             "assets/products/947/02.webp",
             "assets/products/947/03.webp",
             "assets/products/947/01.webp",
@@ -561,7 +572,7 @@
             "assets/products/947/pb-info-01.webp",
             "assets/products/947/pb-info-02.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 10,
           "primaryImageStatus": "visually-approved-current",
           "axes": {
             "soft": {
@@ -574,7 +585,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "13910",
-          "supplierName": "Кресло Шарм/Charm"
+          "supplierName": "Кресло Шарм/Charm",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 948,
@@ -628,11 +640,12 @@
           "specs": "флок , олива, 23",
           "wholesalePrice": 15760,
           "retailPrice": 19180,
-          "primaryImage": "assets/products/950/02.webp",
+          "primaryImage": "assets/products/950/supplier-13913-12a3204d8b68.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 950,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/950/supplier-13913-12a3204d8b68.webp",
             "assets/products/950/02.webp",
             "assets/products/950/03.webp",
             "assets/products/950/01.webp",
@@ -643,14 +656,15 @@
             "assets/products/950/pb-info-01.webp",
             "assets/products/950/pb-info-02.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 10,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 13913,
           "photoBankSource": "https://tetchair.ru/products/kreslo-charm-flok-oliva-23.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 6,
           "article": "13913",
-          "supplierName": "Кресло Шарм/Charm"
+          "supplierName": "Кресло Шарм/Charm",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1864,
@@ -765,16 +779,17 @@
           "specs": "дерево гевея, 47х55,5х107см, слоновая кость, ткань коричневая",
           "wholesalePrice": 7700,
           "retailPrice": 9370,
-          "primaryImage": "assets/products/179/02.webp",
+          "primaryImage": "assets/products/179/supplier-12896-b4d4fc5aebdb.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 179,
           "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
           "images": [
+            "assets/products/179/supplier-12896-b4d4fc5aebdb.webp",
             "assets/products/179/02.webp",
             "assets/products/179/03.webp",
             "assets/products/179/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -783,7 +798,8 @@
             }
           },
           "article": "12896",
-          "supplierName": "Стул Андромеда/Andromeda"
+          "supplierName": "Стул Андромеда/Andromeda",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 180,
@@ -996,22 +1012,21 @@
           "specs": "металл/экокожа, 43х50х92-103см, белый/черный/хром",
           "wholesalePrice": 6160,
           "retailPrice": 7490,
-          "primaryImage": "assets/products/147/02.webp",
+          "primaryImage": "assets/products/147/supplier-15094-d69f022693ff.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 147,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/147/supplier-15094-d69f022693ff.webp",
             "assets/products/147/02.webp",
             "assets/products/147/01.webp",
-            "assets/products/147/03.webp",
-            "assets/products/148/02.webp",
-            "assets/products/148/01.webp",
-            "assets/products/148/03.webp"
+            "assets/products/147/03.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "15094",
-          "supplierName": "Стул барный Барбер/Barber (мод.KY711D)"
+          "supplierName": "Стул барный Барбер/Barber (мод.KY711D)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 149,
@@ -1021,19 +1036,17 @@
           "specs": "металл/экокожа, 43х50х92-103см, черный/хром",
           "wholesalePrice": 6160,
           "retailPrice": 7490,
-          "primaryImage": "assets/products/149/03.webp",
+          "primaryImage": "assets/products/149/supplier-19150-5cb3de7cb77e.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 149,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/149/supplier-19150-5cb3de7cb77e.webp",
             "assets/products/149/03.webp",
             "assets/products/149/01.webp",
-            "assets/products/149/02.webp",
-            "assets/products/150/03.webp",
-            "assets/products/150/01.webp",
-            "assets/products/150/02.webp"
+            "assets/products/149/02.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1046,7 +1059,8 @@
             }
           },
           "article": "19150",
-          "supplierName": "Стул барный Барбер/Barber (мод.KY711D)"
+          "supplierName": "Стул барный Барбер/Barber (мод.KY711D)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1065,19 +1079,17 @@
           "specs": "металл/экокожа, 44х50х83-103см, белый/хром",
           "wholesalePrice": 6440,
           "retailPrice": 7840,
-          "primaryImage": "assets/products/151/03.webp",
+          "primaryImage": "assets/products/151/supplier-15100-319001b58c1e.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 151,
           "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
           "images": [
+            "assets/products/151/supplier-15100-319001b58c1e.webp",
             "assets/products/151/03.webp",
             "assets/products/151/02.webp",
-            "assets/products/151/01.webp",
-            "assets/products/152/03.webp",
-            "assets/products/152/02.webp",
-            "assets/products/152/01.webp"
+            "assets/products/151/01.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1090,7 +1102,8 @@
             }
           },
           "article": "15100",
-          "supplierName": "Стул барный Биаджио/Biaggio (мод.KY717)"
+          "supplierName": "Стул барный Биаджио/Biaggio (мод.KY717)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 153,
@@ -1100,19 +1113,17 @@
           "specs": "металл/экокожа, 44х50х83-103см, черный/хром",
           "wholesalePrice": 6440,
           "retailPrice": 7840,
-          "primaryImage": "assets/products/153/03.webp",
+          "primaryImage": "assets/products/153/supplier-15101-161a9c560b23.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 153,
           "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
           "images": [
+            "assets/products/153/supplier-15101-161a9c560b23.webp",
             "assets/products/153/03.webp",
             "assets/products/153/01.webp",
-            "assets/products/153/02.webp",
-            "assets/products/154/03.webp",
-            "assets/products/154/01.webp",
-            "assets/products/154/02.webp"
+            "assets/products/153/02.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1125,7 +1136,8 @@
             }
           },
           "article": "15101",
-          "supplierName": "Стул барный Биаджио/Biaggio (мод.KY717)"
+          "supplierName": "Стул барный Биаджио/Biaggio (мод.KY717)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1144,16 +1156,17 @@
           "specs": "металл/дерево/экокожа, 60х51х91,5-112,5см, высота сиденья 61,5-82,5см, белый/натуральный/хром",
           "wholesalePrice": 12900,
           "retailPrice": 16520,
-          "primaryImage": "assets/products/133/03.webp",
+          "primaryImage": "assets/products/133/supplier-13660-3b93d1da4c0b.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 133,
           "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
           "images": [
+            "assets/products/133/supplier-13660-3b93d1da4c0b.webp",
             "assets/products/133/03.webp",
             "assets/products/133/02.webp",
             "assets/products/133/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1166,7 +1179,8 @@
             }
           },
           "article": "13660",
-          "supplierName": "Стул барный Вимта/Vimta (мод.4021S)"
+          "supplierName": "Стул барный Вимта/Vimta (мод.4021S)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 134,
@@ -1176,16 +1190,17 @@
           "specs": "металл/дерево/ткань, 60х51х91,5-112,5см, выс. сид. 61,5-82,5см, бежевый/натур./хром",
           "wholesalePrice": 12900,
           "retailPrice": 16520,
-          "primaryImage": "assets/products/134/03.webp",
+          "primaryImage": "assets/products/134/supplier-21829-88e4590e1198.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 134,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/134/supplier-21829-88e4590e1198.webp",
             "assets/products/134/03.webp",
             "assets/products/134/02.webp",
             "assets/products/134/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1198,7 +1213,8 @@
             }
           },
           "article": "21829",
-          "supplierName": "Стул барный Вимта/Vimta (мод.4021S)"
+          "supplierName": "Стул барный Вимта/Vimta (мод.4021S)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1217,16 +1233,17 @@
           "specs": "металл/дерево/экокожа, 59х51х93-114см, высота сиденья 62-83см, черный/орех/хром",
           "wholesalePrice": 13330,
           "retailPrice": 17080,
-          "primaryImage": "assets/products/131/03.webp",
+          "primaryImage": "assets/products/131/supplier-13657-2df7f030a4c3.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 131,
           "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
           "images": [
+            "assets/products/131/supplier-13657-2df7f030a4c3.webp",
             "assets/products/131/03.webp",
             "assets/products/131/02.webp",
             "assets/products/131/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1239,7 +1256,8 @@
             }
           },
           "article": "13657",
-          "supplierName": "Стул барный Ландо/Lando (мод.4036)"
+          "supplierName": "Стул барный Ландо/Lando (мод.4036)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 132,
@@ -1249,16 +1267,17 @@
           "specs": "металл/дерево/ткань, 59х51х93-114см, высота сиденья 62-83см, серый/орех/хром, Аймкаса 28",
           "wholesalePrice": 13330,
           "retailPrice": 17080,
-          "primaryImage": "assets/products/132/03.webp",
+          "primaryImage": "assets/products/132/supplier-21828-a58e3d125609.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 132,
           "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
           "images": [
+            "assets/products/132/supplier-21828-a58e3d125609.webp",
             "assets/products/132/03.webp",
             "assets/products/132/02.webp",
             "assets/products/132/01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -1271,7 +1290,8 @@
             }
           },
           "article": "21828",
-          "supplierName": "Стул барный Ландо/Lando (мод.4036)"
+          "supplierName": "Стул барный Ландо/Lando (мод.4036)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1290,25 +1310,21 @@
           "specs": "дерево бук/металл/пластик, 50х51х109см, черный 3010/ натуральный",
           "wholesalePrice": 3700,
           "retailPrice": 5000,
-          "primaryImage": "assets/products/157/02.webp",
+          "primaryImage": "assets/products/157/supplier-21239-10780577e110.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 157,
           "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
           "images": [
+            "assets/products/157/supplier-21239-10780577e110.webp",
             "assets/products/157/02.webp",
             "assets/products/157/01.webp",
-            "assets/products/157/03.webp",
-            "assets/products/158/02.webp",
-            "assets/products/158/01.webp",
-            "assets/products/158/03.webp",
-            "assets/products/159/02.webp",
-            "assets/products/159/01.webp",
-            "assets/products/159/03.webp"
+            "assets/products/157/03.webp"
           ],
-          "localImageCount": 9,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "21239",
-          "supplierName": "Стул барный Синди Бар Чаир/Cindy Bar Chair (мод.80-1)"
+          "supplierName": "Стул барный Синди Бар Чаир/Cindy Bar Chair (мод.80-1)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 160,
@@ -1318,23 +1334,19 @@
           "specs": "дерево бук/металл/пластик, 50х51х109см, белый 70029/ натуральный",
           "wholesalePrice": 3692,
           "retailPrice": 5000,
-          "primaryImage": "assets/products/160/02.webp",
+          "primaryImage": "assets/products/160/supplier-21240-256a48198705.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 160,
           "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
           "images": [
+            "assets/products/160/supplier-21240-256a48198705.webp",
             "assets/products/160/02.webp",
             "assets/products/160/01.webp",
-            "assets/products/160/03.webp",
-            "assets/products/161/02.webp",
-            "assets/products/161/01.webp",
-            "assets/products/161/03.webp",
-            "assets/products/162/02.webp",
-            "assets/products/162/01.webp",
-            "assets/products/162/03.webp"
+            "assets/products/160/03.webp"
           ],
-          "localImageCount": 9,
-          "primaryImageStatus": "verified-manifest"
+          "localImageCount": 4,
+          "primaryImageStatus": "verified-manifest",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -1503,22 +1515,21 @@
           "specs": "металл, флок, 41х52х95см, светло-серый HLR14/черный",
           "wholesalePrice": 2820,
           "retailPrice": 3430,
-          "primaryImage": "assets/products/479/02.webp",
+          "primaryImage": "assets/products/479/supplier-21248-78917f7c2d79.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 479,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/479/supplier-21248-78917f7c2d79.webp",
             "assets/products/479/02.webp",
             "assets/products/479/03.webp",
-            "assets/products/479/01.webp",
-            "assets/products/480/02.webp",
-            "assets/products/480/03.webp",
-            "assets/products/480/01.webp"
+            "assets/products/479/01.webp"
           ],
-          "localImageCount": 6,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "21248",
-          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)"
+          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 483,
@@ -1528,19 +1539,21 @@
           "specs": "металл, флок, 41х52х95см, темно-серый HLR24/черный",
           "wholesalePrice": 2820,
           "retailPrice": 3430,
-          "primaryImage": "assets/products/483/02.webp",
+          "primaryImage": "assets/products/483/supplier-21249-005587faa815.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 483,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/483/supplier-21249-005587faa815.webp",
             "assets/products/483/02.webp",
             "assets/products/483/01.webp",
             "assets/products/483/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "visually-approved-current",
           "article": "21249",
-          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)"
+          "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1812,
@@ -2177,16 +2190,12 @@
           "primaryImageSourceId": 266,
           "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
           "images": [
-            "assets/products/268/00-main.webp",
-            "assets/products/268/01.webp",
-            "assets/products/268/03.webp",
-            "assets/products/268/02.webp",
             "assets/products/266/00-main.webp",
-            "assets/products/266/01.webp",
-            "assets/products/266/03.webp",
-            "assets/products/266/02.webp"
+            "assets/products/266/supplier-13983-d293d9412be9.webp",
+            "assets/products/266/supplier-13983-84ff2c9d6e5e.webp",
+            "assets/products/266/supplier-13983-d7f989bd960e.webp"
           ],
-          "localImageCount": 8,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "axes": {
             "hard": {
@@ -2195,7 +2204,8 @@
             }
           },
           "article": "13983",
-          "supplierName": "Стул мягкое сидение Булл/Bull"
+          "supplierName": "Стул мягкое сидение Булл/Bull",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 267,
@@ -2702,19 +2712,21 @@
           "specs": "металл, 36х35х91см, белый/плитка \"калейдоскоп\"",
           "wholesalePrice": 4260,
           "retailPrice": 5180,
-          "primaryImage": "assets/products/1460/02.webp",
+          "primaryImage": "assets/products/1460/supplier-15268-e108cbd4d19c.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1460,
           "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
           "images": [
+            "assets/products/1460/supplier-15268-e108cbd4d19c.webp",
             "assets/products/1460/02.webp",
             "assets/products/1460/01.webp",
             "assets/products/1460/03.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 4,
           "primaryImageStatus": "verified-manifest",
           "article": "15268",
-          "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)"
+          "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)",
+          "galleryVisuallyReviewed": true
         }
       ]
     },
@@ -2847,11 +2859,12 @@
           "specs": "флок/ткань, серый, 29/W-12",
           "wholesalePrice": 9690,
           "retailPrice": 11790,
-          "primaryImage": "assets/products/1216/01.webp",
+          "primaryImage": "assets/products/1216/supplier-24682-3390714edbbf.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 1216,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/1216/supplier-24682-3390714edbbf.webp",
             "assets/products/1216/01.webp",
             "assets/products/1216/02.webp",
             "assets/products/1216/03.webp",
@@ -2860,14 +2873,15 @@
             "assets/products/1216/pb-photo-03.webp",
             "assets/products/1216/pb-photo-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 8,
           "primaryImageStatus": "visually-approved-local-replacement",
           "photoBankCode": 24682,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-plt-geym-flok-tkan-seryy-29-w-12.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "24682",
-          "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl"
+          "supplierName": "Кресло Авиатор Плт Металбл/Aviator Plt Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1218,
@@ -2954,11 +2968,12 @@
           "specs": "кож/зам, черный/черный карбон, 36-6/карбон черный, 135x68x69 см",
           "wholesalePrice": 18980,
           "retailPrice": 23100,
-          "primaryImage": "assets/products/921/02.webp",
+          "primaryImage": "assets/products/921/supplier-25026-807b488941ba.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 921,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/921/supplier-25026-807b488941ba.webp",
             "assets/products/921/02.webp",
             "assets/products/921/03.webp",
             "assets/products/921/01.webp",
@@ -2967,14 +2982,15 @@
             "assets/products/921/pb-photo-03.webp",
             "assets/products/921/pb-photo-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 8,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 25026,
           "photoBankSource": "https://tetchair.ru/products/kreslo-arena-metalbl-kozh-zam-chernyy-chernyy-karbon-36-6-karbon-chernyy.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25026",
-          "supplierName": "Кресло Арена Металбл/Arena Metalbl"
+          "supplierName": "Кресло Арена Металбл/Arena Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 922,
@@ -2984,11 +3000,12 @@
           "specs": "велюр, коричневый/бежевый, 6/7",
           "wholesalePrice": 18980,
           "retailPrice": 23100,
-          "primaryImage": "assets/products/922/01.webp",
+          "primaryImage": "assets/products/922/supplier-25027-275c0809d481.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 922,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/922/supplier-25027-275c0809d481.webp",
             "assets/products/922/01.webp",
             "assets/products/922/02.webp",
             "assets/products/922/03.webp",
@@ -2997,14 +3014,15 @@
             "assets/products/922/pb-photo-03.webp",
             "assets/products/922/pb-photo-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 8,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 25027,
           "photoBankSource": "https://tetchair.ru/products/kreslo-arena-metalbl-velyur-korichnevyy-bezhevyy-6-7.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25027",
-          "supplierName": "Кресло Арена Металбл/Arena Metalbl"
+          "supplierName": "Кресло Арена Металбл/Arena Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 923,
@@ -3014,11 +3032,12 @@
           "specs": "велюр, серый/черный, 29/35",
           "wholesalePrice": 18980,
           "retailPrice": 23100,
-          "primaryImage": "assets/products/923/02.webp",
+          "primaryImage": "assets/products/923/supplier-25028-b8976ed7e326.webp",
           "primaryImageVerified": false,
           "primaryImageSourceId": 923,
           "primaryImageManifest": null,
           "images": [
+            "assets/products/923/supplier-25028-b8976ed7e326.webp",
             "assets/products/923/02.webp",
             "assets/products/923/01.webp",
             "assets/products/923/03.webp",
@@ -3027,14 +3046,15 @@
             "assets/products/923/pb-photo-03.webp",
             "assets/products/923/pb-photo-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 8,
           "primaryImageStatus": "visually-approved-current",
           "photoBankCode": 25028,
           "photoBankSource": "https://tetchair.ru/products/kreslo-arena-metalbl-velyur-seryy-chernyy-29-35.html",
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "article": "25028",
-          "supplierName": "Кресло Арена Металбл/Arena Metalbl"
+          "supplierName": "Кресло Арена Металбл/Arena Metalbl",
+          "galleryVisuallyReviewed": true
         },
         {
           "sourceId": 1861,
