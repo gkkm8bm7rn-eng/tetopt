@@ -107,9 +107,9 @@
           "wholesalePrice": 6100,
           "retailPrice": 7420,
           "primaryImage": "assets/products/1269/supplier-21418-9112ad552645.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1269,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1269/supplier-21418-9112ad552645.webp",
             "assets/products/1269/01.webp",
@@ -123,7 +123,7 @@
             "assets/products/1269/pb-info-02.webp"
           ],
           "localImageCount": 10,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "розовый",
@@ -148,9 +148,9 @@
           "wholesalePrice": 6100,
           "retailPrice": 7420,
           "primaryImage": "assets/products/1270/supplier-21419-4cefde7aa11d.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1270,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1270/supplier-21419-4cefde7aa11d.webp",
             "assets/products/1270/01.webp",
@@ -164,7 +164,7 @@
             "assets/products/1270/pb-info-02.webp"
           ],
           "localImageCount": 10,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "синий",
@@ -270,9 +270,9 @@
           "wholesalePrice": 10830,
           "retailPrice": 14630,
           "primaryImage": "assets/products/1097/supplier-14433-0a591d21352b.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1097,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1097/supplier-14433-0a591d21352b.webp",
             "assets/products/1097/03.webp",
@@ -282,7 +282,7 @@
             "assets/products/1097/supplier-14433-545390480844.webp"
           ],
           "localImageCount": 6,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -305,7 +305,7 @@
           "primaryImage": "assets/products/1099/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1099,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-13.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1099/00-main.webp",
             "assets/products/1099/03.webp",
@@ -318,7 +318,7 @@
             "assets/products/1099/pb-info-02.webp"
           ],
           "localImageCount": 9,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 14441,
           "photoBankSource": "https://tetchair.ru/products/kreslo-urban-kozh-zam-metallik-36.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -335,9 +335,9 @@
           "wholesalePrice": 10830,
           "retailPrice": 14630,
           "primaryImage": "assets/products/1100/supplier-14459-4b34e7b9d871.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1100,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1100/supplier-14459-4b34e7b9d871.webp",
             "assets/products/1100/02.webp",
@@ -345,7 +345,7 @@
             "assets/products/1100/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "14459",
           "supplierName": "Кресло Урбан/Urban",
           "galleryVisuallyReviewed": true,
@@ -362,7 +362,7 @@
           "primaryImage": "assets/products/1884/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1884,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1884/oct-00-main.webp",
             "assets/products/1884/oct-01.webp",
@@ -373,7 +373,7 @@
             "assets/products/1884/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 14440,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14440",
           "photoBankEnrichedAt": "2026-10-08",
@@ -402,7 +402,7 @@
           "primaryImage": "assets/products/878/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 878,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/878/00-main.webp",
             "assets/products/878/03.webp",
@@ -410,7 +410,7 @@
             "assets/products/878/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -433,7 +433,7 @@
           "primaryImage": "assets/products/879/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 879,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/879/00-main.webp",
             "assets/products/879/02.webp",
@@ -441,7 +441,7 @@
             "assets/products/879/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -464,7 +464,7 @@
           "primaryImage": "assets/products/1855/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1855,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1855/oct-00-main.webp",
             "assets/products/1855/oct-01.webp",
@@ -475,7 +475,7 @@
             "assets/products/1855/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 26335,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26335",
           "photoBankEnrichedAt": "2026-10-08",
@@ -495,7 +495,7 @@
           "primaryImage": "assets/products/1856/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1856,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1856/oct-00-main.webp",
             "assets/products/1856/oct-01.webp",
@@ -506,7 +506,7 @@
             "assets/products/1856/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 26336,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26336",
           "photoBankEnrichedAt": "2026-10-08",
@@ -572,9 +572,9 @@
           "wholesalePrice": 15760,
           "retailPrice": 19180,
           "primaryImage": "assets/products/947/supplier-13910-083b1b0a5c48.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 947,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/947/supplier-13910-083b1b0a5c48.webp",
             "assets/products/947/02.webp",
@@ -588,7 +588,7 @@
             "assets/products/947/pb-info-02.webp"
           ],
           "localImageCount": 10,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -658,9 +658,9 @@
           "wholesalePrice": 15760,
           "retailPrice": 19180,
           "primaryImage": "assets/products/950/supplier-13913-12a3204d8b68.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 950,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/950/supplier-13913-12a3204d8b68.webp",
             "assets/products/950/02.webp",
@@ -674,7 +674,7 @@
             "assets/products/950/pb-info-02.webp"
           ],
           "localImageCount": 10,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 13913,
           "photoBankSource": "https://tetchair.ru/products/kreslo-charm-flok-oliva-23.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -740,7 +740,7 @@
           "primaryImage": "assets/products/639/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 639,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/639/00-main.webp",
             "assets/products/639/03.webp",
@@ -748,7 +748,7 @@
             "assets/products/639/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "3abb11114bb02273a701"
         },
@@ -763,7 +763,7 @@
           "primaryImage": "assets/products/642/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 642,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/642/00-main.webp",
             "assets/products/642/03.webp",
@@ -771,7 +771,7 @@
             "assets/products/642/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -803,7 +803,7 @@
           "primaryImage": "assets/products/179/supplier-12896-b4d4fc5aebdb.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 179,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/179/supplier-12896-b4d4fc5aebdb.webp",
             "assets/products/179/02.webp",
@@ -811,7 +811,7 @@
             "assets/products/179/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "слоновая кость",
@@ -834,7 +834,7 @@
           "primaryImage": "assets/products/180/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 180,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/180/00-main.webp",
             "assets/products/180/03.webp",
@@ -842,7 +842,7 @@
             "assets/products/180/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "511ce4a299ff58ff8de3"
         }
@@ -866,7 +866,7 @@
           "primaryImage": "assets/products/347/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 347,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-05.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/347/00-main.webp",
             "assets/products/347/02.webp",
@@ -874,7 +874,7 @@
             "assets/products/347/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -899,7 +899,7 @@
           "primaryImage": "assets/products/348/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 348,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-05.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/348/00-main.webp",
             "assets/products/348/02.webp",
@@ -907,7 +907,7 @@
             "assets/products/348/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -934,14 +934,14 @@
           "primaryImage": "assets/products/1799/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1799,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1799/oct-00-main.webp",
             "assets/products/1799/oct-01.webp",
             "assets/products/1799/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 19939,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=19939",
           "photoBankEnrichedAt": "2026-10-08",
@@ -968,7 +968,7 @@
           "primaryImage": "assets/products/181/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 181,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/181/00-main.webp",
             "assets/products/181/02.webp",
@@ -976,7 +976,7 @@
             "assets/products/181/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -1003,7 +1003,7 @@
           "primaryImage": "assets/products/182/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 182,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/182/00-main.webp",
             "assets/products/182/03.webp",
@@ -1011,7 +1011,7 @@
             "assets/products/182/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -1043,7 +1043,7 @@
           "primaryImage": "assets/products/147/supplier-15094-d69f022693ff.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 147,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/147/supplier-15094-d69f022693ff.webp",
             "assets/products/147/02.webp",
@@ -1051,7 +1051,7 @@
             "assets/products/147/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "15094",
           "supplierName": "Стул барный Барбер/Barber (мод.KY711D)",
           "galleryVisuallyReviewed": true,
@@ -1068,7 +1068,7 @@
           "primaryImage": "assets/products/149/supplier-19150-5cb3de7cb77e.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 149,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/149/supplier-19150-5cb3de7cb77e.webp",
             "assets/products/149/03.webp",
@@ -1076,7 +1076,7 @@
             "assets/products/149/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -1112,7 +1112,7 @@
           "primaryImage": "assets/products/151/supplier-15100-319001b58c1e.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 151,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/151/supplier-15100-319001b58c1e.webp",
             "assets/products/151/03.webp",
@@ -1120,7 +1120,7 @@
             "assets/products/151/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -1147,7 +1147,7 @@
           "primaryImage": "assets/products/153/supplier-15101-161a9c560b23.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 153,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/153/supplier-15101-161a9c560b23.webp",
             "assets/products/153/03.webp",
@@ -1155,7 +1155,7 @@
             "assets/products/153/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -1191,7 +1191,7 @@
           "primaryImage": "assets/products/133/supplier-13660-3b93d1da4c0b.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 133,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/133/supplier-13660-3b93d1da4c0b.webp",
             "assets/products/133/03.webp",
@@ -1199,7 +1199,7 @@
             "assets/products/133/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -1226,7 +1226,7 @@
           "primaryImage": "assets/products/134/supplier-21829-88e4590e1198.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 134,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/134/supplier-21829-88e4590e1198.webp",
             "assets/products/134/03.webp",
@@ -1234,7 +1234,7 @@
             "assets/products/134/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -1270,7 +1270,7 @@
           "primaryImage": "assets/products/131/supplier-13657-2df7f030a4c3.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 131,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/131/supplier-13657-2df7f030a4c3.webp",
             "assets/products/131/03.webp",
@@ -1278,7 +1278,7 @@
             "assets/products/131/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "орех",
@@ -1305,7 +1305,7 @@
           "primaryImage": "assets/products/132/supplier-21828-a58e3d125609.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 132,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/132/supplier-21828-a58e3d125609.webp",
             "assets/products/132/03.webp",
@@ -1313,7 +1313,7 @@
             "assets/products/132/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "орех",
@@ -1349,7 +1349,7 @@
           "primaryImage": "assets/products/157/supplier-21239-10780577e110.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 157,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/157/supplier-21239-10780577e110.webp",
             "assets/products/157/02.webp",
@@ -1357,7 +1357,7 @@
             "assets/products/157/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21239",
           "supplierName": "Стул барный Синди Бар Чаир/Cindy Bar Chair (мод.80-1)",
           "galleryVisuallyReviewed": true,
@@ -1374,7 +1374,7 @@
           "primaryImage": "assets/products/160/supplier-21240-256a48198705.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 160,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-27.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/160/supplier-21240-256a48198705.webp",
             "assets/products/160/02.webp",
@@ -1382,7 +1382,7 @@
             "assets/products/160/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "8c75de17164e818d0c9b"
         }
@@ -1406,7 +1406,7 @@
           "primaryImage": "assets/products/251/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 251,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/251/00-main.webp",
             "assets/products/251/02.webp",
@@ -1414,7 +1414,7 @@
             "assets/products/251/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24337",
           "supplierName": "Стул Вали/Vali",
           "galleryVisuallyReviewed": true,
@@ -1431,7 +1431,7 @@
           "primaryImage": "assets/products/252/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 252,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/252/00-main.webp",
             "assets/products/252/02.webp",
@@ -1439,7 +1439,7 @@
             "assets/products/252/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24338",
           "supplierName": "Стул Вали/Vali",
           "galleryVisuallyReviewed": true,
@@ -1465,7 +1465,7 @@
           "primaryImage": "assets/products/270/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 270,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/270/00-main.webp",
             "assets/products/270/01.webp",
@@ -1473,7 +1473,7 @@
             "assets/products/270/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -1496,7 +1496,7 @@
           "primaryImage": "assets/products/271/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 271,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/271/00-main.webp",
             "assets/products/271/01.webp",
@@ -1504,7 +1504,7 @@
             "assets/products/271/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -1536,7 +1536,7 @@
           "primaryImage": "assets/products/477/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 477,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/477/00-main.webp",
             "assets/products/477/02.webp",
@@ -1544,7 +1544,7 @@
             "assets/products/477/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21247",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
           "galleryVisuallyReviewed": true,
@@ -1559,9 +1559,9 @@
           "wholesalePrice": 2820,
           "retailPrice": 3430,
           "primaryImage": "assets/products/479/supplier-21248-78917f7c2d79.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 479,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/479/supplier-21248-78917f7c2d79.webp",
             "assets/products/479/02.webp",
@@ -1569,7 +1569,7 @@
             "assets/products/479/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21248",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
           "galleryVisuallyReviewed": true,
@@ -1584,9 +1584,9 @@
           "wholesalePrice": 2820,
           "retailPrice": 3430,
           "primaryImage": "assets/products/483/supplier-21249-005587faa815.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 483,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/483/supplier-21249-005587faa815.webp",
             "assets/products/483/02.webp",
@@ -1594,7 +1594,7 @@
             "assets/products/483/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21249",
           "supplierName": "Стул Вертер/Verter (мод.BC577-DC)",
           "galleryVisuallyReviewed": true,
@@ -1611,14 +1611,14 @@
           "primaryImage": "assets/products/1812/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1812,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1812/oct-00-main.webp",
             "assets/products/1812/oct-01.webp",
             "assets/products/1812/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21250,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=21250",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1647,7 +1647,7 @@
           "primaryImage": "assets/products/257/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 257,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/257/00-main.webp",
             "assets/products/257/02.webp",
@@ -1655,7 +1655,7 @@
             "assets/products/257/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -1682,7 +1682,7 @@
           "primaryImage": "assets/products/258/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 258,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/258/00-main.webp",
             "assets/products/258/02.webp",
@@ -1690,7 +1690,7 @@
             "assets/products/258/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -1726,7 +1726,7 @@
           "primaryImage": "assets/products/260/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 260,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/260/00-main.webp",
             "assets/products/260/02.webp",
@@ -1734,7 +1734,7 @@
             "assets/products/260/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "орех",
@@ -1757,7 +1757,7 @@
           "primaryImage": "assets/products/262/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 262,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/262/00-main.webp",
             "assets/products/262/02.webp",
@@ -1765,7 +1765,7 @@
             "assets/products/262/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -1797,7 +1797,7 @@
           "primaryImage": "assets/products/201/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 201,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/201/00-main.webp",
             "assets/products/201/03.webp",
@@ -1805,7 +1805,7 @@
             "assets/products/201/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "80734fd1dd0010306fb5"
         },
@@ -1820,7 +1820,7 @@
           "primaryImage": "assets/products/203/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 203,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/203/00-main.webp",
             "assets/products/203/03.webp",
@@ -1828,7 +1828,7 @@
             "assets/products/203/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "0c5339211668caf592fa"
         }
@@ -1852,7 +1852,7 @@
           "primaryImage": "assets/products/264/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 264,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/264/00-main.webp",
             "assets/products/264/03.webp",
@@ -1860,7 +1860,7 @@
             "assets/products/264/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -1883,7 +1883,7 @@
           "primaryImage": "assets/products/265/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 265,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/265/00-main.webp",
             "assets/products/265/02.webp",
@@ -1891,7 +1891,7 @@
             "assets/products/265/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -1923,7 +1923,7 @@
           "primaryImage": "assets/products/411/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 411,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-05.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/411/00-main.webp",
             "assets/products/411/02.webp",
@@ -1931,7 +1931,7 @@
             "assets/products/411/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "5eeaa17a65ef55a4ed76"
         },
@@ -1946,7 +1946,7 @@
           "primaryImage": "assets/products/412/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 412,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-05.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/412/00-main.webp",
             "assets/products/412/02.webp",
@@ -1954,7 +1954,7 @@
             "assets/products/412/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "1a3410096e7d14631bbc"
         }
@@ -1978,7 +1978,7 @@
           "primaryImage": "assets/products/755/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 755,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-09.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/755/00-main.webp",
             "assets/products/755/03.webp",
@@ -1986,7 +1986,7 @@
             "assets/products/755/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -2009,7 +2009,7 @@
           "primaryImage": "assets/products/759/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 759,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-09.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/759/00-main.webp",
             "assets/products/759/02.webp",
@@ -2017,7 +2017,7 @@
             "assets/products/759/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -2049,7 +2049,7 @@
           "primaryImage": "assets/products/222/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 222,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/222/00-main.webp",
             "assets/products/222/02.webp",
@@ -2057,7 +2057,7 @@
             "assets/products/222/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "орех",
@@ -2084,7 +2084,7 @@
           "primaryImage": "assets/products/223/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 223,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/223/00-main.webp",
             "assets/products/223/02.webp",
@@ -2092,7 +2092,7 @@
             "assets/products/223/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "орех",
@@ -2128,7 +2128,7 @@
           "primaryImage": "assets/products/224/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 224,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/224/00-main.webp",
             "assets/products/224/02.webp",
@@ -2136,7 +2136,7 @@
             "assets/products/224/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24412",
           "supplierName": "Стул Локи/Loki",
           "galleryVisuallyReviewed": true,
@@ -2153,7 +2153,7 @@
           "primaryImage": "assets/products/225/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 225,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/225/00-main.webp",
             "assets/products/225/03.webp",
@@ -2161,7 +2161,7 @@
             "assets/products/225/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24413",
           "supplierName": "Стул Локи/Loki",
           "galleryVisuallyReviewed": true,
@@ -2187,7 +2187,7 @@
           "primaryImage": "assets/products/226/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 226,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/226/00-main.webp",
             "assets/products/226/03.webp",
@@ -2195,7 +2195,7 @@
             "assets/products/226/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -2218,7 +2218,7 @@
           "primaryImage": "assets/products/227/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 227,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/227/00-main.webp",
             "assets/products/227/01.webp",
@@ -2226,7 +2226,7 @@
             "assets/products/227/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24336",
           "supplierName": "Стул Мани/Mani",
           "galleryVisuallyReviewed": true,
@@ -2252,7 +2252,7 @@
           "primaryImage": "assets/products/266/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 266,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/266/00-main.webp",
             "assets/products/266/supplier-13983-d293d9412be9.webp",
@@ -2260,7 +2260,7 @@
             "assets/products/266/supplier-13983-d7f989bd960e.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -2283,7 +2283,7 @@
           "primaryImage": "assets/products/267/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 267,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/267/00-main.webp",
             "assets/products/267/01.webp",
@@ -2291,7 +2291,7 @@
             "assets/products/267/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -2323,7 +2323,7 @@
           "primaryImage": "assets/products/231/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 231,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/231/00-main.webp",
             "assets/products/231/01.webp",
@@ -2331,7 +2331,7 @@
             "assets/products/231/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "слоновая кость",
@@ -2462,7 +2462,7 @@
           "primaryImage": "assets/products/689/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 689,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/689/00-main.webp",
             "assets/products/689/03.webp",
@@ -2470,7 +2470,7 @@
             "assets/products/689/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "серый",
@@ -2500,7 +2500,7 @@
           "primaryImage": "assets/products/807/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 807,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-09.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/807/00-main.webp",
             "assets/products/807/03.webp",
@@ -2508,7 +2508,7 @@
             "assets/products/807/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -2531,7 +2531,7 @@
           "primaryImage": "assets/products/810/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 810,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/810/00-main.webp",
             "assets/products/810/02.webp",
@@ -2539,7 +2539,7 @@
             "assets/products/810/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -2571,7 +2571,7 @@
           "primaryImage": "assets/products/831/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 831,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/831/00-main.webp",
             "assets/products/831/03.webp",
@@ -2579,7 +2579,7 @@
             "assets/products/831/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -2602,7 +2602,7 @@
           "primaryImage": "assets/products/834/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 834,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/834/00-main.webp",
             "assets/products/834/02.webp",
@@ -2610,7 +2610,7 @@
             "assets/products/834/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -2642,7 +2642,7 @@
           "primaryImage": "assets/products/249/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 249,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/249/00-main.webp",
             "assets/products/249/02.webp",
@@ -2650,7 +2650,7 @@
             "assets/products/249/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "светло-серый",
@@ -2675,7 +2675,7 @@
           "primaryImage": "assets/products/250/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 250,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-03.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/250/00-main.webp",
             "assets/products/250/02.webp",
@@ -2683,7 +2683,7 @@
             "assets/products/250/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -2713,7 +2713,7 @@
           "primaryImage": "assets/products/414/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 414,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/414/00-main.webp",
             "assets/products/414/01.webp",
@@ -2721,7 +2721,7 @@
             "assets/products/414/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "зеленый",
@@ -2792,7 +2792,7 @@
           "primaryImage": "assets/products/1459/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1459,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1459/00-main.webp",
             "assets/products/1459/03.webp",
@@ -2800,7 +2800,7 @@
             "assets/products/1459/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "14069",
           "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)",
           "galleryVisuallyReviewed": true,
@@ -2817,7 +2817,7 @@
           "primaryImage": "assets/products/1460/supplier-15268-e108cbd4d19c.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1460,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1460/supplier-15268-e108cbd4d19c.webp",
             "assets/products/1460/02.webp",
@@ -2825,7 +2825,7 @@
             "assets/products/1460/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "15268",
           "supplierName": "Стул Secret de Maison Виченза/Vicenza (мод.PL08-7451RV)",
           "galleryVisuallyReviewed": true,
@@ -2849,9 +2849,9 @@
           "wholesalePrice": 4560,
           "retailPrice": 5830,
           "primaryImage": "assets/products/863/00-front.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 863,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/863/00-front.webp",
             "assets/products/863/03.webp",
@@ -2859,7 +2859,7 @@
             "assets/products/863/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "curated-local-cover",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25122",
           "supplierName": "Банкетка-обувница Чарли Люкс/Charli Lux",
           "galleryVisuallyReviewed": true,
@@ -2876,7 +2876,7 @@
           "primaryImage": "assets/products/864/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 864,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/864/00-main.webp",
             "assets/products/864/01.webp",
@@ -2884,7 +2884,7 @@
             "assets/products/864/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "графит",
@@ -2907,14 +2907,14 @@
           "primaryImage": "assets/products/1844/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1844,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1844/oct-00-main.webp",
             "assets/products/1844/oct-01.webp",
             "assets/products/1844/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25117,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25117",
           "photoBankEnrichedAt": "2026-10-08",
@@ -2934,13 +2934,13 @@
           "primaryImage": "assets/products/1845/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1845,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1845/oct-00-main.webp",
             "assets/products/1845/oct-02.webp"
           ],
           "localImageCount": 2,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25181,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25181",
           "photoBankEnrichedAt": "2026-10-08",
@@ -2967,9 +2967,9 @@
           "wholesalePrice": 9690,
           "retailPrice": 11790,
           "primaryImage": "assets/products/1216/supplier-24682-3390714edbbf.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1216,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1216/supplier-24682-3390714edbbf.webp",
             "assets/products/1216/01.webp",
@@ -2981,7 +2981,7 @@
             "assets/products/1216/pb-photo-04.webp"
           ],
           "localImageCount": 8,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 24682,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-plt-geym-flok-tkan-seryy-29-w-12.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -3000,9 +3000,9 @@
           "wholesalePrice": 9690,
           "retailPrice": 11790,
           "primaryImage": "assets/products/1218/pb-photo-01.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1218,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1218/pb-photo-01.webp",
             "assets/products/1218/02.webp",
@@ -3013,7 +3013,7 @@
             "assets/products/1218/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -3038,9 +3038,9 @@
           "wholesalePrice": 9690,
           "retailPrice": 11790,
           "primaryImage": "assets/products/1217/pb-photo-01.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 1217,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1217/pb-photo-01.webp",
             "assets/products/1217/02.webp",
@@ -3051,7 +3051,7 @@
             "assets/products/1217/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25108,
           "photoBankSource": "https://tetchair.ru/products/kreslo-aviator-plt-metalbl-tkan-svetlo-korichnevyy-seryy-kub-03-w-12.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -3079,9 +3079,9 @@
           "wholesalePrice": 18980,
           "retailPrice": 23100,
           "primaryImage": "assets/products/921/supplier-25026-807b488941ba.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 921,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/921/supplier-25026-807b488941ba.webp",
             "assets/products/921/02.webp",
@@ -3093,7 +3093,7 @@
             "assets/products/921/pb-photo-04.webp"
           ],
           "localImageCount": 8,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25026,
           "photoBankSource": "https://tetchair.ru/products/kreslo-arena-metalbl-kozh-zam-chernyy-chernyy-karbon-36-6-karbon-chernyy.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -3112,9 +3112,9 @@
           "wholesalePrice": 18980,
           "retailPrice": 23100,
           "primaryImage": "assets/products/922/supplier-25027-275c0809d481.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 922,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/922/supplier-25027-275c0809d481.webp",
             "assets/products/922/01.webp",
@@ -3126,7 +3126,7 @@
             "assets/products/922/pb-photo-04.webp"
           ],
           "localImageCount": 8,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25027,
           "photoBankSource": "https://tetchair.ru/products/kreslo-arena-metalbl-velyur-korichnevyy-bezhevyy-6-7.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -3145,9 +3145,9 @@
           "wholesalePrice": 18980,
           "retailPrice": 23100,
           "primaryImage": "assets/products/923/supplier-25028-b8976ed7e326.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 923,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/923/supplier-25028-b8976ed7e326.webp",
             "assets/products/923/02.webp",
@@ -3159,7 +3159,7 @@
             "assets/products/923/pb-photo-04.webp"
           ],
           "localImageCount": 8,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25028,
           "photoBankSource": "https://tetchair.ru/products/kreslo-arena-metalbl-velyur-seryy-chernyy-29-35.html",
           "photoBankEnrichedAt": "2026-08-20",
@@ -3180,7 +3180,7 @@
           "primaryImage": "assets/products/1861/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1861,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1861/oct-00-main.webp",
             "assets/products/1861/oct-01.webp",
@@ -3191,7 +3191,7 @@
             "assets/products/1861/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25148,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25148",
           "photoBankEnrichedAt": "2026-10-08",
@@ -3216,9 +3216,9 @@
           "wholesalePrice": 13720,
           "retailPrice": 16700,
           "primaryImage": "assets/products/925/pb-photo-01.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 925,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/925/pb-photo-01.webp",
             "assets/products/925/01.webp",
@@ -3229,7 +3229,7 @@
             "assets/products/925/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -3254,9 +3254,9 @@
           "wholesalePrice": 13720,
           "retailPrice": 16700,
           "primaryImage": "assets/products/926/pb-photo-01.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 926,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/926/pb-photo-01.webp",
             "assets/products/926/01.webp",
@@ -3267,7 +3267,7 @@
             "assets/products/926/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -3292,9 +3292,9 @@
           "wholesalePrice": 13720,
           "retailPrice": 16700,
           "primaryImage": "assets/products/927/pb-photo-01.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 927,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/927/pb-photo-01.webp",
             "assets/products/927/01.webp",
@@ -3305,7 +3305,7 @@
             "assets/products/927/pb-photo-04.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "синий",

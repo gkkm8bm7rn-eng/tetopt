@@ -15,59 +15,140 @@ def gitsha(p):
     return hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()
 def own(path, sid):
     return bool(re.fullmatch(r'assets/products/'+re.escape(sid)+r'/[^/]+\.(?:webp|png|jpe?g|avif)',path,re.I))
+def revision(fields):
+    return hashlib.sha256('\n'.join(fields).encode()).hexdigest()[:20]
+
 def inventory():
-    index = read(ROOT/'data/catalog-index.json')
+    index = read(ROOT / 'data/catalog-index.json')
     shards = {}
+    locations = {}
+    for file in sorted((ROOT / 'data/details').glob('*.json')):
+        shard = file.relative_to(ROOT / 'data').as_posix()
+        data = read(file)
+        shards[shard] = data
+        parts = []
+        for pid, detail in data['products'].items():
+            if pid in locations or pid != detail['id']:
+                raise ValueError('Duplicate or mismatched detail model ' + pid)
+            locations[pid] = shard
+            for v in detail['variants']:
+                parts.append(f"{v['sourceId']} {v.get('mediaRevision', '')} {v['primaryImage']}")
+        if data.get('mediaRevision') != revision(parts):
+            raise ValueError('Stale detail shard revision ' + shard)
+    products = index['products']
+    if (len(products) != len(locations)
+            or {p['id']: p['detailShard'] for p in products} != locations):
+        raise ValueError('Index/detail model set mismatch')
+
     seen = set()
-    for product in index['products']:
-        shard = product['detailShard']
-        if shard not in shards: shards[shard]=read(ROOT/'data'/shard)
-        detail = shards[shard]['products'][product['id']]
-        variants = {str(v['sourceId']):v for v in detail['variants']}
-        if (len(variants)!=len(detail['variants']) or set(variants)!={str(v['sourceId']) for v in product['variants']}):
-            raise ValueError('Index/detail variant set mismatch '+product['id'])
+    for product in products:
+        shard = shards[locations[product['id']]]
+        if product.get('detailMediaRevision') != shard['mediaRevision']:
+            raise ValueError('Index/detail shard revision mismatch ' + product['id'])
+        detail = shard['products'][product['id']]
+        variants = {str(v['sourceId']): v for v in detail['variants']}
+        if (len(variants) != len(detail['variants'])
+                or len(variants) != len(product['variants'])
+                or set(variants) != {str(v['sourceId']) for v in product['variants']}):
+            raise ValueError('Index/detail variant set mismatch ' + product['id'])
         for variant in product['variants']:
-            sid=str(variant['sourceId'])
-            if sid in seen: raise ValueError('Duplicate source ID '+sid)
+            sid = str(variant['sourceId'])
+            if sid in seen:
+                raise ValueError('Duplicate source ID ' + sid)
             seen.add(sid)
-            v=variants[sid]
-            if v['primaryImage']!=variant['primaryImage']: raise ValueError('Index/detail mismatch '+sid)
-            images=v.get('images',[])
-            if v['primaryImage'] not in images: raise ValueError('Primary absent from gallery '+sid)
-            folder=ROOT/'assets/products'/sid
-            files=sorted(p.relative_to(ROOT).as_posix() for p in folder.iterdir() if p.is_file() and own(p.relative_to(ROOT).as_posix(),sid)) if folder.is_dir() else []
-            yield dict(reviewed=v.get('galleryVisuallyReviewed') is True,sourceId=sid,productId=product['id'],name=product['name'],specs=variant.get('specs',''),article=variant.get('article'),primary=v['primaryImage'],images=images,localFiles=files,foreign=[p for p in images if not own(p,sid)],missing=[p for p in images if not (ROOT/p).is_file()])
+            v = variants[sid]
+            for field in ('primaryImage', 'mediaRevision', 'article', 'specs'):
+                if v.get(field) != variant.get(field):
+                    raise ValueError('Index/detail mismatch ' + sid + ' ' + field)
+            images = v.get('images', [])
+            if (not images or images[0] != v['primaryImage']
+                    or len(images) != len(set(images)) or len(images) != v.get('localImageCount')):
+                raise ValueError('Invalid gallery order, count or repeated path ' + sid)
+            folder = ROOT / 'assets/products' / sid
+            files = sorted(p.relative_to(ROOT).as_posix() for p in folder.iterdir()
+                           if p.is_file() and own(p.relative_to(ROOT).as_posix(), sid)) if folder.is_dir() else []
+            yield dict(reviewed=v.get('galleryVisuallyReviewed') is True, sourceId=sid,
+                       productId=product['id'], name=product['name'], specs=variant.get('specs', ''),
+                       article=variant.get('article'), primary=v['primaryImage'], images=images,
+                       localFiles=files, foreign=[p for p in images if not own(p, sid)],
+                       missing=[p for p in images if not (ROOT / p).is_file()], variant=v)
+
 def main():
-    parser=argparse.ArgumentParser()
-    parser.add_argument('--html',type=Path)
-    parser.add_argument('--gate',action='store_true')
-    args=parser.parse_args()
-    rows=list(inventory()); manifest=read(AUDIT)
-    decisions={r['sourceId']:r for r in manifest['rows']}
-    if len(decisions)!=len(manifest['rows']): raise ValueError('Duplicate audit ID')
-    failures=[]; counts=Counter()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--html', type=Path)
+    parser.add_argument('--gate', action='store_true')
+    args = parser.parse_args()
+    rows = list(inventory())
+    manifest = read(AUDIT)
+    decisions = {r['sourceId']: r for r in manifest['rows']}
+    if len(decisions) != len(manifest['rows']):
+        raise ValueError('Duplicate audit ID')
+    failures = []
+    counts = Counter()
     for r in rows:
-        sid=r['sourceId']; record=decisions.get(sid,{})
-        d=record.get('decision',{}); status=d.get('status','pending-visual-review'); counts[status]+=1
-        if not record or record.get('productId')!=r['productId']: failures.append((sid,'missing/stale review'))
-        if status!='approved-cover': failures.append((sid,status))
-        elif not (d.get('wholeProduct') is True and d.get('view') in ('front-three-quarter','category-appropriate-full') and d.get('selected')==r['primary'] and own(r['primary'],sid) and (ROOT/r['primary']).is_file() and gitsha(ROOT/r['primary'])==d.get('gitBlobSha')):
-            failures.append((sid,'invalid or stale cover approval'))
-        if record.get('galleryReview')!='approved':
-            failures.append((sid,'gallery not approved'))
+        sid = r['sourceId']
+        record = decisions.get(sid, {})
+        v = r['variant']
+        d = record.get('decision', {})
+        status = d.get('status', 'pending-visual-review')
+        counts[status] += 1
+        if not record or record.get('productId') != r['productId']:
+            failures.append((sid, 'missing/stale review'))
+        if any(record.get(k) != r[k] for k in ('article', 'specs', 'name')):
+            failures.append((sid, 'variant identity changed'))
+        hold = record.get('releaseHold')
+        if hold:
+            failures.append((sid, hold['status']))
+            article = hold.get('supplierArticle')
+            if article and (str(v.get('photoBankCode')) != article
+                            or (v.get('article') and str(v['article']) != article)):
+                failures.append((sid, 'supplier article changed during grouping review'))
+        if r['foreign'] or r['missing']:
+            failures.append((sid, 'foreign or missing gallery references'))
+            continue
+        paths = r['images']
+        blobs = [gitsha(ROOT / path) for path in paths]
+        if len(set(blobs)) != len(blobs):
+            failures.append((sid, 'duplicate gallery content'))
+        if revision([item for pair in zip(paths, blobs) for item in pair]) != v.get('mediaRevision'):
+            failures.append((sid, 'stale image revision'))
+        if status != 'approved-cover':
+            failures.append((sid, status))
+            if v.get('primaryImageVerified') is True:
+                failures.append((sid, 'unapproved cover marked verified'))
         else:
-            paths=r['images']
-            if not r['reviewed'] or paths!=record.get('galleryPaths') or paths[0]!=r['primary']:
-                failures.append((sid,'gallery order/cover changed'))
-            if not r['foreign'] and not r['missing']:
-                blobs=[gitsha(ROOT/p) for p in paths]
-                if blobs!=record.get('galleryBlobs') or len(blobs)!=len(set(blobs)):
-                    failures.append((sid,'gallery bytes changed or duplicate image'))
-            if any(record.get(k)!=r[k] for k in ('article','specs','name')):
-                failures.append((sid,'variant identity changed'))
-        if r['foreign'] or r['missing']: failures.append((sid,'foreign or missing gallery references'))
-    if set(decisions)!={r['sourceId'] for r in rows}: failures.append(('catalog','coverage mismatch'))
-    print(json.dumps({'variants':len(rows),'galleryReferences':sum(len(r['images']) for r in rows),'statuses':counts,'blockingIssues':len(failures)},ensure_ascii=False))
+            if not (d.get('sourceId') == sid and d.get('wholeProduct') is True
+                    and d.get('view') in ('front-three-quarter', 'category-appropriate-full')
+                    and d.get('selected') == r['primary'] and d.get('gitBlobSha') == blobs[0]):
+                failures.append((sid, 'invalid or stale cover approval'))
+            embedded = v.get('primaryImageAudit')
+            if (v.get('primaryImageVerified') is not True or str(v.get('primaryImageSourceId')) != sid
+                    or v.get('primaryImageManifest') != AUDIT.relative_to(ROOT).as_posix()
+                    or v.get('primaryImageStatus') != 'visual-audit-2026-12-02'
+                    or (embedded is not None and any(embedded.get(k) != d.get(k)
+                        for k in ('gitBlobSha', 'view', 'wholeProduct')))):
+                failures.append((sid, 'cover metadata disagrees with approval'))
+        if record.get('galleryReview') != 'approved':
+            failures.append((sid, 'gallery not approved'))
+        elif not r['reviewed'] or paths != record.get('galleryPaths') or blobs != record.get('galleryBlobs'):
+            failures.append((sid, 'gallery order or bytes changed'))
+        exception = record.get('supplierException', {})
+        if exception.get('status') == 'awaiting-supplier':
+            if (status != 'supplier-confirmation-required' or record.get('galleryReview') == 'approved'
+                    or r['reviewed'] or paths != [exception.get('displayPlaceholder')]
+                    or blobs != [exception.get('placeholderGitBlobSha')]
+                    or exception.get('rejectedGitBlobSha') in blobs):
+                failures.append((sid, 'supplier exception exposed or approved an unconfirmed image'))
+
+    refs = sum(len(r['images']) for r in rows)
+    if set(decisions) != {r['sourceId'] for r in rows}:
+        failures.append(('catalog', 'coverage mismatch'))
+    actual = dict(models=len({r['productId'] for r in rows}), variants=len(rows),
+                  currentGalleryReferences=refs, approvedCovers=counts['approved-cover'],
+                  completedGalleryReviews=sum(r.get('galleryReview') == 'approved' for r in decisions.values()))
+    if any(manifest.get(k) != value for k, value in actual.items()):
+        failures.append(('catalog', 'stale audit totals'))
+    print(json.dumps({'variants':len(rows),'galleryReferences':refs,'statuses':counts,'blockingIssues':len(failures)},ensure_ascii=False))
     if args.html:
         out=args.html.resolve()
         if out==ROOT or ROOT in out.parents: raise ValueError('Review sheets must be outside the repository')

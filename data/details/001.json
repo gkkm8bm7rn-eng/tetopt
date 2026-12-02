@@ -19,14 +19,14 @@
           "primaryImage": "assets/products/276/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 276,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/276/03.webp",
             "assets/products/276/01.webp",
             "assets/products/276/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "185e32e0d875d0d0a957"
         },
@@ -41,7 +41,7 @@
           "primaryImage": "assets/products/277/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 277,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/277/00-main.webp",
             "assets/products/277/01.webp",
@@ -49,7 +49,7 @@
             "assets/products/277/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "017ad98955a6b36f236a"
         }
@@ -73,7 +73,7 @@
           "primaryImage": "assets/products/284/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 284,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/284/00-main.webp",
             "assets/products/284/supplier-14318-e1ca538a1a21.webp",
@@ -82,7 +82,7 @@
             "assets/products/284/supplier-14318-f080a5539ec7.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -109,7 +109,7 @@
           "primaryImage": "assets/products/285/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 285,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/285/00-main.webp",
             "assets/products/285/03.webp",
@@ -117,7 +117,7 @@
             "assets/products/285/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "темно-серый",
@@ -153,7 +153,7 @@
           "primaryImage": "assets/products/34/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 34,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/34/00-main.webp",
             "assets/products/34/02.webp",
@@ -161,7 +161,7 @@
             "assets/products/34/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "20606",
           "supplierName": "Стол обеденный раздвижной Алигери/Aligery",
           "galleryVisuallyReviewed": true,
@@ -199,7 +199,7 @@
           "article": "25186",
           "supplierName": "Диван Чарли Люкс/Charli Lux",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
+            "view": "category-appropriate-full",
             "gitBlobSha": "8b90c613f1c6f01307d068a24831f407f0987628",
             "wholeProduct": true
           },
@@ -235,7 +235,7 @@
           "article": "25215",
           "supplierName": "Диван Чарли Люкс/Charli Lux",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
+            "view": "category-appropriate-full",
             "gitBlobSha": "9cbdb0c6faee240701de79f05e1f14315b4163a7",
             "wholeProduct": true
           },
@@ -271,7 +271,7 @@
           "article": "25216",
           "supplierName": "Диван Чарли Люкс/Charli Lux",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
+            "view": "category-appropriate-full",
             "gitBlobSha": "b73e009732ee61a221df44f961d1075c605ae5d7",
             "wholeProduct": true
           },
@@ -307,7 +307,7 @@
           "article": "25840",
           "supplierName": "Диван Чарли Люкс/Charli Lux",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
+            "view": "category-appropriate-full",
             "gitBlobSha": "8e26e327019ef202ac93961a76d9850729280aa6",
             "wholeProduct": true
           },
@@ -325,7 +325,7 @@
           "primaryImage": "assets/products/842/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 842,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/842/00-main.webp",
             "assets/products/842/03.webp",
@@ -333,7 +333,7 @@
             "assets/products/842/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25841",
           "supplierName": "Диван Чарли Люкс/Charli Lux",
           "galleryVisuallyReviewed": true,
@@ -348,9 +348,9 @@
           "wholesalePrice": 20020,
           "retailPrice": 27080,
           "primaryImage": "assets/products/843/00-main.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 843,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/843/00-main.webp",
             "assets/products/843/00-front.webp",
@@ -359,7 +359,7 @@
             "assets/products/843/03.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "curated-local-cover",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -382,7 +382,7 @@
           "primaryImage": "assets/products/844/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 844,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/844/00-main.webp",
             "assets/products/844/02.webp",
@@ -390,7 +390,7 @@
             "assets/products/844/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -413,7 +413,7 @@
           "primaryImage": "assets/products/1837/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1837,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1837/oct-00-main.webp",
             "assets/products/1837/supplier-25185-00b6cdeb79a5.webp",
@@ -422,7 +422,7 @@
             "assets/products/1837/supplier-25185-1421be7dcc9a.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25185,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25185",
           "photoBankEnrichedAt": "2026-10-08",
@@ -451,7 +451,7 @@
           "primaryImage": "assets/products/29/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 29,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/29/00-main.webp",
             "assets/products/29/01.webp",
@@ -459,7 +459,7 @@
             "assets/products/29/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "черный",
@@ -491,7 +491,7 @@
           "primaryImage": "assets/products/490/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 490,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/490/00-main.webp",
             "assets/products/490/02.webp",
@@ -499,7 +499,7 @@
             "assets/products/490/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "f9b3bd3aea4ddaeb6208"
         },
@@ -547,7 +547,7 @@
           "primaryImage": "assets/products/491/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 491,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/491/00-main.webp",
             "assets/products/491/02.webp",
@@ -555,7 +555,7 @@
             "assets/products/491/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "ad604dbdad6d6e14c96e"
         },
@@ -570,7 +570,7 @@
           "primaryImage": "assets/products/492/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 492,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/492/00-main.webp",
             "assets/products/492/01.webp",
@@ -578,7 +578,7 @@
             "assets/products/492/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -599,7 +599,7 @@
           "primaryImage": "assets/products/494/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 494,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/494/00-main.webp",
             "assets/products/494/03.webp",
@@ -607,7 +607,7 @@
             "assets/products/494/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "оливковый",
@@ -666,9 +666,9 @@
           "wholesalePrice": 9610,
           "retailPrice": 11690,
           "primaryImage": "assets/products/298/supplier-25405-ea0035d36f3c.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 298,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/298/supplier-25405-ea0035d36f3c.webp",
             "assets/products/298/00-front.webp",
@@ -677,7 +677,7 @@
             "assets/products/298/01.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "curated-local-cover",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "серый",
@@ -700,7 +700,7 @@
           "primaryImage": "assets/products/305/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 305,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/305/00-main.webp",
             "assets/products/305/03.webp",
@@ -708,7 +708,7 @@
             "assets/products/305/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "серый",
@@ -729,9 +729,9 @@
           "wholesalePrice": 9610,
           "retailPrice": 11690,
           "primaryImage": "assets/products/300/supplier-25407-c963cf80b218.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 300,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/300/supplier-25407-c963cf80b218.webp",
             "assets/products/300/01.webp",
@@ -739,7 +739,7 @@
             "assets/products/300/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25407",
           "supplierName": "Кресло Луц/Lutz",
           "galleryVisuallyReviewed": true,
@@ -754,9 +754,9 @@
           "wholesalePrice": 9610,
           "retailPrice": 11690,
           "primaryImage": "assets/products/301/supplier-25803-07dd84a02e6c.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 301,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/301/supplier-25803-07dd84a02e6c.webp",
             "assets/products/301/01.webp",
@@ -764,7 +764,7 @@
             "assets/products/301/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25803",
           "supplierName": "Кресло Луц/Lutz",
           "galleryVisuallyReviewed": true,
@@ -779,9 +779,9 @@
           "wholesalePrice": 9610,
           "retailPrice": 11690,
           "primaryImage": "assets/products/302/supplier-25804-3bb9463fc1c1.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 302,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/302/supplier-25804-3bb9463fc1c1.webp",
             "assets/products/302/01.webp",
@@ -789,7 +789,7 @@
             "assets/products/302/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -812,7 +812,7 @@
           "primaryImage": "assets/products/306/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 306,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/306/00-main.webp",
             "assets/products/306/02.webp",
@@ -820,7 +820,7 @@
             "assets/products/306/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -841,9 +841,9 @@
           "wholesalePrice": 11840,
           "retailPrice": 14410,
           "primaryImage": "assets/products/303/supplier-25921-bcfa9a542ff1.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 303,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/303/supplier-25921-bcfa9a542ff1.webp",
             "assets/products/303/01.webp",
@@ -851,7 +851,7 @@
             "assets/products/303/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -872,9 +872,9 @@
           "wholesalePrice": 11840,
           "retailPrice": 14410,
           "primaryImage": "assets/products/304/supplier-25922-5655f726771c.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 304,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/304/supplier-25922-5655f726771c.webp",
             "assets/products/304/01.webp",
@@ -882,7 +882,7 @@
             "assets/products/304/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "оливковый",
@@ -905,7 +905,7 @@
           "primaryImage": "assets/products/1788/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1788,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1788/oct-00-main.webp",
             "assets/products/1788/oct-01.webp",
@@ -916,7 +916,7 @@
             "assets/products/1788/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25406,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25406",
           "photoBankEnrichedAt": "2026-10-08",
@@ -945,7 +945,7 @@
           "primaryImage": "assets/products/36/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 36,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/36/00-main.webp",
             "assets/products/36/03.webp",
@@ -953,7 +953,7 @@
             "assets/products/36/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "15856",
           "supplierName": "Стол обеденный раздвижной Катерина/Caterina",
           "galleryVisuallyReviewed": true,
@@ -970,7 +970,7 @@
           "primaryImage": "assets/products/1725/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1725,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1725/oct-00-main.webp",
             "assets/products/1725/oct-01.webp",
@@ -979,7 +979,7 @@
             "assets/products/1725/oct-04.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 14122,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14122",
           "photoBankEnrichedAt": "2026-10-08",
@@ -999,7 +999,7 @@
           "primaryImage": "assets/products/1726/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1726,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1726/oct-00-main.webp",
             "assets/products/1726/oct-01.webp",
@@ -1008,7 +1008,7 @@
             "assets/products/1726/oct-04.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 21217,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=21217",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1037,7 +1037,7 @@
           "primaryImage": "assets/products/845/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 845,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/845/00-main.webp",
             "assets/products/845/01.webp",
@@ -1045,7 +1045,7 @@
             "assets/products/845/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -1068,7 +1068,7 @@
           "primaryImage": "assets/products/846/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 846,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/846/00-main.webp",
             "assets/products/846/02.webp",
@@ -1076,7 +1076,7 @@
             "assets/products/846/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -1099,7 +1099,7 @@
           "primaryImage": "assets/products/847/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 847,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/847/00-main.webp",
             "assets/products/847/01.webp",
@@ -1107,7 +1107,7 @@
             "assets/products/847/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25094",
           "supplierName": "Диван Эрго/Ergo",
           "galleryVisuallyReviewed": true,
@@ -1124,14 +1124,14 @@
           "primaryImage": "assets/products/852/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 852,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/852/03.webp",
             "assets/products/852/01.webp",
             "assets/products/852/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "оливковый",
@@ -1154,7 +1154,7 @@
           "primaryImage": "assets/products/1838/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1838,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1838/oct-00-main.webp",
             "assets/products/1838/oct-01.webp",
@@ -1165,7 +1165,7 @@
             "assets/products/1838/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25913,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25913",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1185,7 +1185,7 @@
           "primaryImage": "assets/products/1839/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1839,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1839/oct-00-main.webp",
             "assets/products/1839/oct-01.webp",
@@ -1196,7 +1196,7 @@
             "assets/products/1839/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25914,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25914",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1216,7 +1216,7 @@
           "primaryImage": "assets/products/1840/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1840,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1840/oct-00-main.webp",
             "assets/products/1840/oct-01.webp",
@@ -1226,7 +1226,7 @@
             "assets/products/1840/oct-05.webp"
           ],
           "localImageCount": 6,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25966,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25966",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1255,7 +1255,7 @@
           "primaryImage": "assets/products/502/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 502,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/502/00-main.webp",
             "assets/products/502/01.webp",
@@ -1263,7 +1263,7 @@
             "assets/products/502/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "7c9a2179101d627e67fb"
         },
@@ -1278,7 +1278,7 @@
           "primaryImage": "assets/products/510/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 510,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/510/00-main.webp",
             "assets/products/510/02.webp",
@@ -1286,7 +1286,7 @@
             "assets/products/510/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24806",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1303,7 +1303,7 @@
           "primaryImage": "assets/products/503/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 503,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/503/00-main.webp",
             "assets/products/503/02.webp",
@@ -1311,7 +1311,7 @@
             "assets/products/503/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -1332,7 +1332,7 @@
           "primaryImage": "assets/products/504/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 504,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/504/00-main.webp",
             "assets/products/504/supplier-24294-93676a880393.webp",
@@ -1340,7 +1340,7 @@
             "assets/products/504/supplier-24294-90d6c0215516.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -1363,7 +1363,7 @@
           "primaryImage": "assets/products/505/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 505,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/505/00-main.webp",
             "assets/products/505/02.webp",
@@ -1371,7 +1371,7 @@
             "assets/products/505/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "синий",
@@ -1392,7 +1392,7 @@
           "primaryImage": "assets/products/507/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 507,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/507/00-main.webp",
             "assets/products/507/02.webp",
@@ -1400,7 +1400,7 @@
             "assets/products/507/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24803",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1417,7 +1417,7 @@
           "primaryImage": "assets/products/506/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 506,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/506/00-main.webp",
             "assets/products/506/02.webp",
@@ -1425,7 +1425,7 @@
             "assets/products/506/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "изумрудный",
@@ -1448,7 +1448,7 @@
           "primaryImage": "assets/products/508/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 508,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/508/00-main.webp",
             "assets/products/508/02.webp",
@@ -1456,7 +1456,7 @@
             "assets/products/508/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24804",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1473,7 +1473,7 @@
           "primaryImage": "assets/products/512/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 512,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/512/00-main.webp",
             "assets/products/512/02.webp",
@@ -1481,7 +1481,7 @@
             "assets/products/512/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24843",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1498,7 +1498,7 @@
           "primaryImage": "assets/products/513/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 513,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/513/00-main.webp",
             "assets/products/513/02.webp",
@@ -1506,7 +1506,7 @@
             "assets/products/513/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24844",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1523,7 +1523,7 @@
           "primaryImage": "assets/products/509/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 509,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/509/00-main.webp",
             "assets/products/509/03.webp",
@@ -1531,7 +1531,7 @@
             "assets/products/509/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24805",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1548,7 +1548,7 @@
           "primaryImage": "assets/products/511/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 511,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-06.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/511/00-main.webp",
             "assets/products/511/02.webp",
@@ -1556,7 +1556,7 @@
             "assets/products/511/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24807",
           "supplierName": "Стул обеденный Асти/Asti",
           "galleryVisuallyReviewed": true,
@@ -1580,9 +1580,9 @@
           "wholesalePrice": 8350,
           "retailPrice": 11300,
           "primaryImage": "assets/products/307/01.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 307,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/307/01.webp",
             "assets/products/307/supplier-25707-ed01acbcf38e.webp",
@@ -1590,7 +1590,7 @@
             "assets/products/307/supplier-25707-02e448eb7bbe.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -1613,14 +1613,14 @@
           "primaryImage": "assets/products/308/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 308,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-22.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/308/01.webp",
             "assets/products/308/02.webp",
             "assets/products/308/03.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "светло-серый",
@@ -1643,7 +1643,7 @@
           "primaryImage": "assets/products/309/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 309,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/309/00-main.webp",
             "assets/products/309/01.webp",
@@ -1651,7 +1651,7 @@
             "assets/products/309/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -1674,7 +1674,7 @@
           "primaryImage": "assets/products/1789/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1789,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1789/oct-00-main.webp",
             "assets/products/1789/oct-01.webp",
@@ -1683,7 +1683,7 @@
             "assets/products/1789/oct-06.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25805,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25805",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1703,7 +1703,7 @@
           "primaryImage": "assets/products/1794/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1794,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1794/oct-00-main.webp",
             "assets/products/1794/oct-01.webp",
@@ -1714,7 +1714,7 @@
             "assets/products/1794/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 26153,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26153",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1734,7 +1734,7 @@
           "primaryImage": "assets/products/1795/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1795,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1795/oct-00-main.webp",
             "assets/products/1795/oct-01.webp",
@@ -1745,7 +1745,7 @@
             "assets/products/1795/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 26154,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26154",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1774,14 +1774,14 @@
           "primaryImage": "assets/products/41/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 41,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/41/01.webp",
             "assets/products/41/02.webp",
             "assets/products/41/03.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "13067",
           "supplierName": "Стол обеденный Синди Некст/Cindy Next (мод.70-80 MDF)",
           "galleryVisuallyReviewed": true,
@@ -1798,14 +1798,14 @@
           "primaryImage": "assets/products/1728/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1728,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1728/oct-00-main.webp",
             "assets/products/1728/oct-01.webp",
             "assets/products/1728/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 15854,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=15854",
           "photoBankEnrichedAt": "2026-10-08",
@@ -1834,7 +1834,7 @@
           "primaryImage": "assets/products/851/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 851,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-10.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/851/00-main.webp",
             "assets/products/851/02.webp",
@@ -1842,7 +1842,7 @@
             "assets/products/851/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "12828",
           "supplierName": "Диван Ретро/Retro (мод.CD5021)",
           "galleryVisuallyReviewed": true,
@@ -1868,7 +1868,7 @@
           "primaryImage": "assets/products/1304/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1304,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-14.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1304/00-main.webp",
             "assets/products/1304/02.webp",
@@ -1876,7 +1876,7 @@
             "assets/products/1304/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "орех",
@@ -1899,7 +1899,7 @@
           "primaryImage": "assets/products/1305/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1305,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-14.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1305/00-main.webp",
             "assets/products/1305/01.webp",
@@ -1907,7 +1907,7 @@
             "assets/products/1305/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -1939,7 +1939,7 @@
           "primaryImage": "assets/products/542/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 542,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/542/00-main.webp",
             "assets/products/542/supplier-25677-0304ffa4a113.webp",
@@ -1947,7 +1947,7 @@
             "assets/products/542/supplier-25677-22ee074e9b4b.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -1974,7 +1974,7 @@
           "primaryImage": "assets/products/543/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 543,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/543/00-main.webp",
             "assets/products/543/02.webp",
@@ -1982,7 +1982,7 @@
             "assets/products/543/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "светло-серый",
@@ -2016,9 +2016,9 @@
           "wholesalePrice": 9260,
           "retailPrice": 11270,
           "primaryImage": "assets/products/310/supplier-25115-44c32122fbc9.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 310,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/310/supplier-25115-44c32122fbc9.webp",
             "assets/products/310/01.webp",
@@ -2026,7 +2026,7 @@
             "assets/products/310/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "изумрудный",
@@ -2047,9 +2047,9 @@
           "wholesalePrice": 7880,
           "retailPrice": 9590,
           "primaryImage": "assets/products/311/supplier-25192-94a84ab3e163.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 311,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/311/supplier-25192-94a84ab3e163.webp",
             "assets/products/311/01.webp",
@@ -2057,7 +2057,7 @@
             "assets/products/311/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "светло-серый",
@@ -2078,9 +2078,9 @@
           "wholesalePrice": 7880,
           "retailPrice": 9590,
           "primaryImage": "assets/products/312/supplier-25193-2c196b234e64.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 312,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/312/supplier-25193-2c196b234e64.webp",
             "assets/products/312/01.webp",
@@ -2088,7 +2088,7 @@
             "assets/products/312/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "бежевый",
@@ -2109,9 +2109,9 @@
           "wholesalePrice": 8460,
           "retailPrice": 10290,
           "primaryImage": "assets/products/314/supplier-25222-9ffea20bd6bd.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 314,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/314/supplier-25222-9ffea20bd6bd.webp",
             "assets/products/314/01.webp",
@@ -2119,7 +2119,7 @@
             "assets/products/314/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25222",
           "supplierName": "Кресло Мурано/Murano",
           "galleryVisuallyReviewed": true,
@@ -2136,7 +2136,7 @@
           "primaryImage": "assets/products/315/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 315,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/315/00-main.webp",
             "assets/products/315/01.webp",
@@ -2144,7 +2144,7 @@
             "assets/products/315/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -2167,7 +2167,7 @@
           "primaryImage": "assets/products/316/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 316,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/316/00-main.webp",
             "assets/products/316/01.webp",
@@ -2175,7 +2175,7 @@
             "assets/products/316/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "серый",
@@ -2196,9 +2196,9 @@
           "wholesalePrice": 10870,
           "retailPrice": 13230,
           "primaryImage": "assets/products/317/supplier-25920-7aa6785fa4b4.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 317,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/317/supplier-25920-7aa6785fa4b4.webp",
             "assets/products/317/01.webp",
@@ -2206,7 +2206,7 @@
             "assets/products/317/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25920",
           "supplierName": "Кресло Мурано/Murano",
           "galleryVisuallyReviewed": true,
@@ -2223,7 +2223,7 @@
           "primaryImage": "assets/products/1790/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1790,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1790/oct-00-main.webp",
             "assets/products/1790/oct-01.webp",
@@ -2234,7 +2234,7 @@
             "assets/products/1790/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25213,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25213",
           "photoBankEnrichedAt": "2026-10-08",
@@ -2254,7 +2254,7 @@
           "primaryImage": "assets/products/1791/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1791,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1791/oct-00-main.webp",
             "assets/products/1791/oct-01.webp",
@@ -2265,7 +2265,7 @@
             "assets/products/1791/oct-06.webp"
           ],
           "localImageCount": 7,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25988,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25988",
           "photoBankEnrichedAt": "2026-10-08",
@@ -2294,7 +2294,7 @@
           "primaryImage": "assets/products/45/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 45,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/45/00-main.webp",
             "assets/products/45/03.webp",
@@ -2302,7 +2302,7 @@
             "assets/products/45/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "20650",
           "supplierName": "Стол обеденный раздвижной Диамант/Diamante",
           "galleryVisuallyReviewed": true,
@@ -2319,7 +2319,7 @@
           "primaryImage": "assets/products/1743/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1743,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1743/oct-00-main.webp",
             "assets/products/1743/oct-01.webp",
@@ -2328,7 +2328,7 @@
             "assets/products/1743/oct-04.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 26349,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26349",
           "photoBankEnrichedAt": "2026-10-08",
@@ -2357,7 +2357,7 @@
           "primaryImage": "assets/products/897/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 897,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/897/00-main.webp",
             "assets/products/897/01.webp",
@@ -2365,7 +2365,7 @@
             "assets/products/897/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25442",
           "supplierName": "Кресло Релакс/Relax с пуфом",
           "galleryVisuallyReviewed": true,
@@ -2382,7 +2382,7 @@
           "primaryImage": "assets/products/898/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 898,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/898/00-main.webp",
             "assets/products/898/supplier-25443-2013d1fb45e6.webp",
@@ -2390,7 +2390,7 @@
             "assets/products/898/supplier-25443-90d75dc4b585.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25443",
           "supplierName": "Кресло Релакс/Relax с пуфом",
           "galleryVisuallyReviewed": true,
@@ -2461,7 +2461,7 @@
           "primaryImage": "assets/products/546/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 546,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/546/00-main.webp",
             "assets/products/546/02.webp",
@@ -2469,7 +2469,7 @@
             "assets/products/546/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "3f1891462df746b730b0"
         },
@@ -2484,7 +2484,7 @@
           "primaryImage": "assets/products/550/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 550,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/550/00-main.webp",
             "assets/products/550/02.webp",
@@ -2492,7 +2492,7 @@
             "assets/products/550/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24788",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2509,7 +2509,7 @@
           "primaryImage": "assets/products/548/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 548,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/548/00-main.webp",
             "assets/products/548/supplier-24657-5158db017d4c.webp",
@@ -2517,7 +2517,7 @@
             "assets/products/548/supplier-24657-5bd0dffe792e.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24657",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2534,7 +2534,7 @@
           "primaryImage": "assets/products/551/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 551,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/551/00-main.webp",
             "assets/products/551/02.webp",
@@ -2542,7 +2542,7 @@
             "assets/products/551/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24789",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2559,7 +2559,7 @@
           "primaryImage": "assets/products/553/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 553,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/553/00-main.webp",
             "assets/products/553/03.webp",
@@ -2567,7 +2567,7 @@
             "assets/products/553/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24791",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2582,9 +2582,9 @@
           "wholesalePrice": 2490,
           "retailPrice": 3780,
           "primaryImage": "assets/products/549/supplier-24659-9d51e886cf00.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 549,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/549/supplier-24659-9d51e886cf00.webp",
             "assets/products/549/02.webp",
@@ -2592,7 +2592,7 @@
             "assets/products/549/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24659",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2607,9 +2607,9 @@
           "wholesalePrice": 2640,
           "retailPrice": 3570,
           "primaryImage": "assets/products/552/supplier-24790-2645aeb3a115.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 552,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/552/supplier-24790-2645aeb3a115.webp",
             "assets/products/552/02.webp",
@@ -2617,7 +2617,7 @@
             "assets/products/552/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24790",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2634,7 +2634,7 @@
           "primaryImage": "assets/products/558/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 558,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/558/00-main.webp",
             "assets/products/558/supplier-25146-b1bf53992c05.webp",
@@ -2642,7 +2642,7 @@
             "assets/products/558/supplier-25146-604f002ff600.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25146",
           "supplierName": "Стул обеденный Ля Русс/La Rousse",
           "galleryVisuallyReviewed": true,
@@ -2668,7 +2668,7 @@
           "primaryImage": "assets/products/319/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 319,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/319/00-main.webp",
             "assets/products/319/02.webp",
@@ -2676,7 +2676,7 @@
             "assets/products/319/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "серый",
@@ -2710,14 +2710,14 @@
           "primaryImage": "assets/products/51/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 51,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/51/01.webp",
             "assets/products/51/02.webp",
             "assets/products/51/03.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -2740,14 +2740,14 @@
           "primaryImage": "assets/products/52/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 52,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/52/01.webp",
             "assets/products/52/02.webp",
             "assets/products/52/03.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "натуральный",
@@ -2777,9 +2777,9 @@
           "wholesalePrice": 27600,
           "retailPrice": 33600,
           "primaryImage": "assets/products/899/00-front.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 899,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/899/00-front.webp",
             "assets/products/899/01.webp",
@@ -2787,7 +2787,7 @@
             "assets/products/899/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "curated-local-cover",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25506",
           "supplierName": "Кресло Рефлекс/Reflex с пуфом",
           "galleryVisuallyReviewed": true,
@@ -2804,7 +2804,7 @@
           "primaryImage": "assets/products/1854/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1854,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1854/oct-00-main.webp",
             "assets/products/1854/oct-01.webp",
@@ -2814,7 +2814,7 @@
             "assets/products/1854/oct-06.webp"
           ],
           "localImageCount": 6,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25507,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25507",
           "photoBankEnrichedAt": "2026-10-08",
@@ -2843,7 +2843,7 @@
           "primaryImage": "assets/products/560/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 560,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/560/00-main.webp",
             "assets/products/560/03.webp",
@@ -2851,7 +2851,7 @@
             "assets/products/560/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "5df0ca9373ab41263455"
         },
@@ -2866,7 +2866,7 @@
           "primaryImage": "assets/products/561/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 561,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/561/00-main.webp",
             "assets/products/561/02.webp",
@@ -2874,7 +2874,7 @@
             "assets/products/561/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "бежевый",
@@ -2895,7 +2895,7 @@
           "primaryImage": "assets/products/563/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 563,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/563/00-main.webp",
             "assets/products/563/03.webp",
@@ -2903,7 +2903,7 @@
             "assets/products/563/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "cff5899240c819f1f9a6"
         },
@@ -2918,7 +2918,7 @@
           "primaryImage": "assets/products/562/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 562,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/562/00-main.webp",
             "assets/products/562/02.webp",
@@ -2926,7 +2926,7 @@
             "assets/products/562/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "темно-серый",
@@ -2956,7 +2956,7 @@
           "primaryImage": "assets/products/320/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 320,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/320/00-main.webp",
             "assets/products/320/03.webp",
@@ -2964,7 +2964,7 @@
             "assets/products/320/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "36357fb8cbc640bff192"
         },
@@ -2977,9 +2977,9 @@
           "wholesalePrice": 6040,
           "retailPrice": 10500,
           "primaryImage": "assets/products/321/supplier-19453-f711028aa6e2.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 321,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/321/supplier-19453-f711028aa6e2.webp",
             "assets/products/321/01.webp",
@@ -2987,7 +2987,7 @@
             "assets/products/321/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "чёрный",
@@ -3019,7 +3019,7 @@
           "primaryImage": "assets/products/56/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 56,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/56/00-main.webp",
             "assets/products/56/01.webp",
@@ -3027,7 +3027,7 @@
             "assets/products/56/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "20577",
           "supplierName": "Стол обеденный раздвижной Стефано/Stefano круглый",
           "galleryVisuallyReviewed": true,
@@ -3044,7 +3044,7 @@
           "primaryImage": "assets/products/1736/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1736,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1736/oct-00-main.webp",
             "assets/products/1736/oct-01.webp",
@@ -3053,7 +3053,7 @@
             "assets/products/1736/oct-04.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 14119,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14119",
           "photoBankEnrichedAt": "2026-10-08",
@@ -3080,9 +3080,9 @@
           "wholesalePrice": 2630,
           "retailPrice": 3360,
           "primaryImage": "assets/products/908/00-front.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 908,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/908/00-front.webp",
             "assets/products/908/01.webp",
@@ -3090,7 +3090,7 @@
             "assets/products/908/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "curated-local-cover",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25118",
           "supplierName": "Пуф Чарли Люкс/Charli Lux",
           "galleryVisuallyReviewed": true,
@@ -3107,7 +3107,7 @@
           "primaryImage": "assets/products/909/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 909,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/909/00-main.webp",
             "assets/products/909/01.webp",
@@ -3115,7 +3115,7 @@
             "assets/products/909/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25123",
           "supplierName": "Пуф Чарли Люкс/Charli Lux",
           "galleryVisuallyReviewed": true,
@@ -3132,14 +3132,14 @@
           "primaryImage": "assets/products/1858/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1858,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1858/oct-00-main.webp",
             "assets/products/1858/oct-01.webp",
             "assets/products/1858/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25182,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25182",
           "photoBankEnrichedAt": "2026-10-08",
@@ -3159,14 +3159,14 @@
           "primaryImage": "assets/products/1859/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1859,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1859/oct-00-main.webp",
             "assets/products/1859/oct-01.webp",
             "assets/products/1859/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25183,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25183",
           "photoBankEnrichedAt": "2026-10-08",
@@ -3195,13 +3195,13 @@
           "primaryImage": "assets/products/1399/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1399,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1399/02.webp",
             "assets/products/1399/01.webp"
           ],
           "localImageCount": 2,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "2633",
           "supplierName": "Стол журнальный со стеклом Беноа/Benoa 5005",
           "galleryVisuallyReviewed": true,
@@ -3218,7 +3218,7 @@
           "primaryImage": "assets/products/1400/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1400,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1400/00-main.webp",
             "assets/products/1400/01.webp",
@@ -3226,7 +3226,7 @@
             "assets/products/1400/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "10886",
           "supplierName": "Стол журнальный со стеклом Беноа/Benoa 5005",
           "galleryVisuallyReviewed": true,
@@ -3252,7 +3252,7 @@
           "primaryImage": "assets/products/564/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 564,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/564/00-main.webp",
             "assets/products/564/supplier-21848-5e560cf3154c.webp",
@@ -3260,7 +3260,7 @@
             "assets/products/564/supplier-21848-ff44dbe63f7a.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21848",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3277,7 +3277,7 @@
           "primaryImage": "assets/products/568/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 568,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/568/00-main.webp",
             "assets/products/568/02.webp",
@@ -3285,7 +3285,7 @@
             "assets/products/568/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24648",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3302,7 +3302,7 @@
           "primaryImage": "assets/products/572/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 572,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/572/00-main.webp",
             "assets/products/572/03.webp",
@@ -3310,7 +3310,7 @@
             "assets/products/572/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24811",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3327,7 +3327,7 @@
           "primaryImage": "assets/products/565/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 565,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/565/00-main.webp",
             "assets/products/565/02.webp",
@@ -3335,7 +3335,7 @@
             "assets/products/565/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "21849",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3352,7 +3352,7 @@
           "primaryImage": "assets/products/571/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 571,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/571/00-main.webp",
             "assets/products/571/02.webp",
@@ -3360,7 +3360,7 @@
             "assets/products/571/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24810",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3377,7 +3377,7 @@
           "primaryImage": "assets/products/566/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 566,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/566/00-main.webp",
             "assets/products/566/01.webp",
@@ -3385,7 +3385,7 @@
             "assets/products/566/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "изумрудный",
@@ -3406,7 +3406,7 @@
           "primaryImage": "assets/products/570/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 570,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/570/00-main.webp",
             "assets/products/570/03.webp",
@@ -3414,7 +3414,7 @@
             "assets/products/570/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24809",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3429,9 +3429,9 @@
           "wholesalePrice": 3220,
           "retailPrice": 4900,
           "primaryImage": "assets/products/567/supplier-24352-f61d64ca01fb.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 567,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/567/supplier-24352-f61d64ca01fb.webp",
             "assets/products/567/02.webp",
@@ -3439,7 +3439,7 @@
             "assets/products/567/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24352",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3456,7 +3456,7 @@
           "primaryImage": "assets/products/573/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 573,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/573/00-main.webp",
             "assets/products/573/02.webp",
@@ -3464,7 +3464,7 @@
             "assets/products/573/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24812",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3481,7 +3481,7 @@
           "primaryImage": "assets/products/569/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 569,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/569/00-main.webp",
             "assets/products/569/01.webp",
@@ -3489,7 +3489,7 @@
             "assets/products/569/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24808",
           "supplierName": "Стул обеденный Медео/Medeo",
           "galleryVisuallyReviewed": true,
@@ -3504,9 +3504,9 @@
           "wholesalePrice": 3220,
           "retailPrice": 4900,
           "primaryImage": "assets/products/578/supplier-25047-b1d4ebab93ea.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 578,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/578/supplier-25047-b1d4ebab93ea.webp",
             "assets/products/578/02.webp",
@@ -3514,7 +3514,7 @@
             "assets/products/578/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "коричневый",
@@ -3571,7 +3571,7 @@
           "primaryImage": "assets/products/324/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 324,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-04.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/324/00-main.webp",
             "assets/products/324/03.webp",
@@ -3579,7 +3579,7 @@
             "assets/products/324/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "темно-серый",
@@ -3613,14 +3613,14 @@
           "primaryImage": "assets/products/62/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 62,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-26.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/62/03.webp",
             "assets/products/62/01.webp",
             "assets/products/62/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "20567",
           "supplierName": "Стол обеденный раздвижной Версаль/Versal",
           "galleryVisuallyReviewed": true,
@@ -3637,7 +3637,7 @@
           "primaryImage": "assets/products/1740/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1740,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1740/oct-00-main.webp",
             "assets/products/1740/oct-01.webp",
@@ -3646,7 +3646,7 @@
             "assets/products/1740/oct-04.webp"
           ],
           "localImageCount": 5,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 20068,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=20068",
           "photoBankEnrichedAt": "2026-10-08",
@@ -3675,7 +3675,7 @@
           "primaryImage": "assets/products/912/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 912,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/912/00-main.webp",
             "assets/products/912/02.webp",
@@ -3683,7 +3683,7 @@
             "assets/products/912/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25511",
           "supplierName": "Пуф Космо/Cosmo",
           "galleryVisuallyReviewed": true,
@@ -3700,7 +3700,7 @@
           "primaryImage": "assets/products/913/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 913,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/913/00-main.webp",
             "assets/products/913/02.webp",
@@ -3708,7 +3708,7 @@
             "assets/products/913/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25512",
           "supplierName": "Пуф Космо/Cosmo",
           "galleryVisuallyReviewed": true,
@@ -3725,14 +3725,14 @@
           "primaryImage": "assets/products/914/02.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 914,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-23.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/914/02.webp",
             "assets/products/914/01.webp",
             "assets/products/914/03.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25513",
           "supplierName": "Пуф Космо/Cosmo",
           "galleryVisuallyReviewed": true,
@@ -3749,7 +3749,7 @@
           "primaryImage": "assets/products/915/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 915,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-11.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/915/00-main.webp",
             "assets/products/915/02.webp",
@@ -3757,7 +3757,7 @@
             "assets/products/915/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "25514",
           "supplierName": "Пуф Космо/Cosmo",
           "galleryVisuallyReviewed": true,
@@ -3774,14 +3774,14 @@
           "primaryImage": "assets/products/1860/oct-00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1860,
-          "primaryImageManifest": "supplier-photo-bank-2026-10-local",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1860/oct-00-main.webp",
             "assets/products/1860/oct-01.webp",
             "assets/products/1860/oct-02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-supplier-photobank-local",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25515,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25515",
           "photoBankEnrichedAt": "2026-10-08",
@@ -3810,7 +3810,7 @@
           "primaryImage": "assets/products/1440/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1440,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-16.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1440/00-main.webp",
             "assets/products/1440/01.webp",
@@ -3818,7 +3818,7 @@
             "assets/products/1440/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -3850,7 +3850,7 @@
           "primaryImage": "assets/products/593/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 593,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/593/00-main.webp",
             "assets/products/593/02.webp",
@@ -3858,7 +3858,7 @@
             "assets/products/593/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24609",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -3875,7 +3875,7 @@
           "primaryImage": "assets/products/596/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 596,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/596/00-main.webp",
             "assets/products/596/02.webp",
@@ -3883,7 +3883,7 @@
             "assets/products/596/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24793",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -3900,7 +3900,7 @@
           "primaryImage": "assets/products/594/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 594,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/594/00-main.webp",
             "assets/products/594/02.webp",
@@ -3908,7 +3908,7 @@
             "assets/products/594/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "c3a4ef86ac0a761fa135"
         },
@@ -3923,7 +3923,7 @@
           "primaryImage": "assets/products/597/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 597,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/597/00-main.webp",
             "assets/products/597/02.webp",
@@ -3931,7 +3931,7 @@
             "assets/products/597/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24794",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -3948,7 +3948,7 @@
           "primaryImage": "assets/products/595/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 595,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/595/00-main.webp",
             "assets/products/595/01.webp",
@@ -3956,7 +3956,7 @@
             "assets/products/595/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24792",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -3971,9 +3971,9 @@
           "wholesalePrice": 3050,
           "retailPrice": 3910,
           "primaryImage": "assets/products/598/supplier-24795-54f7c9889e91.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 598,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/598/supplier-24795-54f7c9889e91.webp",
             "assets/products/598/02.webp",
@@ -3981,7 +3981,7 @@
             "assets/products/598/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-local-replacement",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24795",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -4025,7 +4025,7 @@
           "primaryImage": "assets/products/609/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 609,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/609/00-main.webp",
             "assets/products/609/03.webp",
@@ -4033,7 +4033,7 @@
             "assets/products/609/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "синий",
@@ -4056,7 +4056,7 @@
           "primaryImage": "assets/products/599/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 599,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-07.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/599/00-main.webp",
             "assets/products/599/01.webp",
@@ -4064,7 +4064,7 @@
             "assets/products/599/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24796",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -4079,9 +4079,9 @@
           "wholesalePrice": 3050,
           "retailPrice": 3910,
           "primaryImage": "assets/products/600/supplier-24839-22cb7dc43799.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 600,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/600/supplier-24839-22cb7dc43799.webp",
             "assets/products/600/02.webp",
@@ -4089,7 +4089,7 @@
             "assets/products/600/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24839",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -4104,9 +4104,9 @@
           "wholesalePrice": 3050,
           "retailPrice": 3910,
           "primaryImage": "assets/products/601/supplier-24840-5b8827ada1e2.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 601,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/601/supplier-24840-5b8827ada1e2.webp",
             "assets/products/601/02.webp",
@@ -4114,7 +4114,7 @@
             "assets/products/601/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24840",
           "supplierName": "Стул обеденный Монте Карло/Monte Carlo",
           "galleryVisuallyReviewed": true,
@@ -4131,7 +4131,7 @@
           "primaryImage": "assets/products/610/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 610,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/610/00-main.webp",
             "assets/products/610/02.webp",
@@ -4139,7 +4139,7 @@
             "assets/products/610/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "изумрудный",
@@ -4171,7 +4171,7 @@
           "primaryImage": "assets/products/625/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 625,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/625/00-main.webp",
             "assets/products/625/02.webp",
@@ -4179,7 +4179,7 @@
             "assets/products/625/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "коричневый",
@@ -4211,14 +4211,14 @@
           "primaryImage": "assets/products/63/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 63,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-21.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/63/01.webp",
             "assets/products/63/03.webp",
             "assets/products/63/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -4241,14 +4241,14 @@
           "primaryImage": "assets/products/64/01.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 64,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-02.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/64/01.webp",
             "assets/products/64/03.webp",
             "assets/products/64/02.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
               "label": "белый",
@@ -4280,14 +4280,14 @@
           "primaryImage": "assets/products/1294/03.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1294,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-14.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1294/03.webp",
             "assets/products/1294/02.webp",
             "assets/products/1294/01.webp"
           ],
           "localImageCount": 3,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "7316",
           "supplierName": "Комплект для отдыха Андреа/Andrea (диван + 2 кресла + журн. столик со стеклом + подушки)",
           "galleryVisuallyReviewed": true,
@@ -4304,7 +4304,7 @@
           "primaryImage": "assets/products/1295/supplier-10165-10587659e59d.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1295,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-14.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1295/supplier-10165-10587659e59d.webp",
             "assets/products/1295/01.webp",
@@ -4312,7 +4312,7 @@
             "assets/products/1295/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "10165",
           "supplierName": "Комплект для отдыха Андреа/Andrea (диван + 2 кресла + журн. столик со стеклом + подушки)",
           "galleryVisuallyReviewed": true,
@@ -4338,7 +4338,7 @@
           "primaryImage": "assets/products/1557/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 1557,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-17.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1557/00-main.webp",
             "assets/products/1557/02.webp",
@@ -4346,7 +4346,7 @@
             "assets/products/1557/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "4d7495b97072d7dacf08"
         }
@@ -4370,7 +4370,7 @@
           "primaryImage": "assets/products/611/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 611,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/611/00-main.webp",
             "assets/products/611/02.webp",
@@ -4378,7 +4378,7 @@
             "assets/products/611/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
               "label": "синий",
@@ -4397,9 +4397,9 @@
           "wholesalePrice": 3030,
           "retailPrice": 4610,
           "primaryImage": "assets/products/612/supplier-24646-8e105e57edd7.webp",
-          "primaryImageVerified": false,
+          "primaryImageVerified": true,
           "primaryImageSourceId": 612,
-          "primaryImageManifest": null,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/612/supplier-24646-8e105e57edd7.webp",
             "assets/products/612/02.webp",
@@ -4407,7 +4407,7 @@
             "assets/products/612/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "visually-approved-current",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24646",
           "supplierName": "Стул обеденный Свит/Sweet",
           "galleryVisuallyReviewed": true,
@@ -4424,7 +4424,7 @@
           "primaryImage": "assets/products/615/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 615,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/615/00-main.webp",
             "assets/products/615/02.webp",
@@ -4432,7 +4432,7 @@
             "assets/products/615/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "5d0e41a94a157452d548"
         },
@@ -4447,7 +4447,7 @@
           "primaryImage": "assets/products/613/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 613,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/613/00-main.webp",
             "assets/products/613/02.webp",
@@ -4455,7 +4455,7 @@
             "assets/products/613/01.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24647",
           "supplierName": "Стул обеденный Свит/Sweet",
           "galleryVisuallyReviewed": true,
@@ -4472,7 +4472,7 @@
           "primaryImage": "assets/products/614/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 614,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/614/00-main.webp",
             "assets/products/614/01.webp",
@@ -4480,7 +4480,7 @@
             "assets/products/614/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "24814",
           "supplierName": "Стул обеденный Свит/Sweet",
           "galleryVisuallyReviewed": true,
@@ -4497,7 +4497,7 @@
           "primaryImage": "assets/products/616/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 616,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/616/00-main.webp",
             "assets/products/616/03.webp",
@@ -4505,7 +4505,7 @@
             "assets/products/616/02.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "9f2fdcb2bff430335cc7"
         },
@@ -4520,7 +4520,7 @@
           "primaryImage": "assets/products/617/00-main.webp",
           "primaryImageVerified": true,
           "primaryImageSourceId": 617,
-          "primaryImageManifest": "data/confirmed-photo-release-batch-08.json",
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/617/00-main.webp",
             "assets/products/617/02.webp",
@@ -4528,7 +4528,7 @@
             "assets/products/617/03.webp"
           ],
           "localImageCount": 4,
-          "primaryImageStatus": "verified-manifest",
+          "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "b57fae95b73a10f48303"
         }

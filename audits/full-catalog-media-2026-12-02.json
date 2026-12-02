@@ -4,8 +4,8 @@
   "models": 613,
   "variants": 1466,
   "galleryReferences": 7450,
-  "approvedCovers": 1461,
-  "completedGalleryReviews": 1461,
+  "approvedCovers": 1465,
+  "completedGalleryReviews": 1465,
   "publicationReady": false,
   "rows": [
     {
@@ -24653,10 +24653,14 @@
         "assets/products/1784/oct-06.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
+        "status": "approved-cover",
+        "selected": "assets/products/1784/oct-00-main.webp",
+        "gitBlobSha": "ed5c80ae45916a8522a7b4c6d074fd50d5f3754a",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1784"
       },
-      "galleryReview": "awaiting-supplier",
+      "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "supplierSearch": {
         "article": "25978",
@@ -24674,24 +24678,29 @@
           "specs": "крестовина 64см, вельвет, бежевый"
         }
       },
-      "candidateGallery": [
-        {
-          "path": "assets/products/1784/oct-00-main.webp",
-          "gitBlobSha": "ed5c80ae45916a8522a7b4c6d074fd50d5f3754a"
-        },
-        {
-          "path": "assets/products/1784/oct-02.webp",
-          "gitBlobSha": "85c1e7b9f1798195783089018e50bb7c2140d8f7"
-        },
-        {
-          "path": "assets/products/1784/oct-05.webp",
-          "gitBlobSha": "6523daa586910020333bd6c224e944df6c44931a"
-        },
-        {
-          "path": "assets/products/1784/oct-06.webp",
-          "gitBlobSha": "a6a088fbcf54256c6e182b4580431a6a41acfd8b"
-        }
-      ]
+      "galleryPaths": [
+        "assets/products/1784/oct-00-main.webp",
+        "assets/products/1784/oct-02.webp",
+        "assets/products/1784/oct-05.webp",
+        "assets/products/1784/oct-03.webp",
+        "assets/products/1784/oct-06.webp"
+      ],
+      "galleryBlobs": [
+        "ed5c80ae45916a8522a7b4c6d074fd50d5f3754a",
+        "85c1e7b9f1798195783089018e50bb7c2140d8f7",
+        "6523daa586910020333bd6c224e944df6c44931a",
+        "8e5b0a86f99e7045cd0483f1ddca0be9cb47d0f1",
+        "a6a088fbcf54256c6e182b4580431a6a41acfd8b"
+      ],
+      "releaseHold": {
+        "status": "grouping-awaiting-owner",
+        "supplierArticle": "25978",
+        "construction": "крестовина 64 см без колёс",
+        "proposedModelId": "model-114a",
+        "relatedSourceId": "294",
+        "relatedRecord": "active",
+        "evidence": "6e36fbb / 410c248; audits/full-catalog-media-2026-12-02.md"
+      }
     },
     {
       "sourceId": "1785",
@@ -24711,10 +24720,14 @@
         "assets/products/1785/oct-06.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
+        "status": "approved-cover",
+        "selected": "assets/products/1785/oct-00-main.webp",
+        "gitBlobSha": "0f022e810c77a3eebd70f3cc3ea0b5a3e589074a",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1785"
       },
-      "galleryReview": "awaiting-supplier",
+      "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "supplierSearch": {
         "article": "25979",
@@ -24732,28 +24745,27 @@
           "specs": "крестовина 64см, вельвет, оранжевый"
         }
       },
-      "candidateGallery": [
-        {
-          "path": "assets/products/1785/oct-00-main.webp",
-          "gitBlobSha": "0f022e810c77a3eebd70f3cc3ea0b5a3e589074a"
-        },
-        {
-          "path": "assets/products/1785/oct-01.webp",
-          "gitBlobSha": "99bf7352f89dcb2a39c933dbd49aa89a30aba81b"
-        },
-        {
-          "path": "assets/products/1785/oct-02.webp",
-          "gitBlobSha": "aa0b7ccae5e74329b071f37514b8b1ef22e746f7"
-        },
-        {
-          "path": "assets/products/1785/oct-05.webp",
-          "gitBlobSha": "9990fe017a620bda8357c8b9c5e450fe27b94bd5"
-        },
-        {
-          "path": "assets/products/1785/oct-03.webp",
-          "gitBlobSha": "434b0f527724252043a7d951b888714bcc9775b1"
-        }
-      ]
+      "galleryPaths": [
+        "assets/products/1785/oct-00-main.webp",
+        "assets/products/1785/oct-01.webp",
+        "assets/products/1785/oct-02.webp",
+        "assets/products/1785/oct-05.webp"
+      ],
+      "galleryBlobs": [
+        "0f022e810c77a3eebd70f3cc3ea0b5a3e589074a",
+        "99bf7352f89dcb2a39c933dbd49aa89a30aba81b",
+        "aa0b7ccae5e74329b071f37514b8b1ef22e746f7",
+        "9990fe017a620bda8357c8b9c5e450fe27b94bd5"
+      ],
+      "releaseHold": {
+        "status": "grouping-awaiting-owner",
+        "supplierArticle": "25979",
+        "construction": "крестовина 64 см без колёс",
+        "proposedModelId": "model-114a",
+        "relatedSourceId": "295",
+        "relatedRecord": "active",
+        "evidence": "6e36fbb / 410c248; audits/full-catalog-media-2026-12-02.md"
+      }
     },
     {
       "sourceId": "1786",
@@ -24773,10 +24785,14 @@
         "assets/products/1786/oct-06.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
+        "status": "approved-cover",
+        "selected": "assets/products/1786/oct-00-main.webp",
+        "gitBlobSha": "194324fc4f3ce727a92f5e0102fc5d7443e58860",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1786"
       },
-      "galleryReview": "awaiting-supplier",
+      "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "supplierSearch": {
         "article": "25980",
@@ -24794,32 +24810,31 @@
           "specs": "крестовина 64см, вельвет, серый"
         }
       },
-      "candidateGallery": [
-        {
-          "path": "assets/products/1786/oct-00-main.webp",
-          "gitBlobSha": "194324fc4f3ce727a92f5e0102fc5d7443e58860"
-        },
-        {
-          "path": "assets/products/1786/oct-01.webp",
-          "gitBlobSha": "21d7dd38b3ee939a19e14d83533c94295ec4cc9e"
-        },
-        {
-          "path": "assets/products/1786/oct-04.webp",
-          "gitBlobSha": "c4f299c139b3e37791c05bcc63536724c0e82e0d"
-        },
-        {
-          "path": "assets/products/1786/oct-02.webp",
-          "gitBlobSha": "77bc2abf9336b65df68117f14e82402c57b5f08d"
-        },
-        {
-          "path": "assets/products/1786/oct-06.webp",
-          "gitBlobSha": "6da7711377fd5add393b1b90314ae53acc1d2de8"
-        },
-        {
-          "path": "assets/products/1786/oct-05.webp",
-          "gitBlobSha": "434b0f527724252043a7d951b888714bcc9775b1"
-        }
-      ]
+      "galleryPaths": [
+        "assets/products/1786/oct-00-main.webp",
+        "assets/products/1786/oct-01.webp",
+        "assets/products/1786/oct-04.webp",
+        "assets/products/1786/oct-02.webp",
+        "assets/products/1786/oct-06.webp",
+        "assets/products/1786/oct-05.webp"
+      ],
+      "galleryBlobs": [
+        "194324fc4f3ce727a92f5e0102fc5d7443e58860",
+        "21d7dd38b3ee939a19e14d83533c94295ec4cc9e",
+        "c4f299c139b3e37791c05bcc63536724c0e82e0d",
+        "77bc2abf9336b65df68117f14e82402c57b5f08d",
+        "6da7711377fd5add393b1b90314ae53acc1d2de8",
+        "434b0f527724252043a7d951b888714bcc9775b1"
+      ],
+      "releaseHold": {
+        "status": "grouping-awaiting-owner",
+        "supplierArticle": "25980",
+        "construction": "крестовина 64 см без колёс",
+        "proposedModelId": "model-114a",
+        "relatedSourceId": "296",
+        "relatedRecord": "active",
+        "evidence": "6e36fbb / 410c248; audits/full-catalog-media-2026-12-02.md"
+      }
     },
     {
       "sourceId": "1787",
@@ -24838,10 +24853,14 @@
         "assets/products/1787/december-20261201-05.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "Архив и прайс совпадают по артикулу, цвету и крестовине 64 см без колёс. Название группы каталога указывает колёсную базу. Требуется решение по расхождению."
+        "status": "approved-cover",
+        "selected": "assets/products/1787/december-20261201-00.webp",
+        "gitBlobSha": "e7fdadd403f3a7687902a02f277ee5c0a5dbee22",
+        "view": "front-three-quarter",
+        "wholeProduct": true,
+        "sourceId": "1787"
       },
-      "galleryReview": "awaiting-supplier",
+      "galleryReview": "approved",
       "localReview": "inspected-gallery-and-folder",
       "supplierSearch": {
         "article": "25981",
@@ -24859,32 +24878,31 @@
           "specs": "крестовина 64см, вельвет, коричневый"
         }
       },
-      "candidateGallery": [
-        {
-          "path": "assets/products/1787/december-20261201-00.webp",
-          "gitBlobSha": "e7fdadd403f3a7687902a02f277ee5c0a5dbee22"
-        },
-        {
-          "path": "assets/products/1787/december-20261201-01.webp",
-          "gitBlobSha": "8d627bbfffcd8c8629a34e39282f936035e91e5d"
-        },
-        {
-          "path": "assets/products/1787/december-20261201-03.webp",
-          "gitBlobSha": "9fc2157922478f56ac858867b8400c27b47b5051"
-        },
-        {
-          "path": "assets/products/1787/december-20261201-02.webp",
-          "gitBlobSha": "ad5e2a27499d25e5e70bcba6aebe9be52452ed41"
-        },
-        {
-          "path": "assets/products/1787/december-20261201-04.webp",
-          "gitBlobSha": "730898cc21537c0f3e467cb5a7a7b07b4d822f16"
-        },
-        {
-          "path": "assets/products/1787/december-20261201-05.webp",
-          "gitBlobSha": "f48e23e8bfe8bd53127b5e55278dd2c7bd3f9958"
-        }
-      ]
+      "galleryPaths": [
+        "assets/products/1787/december-20261201-00.webp",
+        "assets/products/1787/december-20261201-01.webp",
+        "assets/products/1787/december-20261201-03.webp",
+        "assets/products/1787/december-20261201-02.webp",
+        "assets/products/1787/december-20261201-04.webp",
+        "assets/products/1787/december-20261201-05.webp"
+      ],
+      "galleryBlobs": [
+        "e7fdadd403f3a7687902a02f277ee5c0a5dbee22",
+        "8d627bbfffcd8c8629a34e39282f936035e91e5d",
+        "9fc2157922478f56ac858867b8400c27b47b5051",
+        "ad5e2a27499d25e5e70bcba6aebe9be52452ed41",
+        "730898cc21537c0f3e467cb5a7a7b07b4d822f16",
+        "f48e23e8bfe8bd53127b5e55278dd2c7bd3f9958"
+      ],
+      "releaseHold": {
+        "status": "grouping-awaiting-owner",
+        "supplierArticle": "25981",
+        "construction": "крестовина 64 см без колёс",
+        "proposedModelId": "model-114a",
+        "relatedSourceId": "297",
+        "relatedRecord": "historical",
+        "evidence": "6e36fbb / 410c248; audits/full-catalog-media-2026-12-02.md"
+      }
     },
     {
       "sourceId": "951",
@@ -57901,8 +57919,8 @@
         "assets/products/1640/03.webp"
       ],
       "decision": {
-        "status": "search-photobank",
-        "reason": "Для серебристого исполнения M-5603 поставщик по артикулу 20642 показывает медный фонарь. Та же фотография в розничной карточке. Нужен подтверждённый снимок серебристой отделки."
+        "status": "supplier-confirmation-required",
+        "reason": "Артикул 20642 описан как серебристый, на доступном фото медная отделка. Ожидается ответ поставщика."
       },
       "galleryReview": "awaiting-supplier",
       "localReview": "inspected-gallery-and-folder",
@@ -57928,6 +57946,15 @@
           "row": 1234,
           "finding": "В строке серебристого исполнения та же фотография медного фонаря, что и в архиве."
         }
+      },
+      "supplierException": {
+        "status": "awaiting-supplier",
+        "rejectedPath": "assets/products/1640/01.webp",
+        "rejectedGitBlobSha": "8b633aef802721c02487ca029bfd8d4c39c3b9e9",
+        "displayPlaceholder": "assets/products/1640/pending-silver.webp",
+        "placeholderGitBlobSha": "c709d73a8dd4accac1a913942374d48b270d54c6",
+        "resolution": "Получить фотографию серебристого исполнения по артикулу 20642 либо письменное уточнение отделки с привязкой к фото и согласовать изменение карточки.",
+        "sourceReview": "Сверка архива, карточек и августовского прайса зафиксирована в supplierSearch. Повторный поиск по этим источникам не требуется."
       }
     },
     {
@@ -63427,5 +63454,6 @@
         "assets/products/20065/december-20261201-04.webp"
       ]
     }
-  ]
+  ],
+  "currentGalleryReferences": 6822
 }
