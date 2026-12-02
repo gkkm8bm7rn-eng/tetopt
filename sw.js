@@ -1,42 +1,42 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261202-reviewed-media-3f1aa937f4";
+const SHELL_VERSION="20261202-closed-gallery-fd3d4a5ebc";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261202-reviewed-media-3f1aa937f4",
+    "url": "index.html?release=20261202-closed-gallery-fd3d4a5ebc",
     "key": "index.html",
-    "sha256": "56990870f3774dfef578fafb2c4572a44bc573746b5db531f401e2cc94943b63"
+    "sha256": "9bb8f42ab7b37cc1d3a0b52f0d23b2602378ba33ee1ad24867c976206d5f78d1"
   },
   {
-    "url": "storefront.css?v=20261202-reviewed-media-3f1aa937f4",
+    "url": "storefront.css?v=20261202-closed-gallery-fd3d4a5ebc",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261202-reviewed-media-3f1aa937f4",
-    "sha256": "ea33e12e04f93a95672bc5be0710b95b999e56ce6311d439dc30e8e7e54a8413"
+    "url": "media-policy.js?v=20261202-closed-gallery-fd3d4a5ebc",
+    "sha256": "2011a7c048ea170fb4820f27695d238911097e90188fefa5d85b290d64bc3d65"
   },
   {
-    "url": "variants.js?v=20261202-reviewed-media-3f1aa937f4",
+    "url": "variants.js?v=20261202-closed-gallery-fd3d4a5ebc",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261202-reviewed-media-3f1aa937f4",
-    "sha256": "b328140606ef5019837d64be02c4b7b1219a11828afcf8d04bc77574e9236eea"
+    "url": "app.js?v=20261202-closed-gallery-fd3d4a5ebc",
+    "sha256": "93f365d478197a4d01ff20701b2e812ce3d001c5743545004db33d3e0b29705e"
   },
   {
-    "url": "search-fallback.js?v=20261202-reviewed-media-3f1aa937f4",
+    "url": "search-fallback.js?v=20261202-closed-gallery-fd3d4a5ebc",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261202-reviewed-media-3f1aa937f4",
+    "url": "cart-feedback.js?v=20261202-closed-gallery-fd3d4a5ebc",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
 const SCOPE=self.registration.scope;
 const PREFIX=`storefront:${SCOPE}:`;
 const SHELL_CACHE=`${PREFIX}shell:${SHELL_VERSION}`;
-const DATA_CACHE=`${PREFIX}data:v3`;
-const IMAGE_CACHE=`${PREFIX}images:v1`;
+const DATA_CACHE=`${PREFIX}data:v4`;
+const IMAGE_CACHE=`${PREFIX}images:v2`;
 const INDEX=new URL('index.html',SCOPE).href;
 const MAX_IMAGES=80;
 const FALLBACK_AFTER_MS=2500;
@@ -81,6 +81,8 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
   const older=names.filter(name=>name.startsWith(`${PREFIX}shell:`)&&name!==SHELL_CACHE);
   // Delete only our own obsolete releases. Data and photos survive CSS updates.
   await Promise.all(older.slice(0,-1).map(name=>caches.delete(name)));
+  await Promise.all(names.filter(n=>(n.startsWith(PREFIX+'data:')&&n!==DATA_CACHE)||
+    (n.startsWith(PREFIX+'images:')&&n!==IMAGE_CACHE)).map(n=>caches.delete(n)));
   await self.clients.claim();
   // The first page can load its catalog before this worker takes control.
   // Warm the two small entry datasets from the HTTP cache when available.
@@ -89,8 +91,8 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
     const key=absolute(path);
     if(await data.match(key))return;
     try{
-      const response=await timedFetch(key,{cache:'force-cache'});
-      if(response.ok){await response.clone().json();await safePut(data,key,response)}
+      const response=await timedFetch(key,{cache:'reload'});
+      if(response.ok){await validateData(response,key);await safePut(data,key,response)}
     }catch{/* A first-ever offline visit cannot download uncached data. */}
   }));
 })()));
@@ -108,16 +110,16 @@ async function shellResource(request){
   return timedFetch(request);
 }
 
+async function validateData(response,url){
+  const doc=await response.clone().json(), target=new URL(url);
+  if(target.pathname.endsWith('/catalog-index.json')&&doc.schemaVersion!==4)throw Error('Stale catalog schema');
+  const revision=target.searchParams.get('rev');
+  if(revision&&doc.mediaRevision!==revision)throw Error('Stale detail revision');
+}
+
 async function savedData(request){
   const cache=await caches.open(DATA_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-  if(cached)return cached;
-  // Upgrade from the old shared caches by copying only this site's exact URLs.
-  // Leave those caches intact: another site or an old tab may still need them.
-  for(const name of (await caches.keys()).filter(n=>/^forma-(data|shell)-/.test(n))){
-    cached=await (await caches.open(name)).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-    if(cached){await safePut(cache,request,cached);return cached}
-  }
+  return cache.match(request);
 }
 
 async function dataResponse(event,background=false){
@@ -128,7 +130,7 @@ async function dataResponse(event,background=false){
       const response=await timedFetch(request,{cache:'no-cache'});
       if(!response.ok)throw Error(`HTTP ${response.status}`);
       // Do not overwrite usable JSON with a partial body or an HTML error page.
-      await response.clone().json();
+      await validateData(response,request.url);
       await safePut(cache,request,response);
       return response;
     }catch(error){if(cached)return cached;throw error}
@@ -143,11 +145,7 @@ async function dataResponse(event,background=false){
 
 async function imageResponse(event){
   const request=event.request,cache=await caches.open(IMAGE_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-  if(!cached&&(await caches.keys()).includes('forma-images-v1')){
-    cached=await (await caches.open('forma-images-v1')).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-    if(cached)await safePut(cache,request,cached);
-  }
+  const cached=await cache.match(request);
   if(cached)return cached;
   const response=await timedFetch(request);
   if(response.ok){

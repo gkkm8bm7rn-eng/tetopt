@@ -5,8 +5,8 @@ const RESOURCES=__RESOURCES__;
 const SCOPE=self.registration.scope;
 const PREFIX=`storefront:${SCOPE}:`;
 const SHELL_CACHE=`${PREFIX}shell:${SHELL_VERSION}`;
-const DATA_CACHE=`${PREFIX}data:v3`;
-const IMAGE_CACHE=`${PREFIX}images:v1`;
+const DATA_CACHE=`${PREFIX}data:v4`;
+const IMAGE_CACHE=`${PREFIX}images:v2`;
 const INDEX=new URL('index.html',SCOPE).href;
 const MAX_IMAGES=80;
 const FALLBACK_AFTER_MS=2500;
@@ -51,6 +51,8 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
   const older=names.filter(name=>name.startsWith(`${PREFIX}shell:`)&&name!==SHELL_CACHE);
   // Delete only our own obsolete releases. Data and photos survive CSS updates.
   await Promise.all(older.slice(0,-1).map(name=>caches.delete(name)));
+  await Promise.all(names.filter(n=>(n.startsWith(PREFIX+'data:')&&n!==DATA_CACHE)||
+    (n.startsWith(PREFIX+'images:')&&n!==IMAGE_CACHE)).map(n=>caches.delete(n)));
   await self.clients.claim();
   // The first page can load its catalog before this worker takes control.
   // Warm the two small entry datasets from the HTTP cache when available.
@@ -59,8 +61,8 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
     const key=absolute(path);
     if(await data.match(key))return;
     try{
-      const response=await timedFetch(key,{cache:'force-cache'});
-      if(response.ok){await response.clone().json();await safePut(data,key,response)}
+      const response=await timedFetch(key,{cache:'reload'});
+      if(response.ok){await validateData(response,key);await safePut(data,key,response)}
     }catch{/* A first-ever offline visit cannot download uncached data. */}
   }));
 })()));
@@ -78,16 +80,16 @@ async function shellResource(request){
   return timedFetch(request);
 }
 
+async function validateData(response,url){
+  const doc=await response.clone().json(), target=new URL(url);
+  if(target.pathname.endsWith('/catalog-index.json')&&doc.schemaVersion!==4)throw Error('Stale catalog schema');
+  const revision=target.searchParams.get('rev');
+  if(revision&&doc.mediaRevision!==revision)throw Error('Stale detail revision');
+}
+
 async function savedData(request){
   const cache=await caches.open(DATA_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-  if(cached)return cached;
-  // Upgrade from the old shared caches by copying only this site's exact URLs.
-  // Leave those caches intact: another site or an old tab may still need them.
-  for(const name of (await caches.keys()).filter(n=>/^forma-(data|shell)-/.test(n))){
-    cached=await (await caches.open(name)).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-    if(cached){await safePut(cache,request,cached);return cached}
-  }
+  return cache.match(request);
 }
 
 async function dataResponse(event,background=false){
@@ -98,7 +100,7 @@ async function dataResponse(event,background=false){
       const response=await timedFetch(request,{cache:'no-cache'});
       if(!response.ok)throw Error(`HTTP ${response.status}`);
       // Do not overwrite usable JSON with a partial body or an HTML error page.
-      await response.clone().json();
+      await validateData(response,request.url);
       await safePut(cache,request,response);
       return response;
     }catch(error){if(cached)return cached;throw error}
@@ -113,11 +115,7 @@ async function dataResponse(event,background=false){
 
 async function imageResponse(event){
   const request=event.request,cache=await caches.open(IMAGE_CACHE);
-  let cached=await cache.match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-  if(!cached&&(await caches.keys()).includes('forma-images-v1')){
-    cached=await (await caches.open('forma-images-v1')).match(request,{ignoreSearch:!new URL(request.url).searchParams.has('rev')});
-    if(cached)await safePut(cache,request,cached);
-  }
+  const cached=await cache.match(request);
   if(cached)return cached;
   const response=await timedFetch(request);
   if(response.ok){

@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 import zipfile
+from catalog_policy import install, writer_lock
+from contextlib import nullcontext
 
 ROOT = Path(__file__).resolve().parents[1]
 NS = {'m': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
@@ -42,6 +44,12 @@ def main():
     parser.add_argument('xlsx', type=Path)
     parser.add_argument('--apply', action='store_true')
     args = parser.parse_args()
+    with writer_lock() if args.apply else nullcontext():
+        apply_workbook(args)
+
+
+def apply_workbook(args):
+    documents = {}
     rows = read_rows(args.xlsx)
     lookup = collections.defaultdict(list)
     excluded = []
@@ -95,15 +103,14 @@ def main():
                     before['wholesalePrice'] = after['wholesalePrice']
                     assert before == after
             assert old_doc == doc
-            pretty = original.startswith('{\n')
-            path.write_text(json.dumps(doc, ensure_ascii=False, indent=2 if pretty else None,
-                                       separators=None if pretty else (',', ':')) + ('\n' if original.endswith('\n') else ''))
+            documents[path] = doc
         changes.extend(file_changes)
     report = dict(source=args.xlsx.name, sha256=hashlib.sha256(args.xlsx.read_bytes()).hexdigest(),
                   excludedPackagingRows=len(excluded), matchedVariants=len(matched), skippedVariants=len(skipped),
                   changes=changes, matches=matched, skipped=skipped, excludedRows=excluded)
     if args.apply:
-        (ROOT / 'data/price-audit-2026-10-15.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+        documents[ROOT/'data/price-audit-2026-10-15.json'] = report
+        install(documents)
     print(json.dumps(dict(matched=len(matched), skipped=len(skipped), excluded=len(excluded),
                           changesByFile=dict(collections.Counter(c['file'] for c in changes))), ensure_ascii=False))
 

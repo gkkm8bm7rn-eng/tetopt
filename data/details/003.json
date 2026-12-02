@@ -1291,10 +1291,9 @@
             "assets/products/1152/02.webp",
             "assets/products/1152/supplier-21798-a600b2574fe6.webp",
             "assets/products/1152/supplier-21798-3a41089942a9.webp",
-            "assets/products/1152/supplier-21798-9d107666ce14.webp",
-            "assets/products/1152/supplier-21798-9d494626b090.webp"
+            "assets/products/1152/supplier-21798-9d107666ce14.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
@@ -1305,10 +1304,10 @@
           "article": "21798",
           "supplierName": "Кресло Фанни/Funny",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "fa55d778ca24ae759b59",
+          "mediaRevision": "a10ec00ebd9897d2ee68",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "74f810f55f45d465e9c44315995b61cf8afd3085",
+            "view": "front-three-quarter",
             "wholeProduct": true
           }
         }
@@ -1319,7 +1318,7 @@
       "name": "Кресло Флаффи/Fluffy — колесная база",
       "category": "Кресла и стулья",
       "collection": "Кресла TETCHAIR",
-      "variantCount": 10,
+      "variantCount": 6,
       "variants": [
         {
           "sourceId": 1005,
@@ -1536,139 +1535,6 @@
             "gitBlobSha": "78895eae158ffa7c307be16693dc4eb4a748e651",
             "wholeProduct": true
           }
-        },
-        {
-          "sourceId": 1784,
-          "name": "Кресло Флаффи/Fluffy — колесная база",
-          "category": "Кресла и стулья",
-          "collection": "Кресла TETCHAIR",
-          "specs": "крестовина 64см, вельвет, бежевый",
-          "wholesalePrice": 11947,
-          "retailPrice": 14540,
-          "primaryImage": "assets/products/1784/oct-00-main.webp",
-          "primaryImageVerified": true,
-          "primaryImageSourceId": 1784,
-          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
-          "images": [
-            "assets/products/1784/oct-00-main.webp",
-            "assets/products/1784/oct-02.webp",
-            "assets/products/1784/oct-05.webp",
-            "assets/products/1784/oct-03.webp",
-            "assets/products/1784/oct-06.webp"
-          ],
-          "localImageCount": 5,
-          "primaryImageStatus": "visual-audit-2026-12-02",
-          "photoBankCode": 25978,
-          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25978",
-          "photoBankEnrichedAt": "2026-10-08",
-          "galleryVisuallyReviewed": true,
-          "primaryImageAudit": {
-            "view": "front-three-quarter",
-            "gitBlobSha": "ed5c80ae45916a8522a7b4c6d074fd50d5f3754a",
-            "wholeProduct": true
-          },
-          "mediaRevision": "7aad5cc4c3c325a98e35"
-        },
-        {
-          "sourceId": 1785,
-          "name": "Кресло Флаффи/Fluffy — колесная база",
-          "category": "Кресла и стулья",
-          "collection": "Кресла TETCHAIR",
-          "specs": "крестовина 64см, вельвет, оранжевый",
-          "wholesalePrice": 11947,
-          "retailPrice": 14540,
-          "primaryImage": "assets/products/1785/oct-00-main.webp",
-          "primaryImageVerified": true,
-          "primaryImageSourceId": 1785,
-          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
-          "images": [
-            "assets/products/1785/oct-00-main.webp",
-            "assets/products/1785/oct-01.webp",
-            "assets/products/1785/oct-02.webp",
-            "assets/products/1785/oct-05.webp"
-          ],
-          "localImageCount": 4,
-          "primaryImageStatus": "visual-audit-2026-12-02",
-          "photoBankCode": 25979,
-          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25979",
-          "photoBankEnrichedAt": "2026-10-08",
-          "galleryVisuallyReviewed": true,
-          "primaryImageAudit": {
-            "view": "front-three-quarter",
-            "gitBlobSha": "0f022e810c77a3eebd70f3cc3ea0b5a3e589074a",
-            "wholeProduct": true
-          },
-          "mediaRevision": "28d1627685ca514ad29a"
-        },
-        {
-          "sourceId": 1786,
-          "name": "Кресло Флаффи/Fluffy — колесная база",
-          "category": "Кресла и стулья",
-          "collection": "Кресла TETCHAIR",
-          "specs": "крестовина 64см, вельвет, серый",
-          "wholesalePrice": 11947,
-          "retailPrice": 14540,
-          "primaryImage": "assets/products/1786/oct-00-main.webp",
-          "primaryImageVerified": true,
-          "primaryImageSourceId": 1786,
-          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
-          "images": [
-            "assets/products/1786/oct-00-main.webp",
-            "assets/products/1786/oct-01.webp",
-            "assets/products/1786/oct-04.webp",
-            "assets/products/1786/oct-02.webp",
-            "assets/products/1786/oct-06.webp",
-            "assets/products/1786/oct-05.webp"
-          ],
-          "localImageCount": 6,
-          "primaryImageStatus": "visual-audit-2026-12-02",
-          "photoBankCode": 25980,
-          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25980",
-          "photoBankEnrichedAt": "2026-10-08",
-          "galleryVisuallyReviewed": true,
-          "primaryImageAudit": {
-            "view": "front-three-quarter",
-            "gitBlobSha": "194324fc4f3ce727a92f5e0102fc5d7443e58860",
-            "wholeProduct": true
-          },
-          "mediaRevision": "3d2553803c37247b3b23"
-        },
-        {
-          "sourceId": 1787,
-          "name": "Кресло Флаффи/Fluffy",
-          "category": "Кресла",
-          "collection": "Кресла TETCHAIR",
-          "specs": "крестовина 64см, вельвет, коричневый",
-          "wholesalePrice": 11950,
-          "retailPrice": 14540,
-          "primaryImage": "assets/products/1787/december-20261201-00.webp",
-          "primaryImageVerified": true,
-          "primaryImageSourceId": 1787,
-          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
-          "images": [
-            "assets/products/1787/december-20261201-00.webp",
-            "assets/products/1787/december-20261201-01.webp",
-            "assets/products/1787/december-20261201-03.webp",
-            "assets/products/1787/december-20261201-02.webp",
-            "assets/products/1787/december-20261201-04.webp",
-            "assets/products/1787/december-20261201-05.webp"
-          ],
-          "localImageCount": 6,
-          "primaryImageStatus": "visual-audit-2026-12-02",
-          "photoBankCode": 25981,
-          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25981",
-          "photoBankEnrichedAt": "2026-11-29",
-          "article": "25981",
-          "supplierName": "Кресло Флаффи/Fluffy",
-          "isNew": true,
-          "availability": "Более 10",
-          "galleryVisuallyReviewed": true,
-          "primaryImageAudit": {
-            "view": "front-three-quarter",
-            "gitBlobSha": "e7fdadd403f3a7687902a02f277ee5c0a5dbee22",
-            "wholeProduct": true
-          },
-          "mediaRevision": "f5661d74f2c01ce566eb"
         }
       ],
       "groupingDecision": "fluffy-caster-base"
@@ -1887,7 +1753,7 @@
     },
     "model-150": {
       "id": "model-150",
-      "name": "Стул обеденный Медео/Medeo",
+      "name": "Стул обеденный Медео/Medeo — поворотная опора",
       "category": "Кресла и стулья",
       "collection": "Modern РФ/Модерн РФ (обеденная группа)",
       "variantCount": 8,
@@ -3205,18 +3071,17 @@
             "assets/products/1105/03.webp",
             "assets/products/1105/01.webp",
             "assets/products/1105/supplier-14452-3680bd34a25f.webp",
-            "assets/products/1105/supplier-14452-ad7667928409.webp",
-            "assets/products/1105/supplier-14452-9936b83169f3.webp"
+            "assets/products/1105/supplier-14452-ad7667928409.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "14452",
           "supplierName": "Кресло Урбан-Лоу/Urban-Low",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "a1f72373ed8892b30de9",
+          "mediaRevision": "dc712e7645527634c9f5",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "ee94a46c5194fdf99f0f570c2ab4566f651f3281",
+            "view": "front-three-quarter",
             "wholeProduct": true
           }
         },
@@ -3428,11 +3293,9 @@
             "assets/products/1781/oct-01.webp",
             "assets/products/1781/oct-02.webp",
             "assets/products/1781/oct-03.webp",
-            "assets/products/1781/oct-04.webp",
-            "assets/products/1781/oct-05.webp",
-            "assets/products/1781/oct-06.webp"
+            "assets/products/1781/oct-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25753,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25753",
@@ -3440,12 +3303,12 @@
           "article": "25753",
           "supplierName": "Кресло Флаффи/Fluffy",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "587f44e4a775340e8a60d08696ce2f474a5c9c1a",
+            "view": "front-three-quarter",
             "wholeProduct": true
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "0e18a73ce4174f8d7f15"
+          "mediaRevision": "f04e07c4c55e17bd0177"
         },
         {
           "sourceId": 1782,
@@ -3501,10 +3364,9 @@
             "assets/products/1783/oct-02.webp",
             "assets/products/1783/oct-03.webp",
             "assets/products/1783/oct-04.webp",
-            "assets/products/1783/oct-05.webp",
             "assets/products/1783/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25971,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25971",
@@ -3512,12 +3374,12 @@
           "article": "25971",
           "supplierName": "Кресло Флаффи/Fluffy",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "a152e43d014e2172c18c790d496576e105da891a",
+            "view": "front-three-quarter",
             "wholeProduct": true
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "f2440ff88509536c42b9"
+          "mediaRevision": "3de594c68575a9cf5de5"
         },
         {
           "sourceId": 20009,
@@ -3560,10 +3422,10 @@
     },
     "model-114a": {
       "id": "model-114a",
-      "name": "Кресло Флаффи/Fluffy",
+      "name": "Кресло Fluffy — крестовина 64 см без колёс",
       "category": "Кресла и стулья",
       "collection": "Modern РФ/Модерн РФ (обеденная группа)",
-      "variantCount": 3,
+      "variantCount": 4,
       "variants": [
         {
           "sourceId": 294,
@@ -3643,13 +3505,50 @@
           "supplierName": "Кресло Флаффи/Fluffy",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "9f75e336d2a9c6045749"
+        },
+        {
+          "sourceId": 1787,
+          "name": "Кресло Флаффи/Fluffy",
+          "category": "Кресла",
+          "collection": "Кресла TETCHAIR",
+          "specs": "крестовина 64см, вельвет, коричневый",
+          "wholesalePrice": 11950,
+          "retailPrice": 14540,
+          "primaryImage": "assets/products/1787/december-20261201-00.webp",
+          "primaryImageVerified": true,
+          "primaryImageSourceId": 1787,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
+          "images": [
+            "assets/products/1787/december-20261201-00.webp",
+            "assets/products/1787/december-20261201-01.webp",
+            "assets/products/1787/december-20261201-03.webp",
+            "assets/products/1787/december-20261201-02.webp",
+            "assets/products/1787/december-20261201-04.webp",
+            "assets/products/1787/december-20261201-05.webp"
+          ],
+          "localImageCount": 6,
+          "primaryImageStatus": "visual-audit-2026-12-02",
+          "photoBankCode": 25981,
+          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25981",
+          "photoBankEnrichedAt": "2026-11-29",
+          "article": "25981",
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "isNew": true,
+          "availability": "Более 10",
+          "galleryVisuallyReviewed": true,
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "e7fdadd403f3a7687902a02f277ee5c0a5dbee22",
+            "wholeProduct": true
+          },
+          "mediaRevision": "f5661d74f2c01ce566eb"
         }
       ],
       "groupingDecision": "fluffy-cross-base"
     },
     "model-153": {
       "id": "model-153",
-      "name": "Стул обеденный Свит/Sweet",
+      "name": "Стул обеденный Свит/Sweet — поворотная опора",
       "category": "Кресла и стулья",
       "collection": "Modern РФ/Модерн РФ (обеденная группа)",
       "variantCount": 8,
@@ -5407,12 +5306,11 @@
             "assets/products/1915/oct-00-main.webp",
             "assets/products/1915/oct-01.webp",
             "assets/products/1915/oct-02.webp",
-            "assets/products/1915/oct-03.webp",
             "assets/products/1915/oct-04.webp",
             "assets/products/1915/oct-05.webp",
             "assets/products/1915/oct-06.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 24245,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=24245",
@@ -5420,12 +5318,12 @@
           "article": "24245",
           "supplierName": "Кресло Прагматик Плт/Pragmatic Plt",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "4971d3e46589a4d7a6cacca43ddd294470b30671",
+            "view": "front-three-quarter",
             "wholeProduct": true
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "7dade850f127030d409a"
+          "mediaRevision": "92e26b5900b3aeee1411"
         }
       ]
     },
@@ -5539,5 +5437,5 @@
       ]
     }
   },
-  "mediaRevision": "a4821576ccb2f50a9c33"
+  "mediaRevision": "d0e0aaa3c73a09b877a5"
 }

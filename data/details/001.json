@@ -2418,12 +2418,9 @@
           "primaryImageSourceId": 1398,
           "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
-            "assets/products/1398/00-main.webp",
-            "assets/products/1398/02.webp",
-            "assets/products/1398/01.webp",
-            "assets/products/1398/03.webp"
+            "assets/products/1398/00-main.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 1,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
@@ -2434,12 +2431,12 @@
           "article": "26065",
           "supplierName": "Столик журнальный со стеклом Джамби/Jambi",
           "primaryImageAudit": {
-            "view": "category-appropriate-full",
             "gitBlobSha": "4b6c30400382e333dac28dab5731dfc24aad6463",
+            "view": "category-appropriate-full",
             "wholeProduct": true
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "1925959ddff48238771a"
+          "mediaRevision": "32e4771982a5eadefc4e"
         }
       ]
     },
@@ -4535,5 +4532,5 @@
       ]
     }
   },
-  "mediaRevision": "bd52616196837d61754a"
+  "mediaRevision": "6f2c3feda06be51446a5"
 }

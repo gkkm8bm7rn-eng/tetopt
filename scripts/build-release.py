@@ -19,6 +19,8 @@ sources = json.loads((root / 'styles/manifest.json').read_text())['sources']
 css = '\n'.join('/* Source: '+name+' */\n'+(root/name).read_text() for name in sources)
 (root / 'storefront.css').write_text(css)
 html = (root / 'styles/index.template.html').read_text()
+html = html.replace('__CATALOG_POLICY__', json.dumps(json.loads(
+    (root/'data/catalog-policy.json').read_text()), ensure_ascii=True).replace('<', '\\u003c'))
 scripts = re.findall(r'<script src="([^"?]+\.js)', html)
 fingerprint = css + html + (root/'scripts/sw.template.js').read_text()
 fingerprint += ''.join((root/name).read_text() for name in scripts)

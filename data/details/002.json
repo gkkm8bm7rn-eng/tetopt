@@ -571,10 +571,9 @@
             "assets/products/1843/december-20261201-02.webp",
             "assets/products/1843/december-20261201-03.webp",
             "assets/products/1843/december-20261201-04.webp",
-            "assets/products/1843/december-20261201-05.webp",
-            "assets/products/1843/december-20261201-06.webp"
+            "assets/products/1843/december-20261201-05.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "article": "26227",
           "supplierName": "Кресло лаунж Космо/Cosmo",
@@ -584,12 +583,12 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=26227",
           "photoBankEnrichedAt": "2026-11-29",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "c8c60ff05e6b419d424279337703fb1eff04c4e5",
+            "view": "front-three-quarter",
             "wholeProduct": true
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "8fd75f144d520935dfeb"
+          "mediaRevision": "883e9df7c9782070b68b"
         },
         {
           "sourceId": 20021,
@@ -5783,10 +5782,9 @@
           "images": [
             "assets/products/645/00-main.webp",
             "assets/products/645/03.webp",
-            "assets/products/645/02.webp",
-            "assets/products/645/01.webp"
+            "assets/products/645/02.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 3,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
@@ -5797,7 +5795,12 @@
           "article": "24287",
           "supplierName": "Стул Кет Чаир/Cat Chair (мод.028)",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "d70c035a9529e654e5d0"
+          "mediaRevision": "7ffb899b16ba072be8a0",
+          "primaryImageAudit": {
+            "gitBlobSha": "a7c109b8437bf5ed9e19a7d38596a92d95349c0f",
+            "view": "front-three-quarter",
+            "wholeProduct": true
+          }
         },
         {
           "sourceId": 646,
@@ -5961,10 +5964,9 @@
           "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
             "assets/products/1823/oct-00-main.webp",
-            "assets/products/1823/oct-01.webp",
-            "assets/products/1823/oct-02.webp"
+            "assets/products/1823/oct-01.webp"
           ],
-          "localImageCount": 3,
+          "localImageCount": 2,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 12654,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=12654",
@@ -5972,7 +5974,12 @@
           "article": "12654",
           "supplierName": "Стул Кет Чаир/Cat Chair (мод.028)",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "b36c300420c5a959b818"
+          "mediaRevision": "d19e022dde3a3abc434b",
+          "primaryImageAudit": {
+            "gitBlobSha": "6ebc469d9c9050010e0ed112cad78c52f685134c",
+            "view": "front-three-quarter",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -6274,10 +6281,9 @@
             "assets/products/1241/02.webp",
             "assets/products/1241/supplier-21659-08b9f3510016.webp",
             "assets/products/1241/supplier-21659-059da3912cba.webp",
-            "assets/products/1241/supplier-21659-e4d99d9a1656.webp",
-            "assets/products/1241/supplier-21659-04b2bb7fa4dc.webp"
+            "assets/products/1241/supplier-21659-e4d99d9a1656.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "soft": {
@@ -6288,10 +6294,10 @@
           "article": "21659",
           "supplierName": "Кресло Ван/One",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "4db96eaa202b84f08869",
+          "mediaRevision": "1936e1bb998037915c99",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "90be77aca8a8ddb0bc0e3ca51c3eeb3feb6bfa95",
+            "view": "front-three-quarter",
             "wholeProduct": true
           }
         },
@@ -7686,10 +7692,9 @@
             "assets/products/1229/02.webp",
             "assets/products/1229/pb-photo-01.webp",
             "assets/products/1229/pb-photo-04.webp",
-            "assets/products/1229/supplier-25732-484298e57320.webp",
-            "assets/products/1229/supplier-25732-dcd182b9d58e.webp"
+            "assets/products/1229/supplier-25732-484298e57320.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 6,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 25732,
           "photoBankSource": "https://tetchair.ru/products/kreslo-fiesta-kozh-zam-belyy-36-01.html",
@@ -7698,10 +7703,10 @@
           "article": "25732",
           "supplierName": "Кресло Фиеста/Fiesta",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "4a46e01d19be9b593d5f",
+          "mediaRevision": "c3362ca05496472dce96",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "b33f332e73fa2aeb3bd830189a5e00ca8fbf4954",
+            "view": "front-three-quarter",
             "wholeProduct": true
           }
         },
@@ -8171,7 +8176,7 @@
     },
     "model-142": {
       "id": "model-142",
-      "name": "Стул обеденный Амура/Amura",
+      "name": "Стул обеденный Амура/Amura — поворотная опора",
       "category": "Кресла и стулья",
       "collection": "Modern РФ/Модерн РФ (обеденная группа)",
       "variantCount": 6,
@@ -9964,5 +9969,5 @@
       ]
     }
   },
-  "mediaRevision": "9964ab44f7a92300cf5b"
+  "mediaRevision": "5ea2c443fe2ede8ca64b"
 }

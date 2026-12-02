@@ -1034,12 +1034,9 @@
           "primaryImageSourceId": 1369,
           "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
           "images": [
-            "assets/products/1369/00-main.webp",
-            "assets/products/1369/02.webp",
-            "assets/products/1369/01.webp",
-            "assets/products/1369/03.webp"
+            "assets/products/1369/00-main.webp"
           ],
-          "localImageCount": 4,
+          "localImageCount": 1,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "axes": {
             "hard": {
@@ -1050,7 +1047,12 @@
           "article": "26064",
           "supplierName": "Кресло Джамби/Jambi с подушкой",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "d06fa2bcec6f7f15c9e8"
+          "mediaRevision": "bb348e416e56e46b6e1e",
+          "primaryImageAudit": {
+            "gitBlobSha": "a40e3d8a8810b59abe69d38f440a55971c2bbfd2",
+            "view": "front-three-quarter",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -1664,5 +1666,5 @@
       ]
     }
   },
-  "mediaRevision": "fe6d2ffcc1b9fd5c7ad1"
+  "mediaRevision": "35915e3a3196474c4b3c"
 }

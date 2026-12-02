@@ -6,6 +6,7 @@ No production writes. A nonzero exit from --gate blocks publication.
 """
 import argparse, hashlib, html, json, re
 from collections import Counter
+import catalog_policy as policy
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / 'audits/full-catalog-media-2026-12-02.json'
@@ -33,7 +34,7 @@ def inventory():
             locations[pid] = shard
             for v in detail['variants']:
                 parts.append(f"{v['sourceId']} {v.get('mediaRevision', '')} {v['primaryImage']}")
-        if data.get('mediaRevision') != revision(parts):
+        if data.get('mediaRevision') != revision(sorted(parts)):
             raise ValueError('Stale detail shard revision ' + shard)
     products = index['products']
     if (len(products) != len(locations)
@@ -46,6 +47,8 @@ def inventory():
         if product.get('detailMediaRevision') != shard['mediaRevision']:
             raise ValueError('Index/detail shard revision mismatch ' + product['id'])
         detail = shard['products'][product['id']]
+        if product.get('name') != detail['name'] or product['variantCount'] != len(product['variants']) or detail['variantCount'] != len(detail['variants']):
+            raise ValueError('Stale model name/count ' + product['id'])
         variants = {str(v['sourceId']): v for v in detail['variants']}
         if (len(variants) != len(detail['variants'])
                 or len(variants) != len(product['variants'])
@@ -57,17 +60,17 @@ def inventory():
                 raise ValueError('Duplicate source ID ' + sid)
             seen.add(sid)
             v = variants[sid]
-            for field in ('primaryImage', 'mediaRevision', 'article', 'specs'):
+            for field in ('primaryImage', 'mediaRevision', 'article', 'specs', 'supplierName', 'axes', 'wholesalePrice', 'retailPrice', 'availability', 'mediaReviewHold'):
                 if v.get(field) != variant.get(field):
                     raise ValueError('Index/detail mismatch ' + sid + ' ' + field)
             images = v.get('images', [])
-            if (not images or images[0] != v['primaryImage']
+            if (not v.get('mediaReviewHold') and (not images or images[0] != v['primaryImage'])
                     or len(images) != len(set(images)) or len(images) != v.get('localImageCount')):
                 raise ValueError('Invalid gallery order, count or repeated path ' + sid)
             folder = ROOT / 'assets/products' / sid
             files = sorted(p.relative_to(ROOT).as_posix() for p in folder.iterdir()
                            if p.is_file() and own(p.relative_to(ROOT).as_posix(), sid)) if folder.is_dir() else []
-            yield dict(reviewed=v.get('galleryVisuallyReviewed') is True, sourceId=sid,
+            yield dict(identity=policy.identity(product,v,variant.get('label')), reviewed=v.get('galleryVisuallyReviewed') is True, sourceId=sid,
                        productId=product['id'], name=product['name'], specs=variant.get('specs', ''),
                        article=variant.get('article'), primary=v['primaryImage'], images=images,
                        localFiles=files, foreign=[p for p in images if not own(p, sid)],
@@ -77,13 +80,45 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--html', type=Path)
     parser.add_argument('--gate', action='store_true')
+    parser.add_argument('--release', action='store_true', help='Also require resolution of every manual hold')
     args = parser.parse_args()
     rows = list(inventory())
     manifest = read(AUDIT)
     decisions = {r['sourceId']: r for r in manifest['rows']}
     if len(decisions) != len(manifest['rows']):
         raise ValueError('Duplicate audit ID')
+    rules = policy.load(policy.POLICY)
+    retired = set(rules['removedSourceIds'] + rules['retiredDuplicates'])
+    groups = {k:set(v) for k,v in rules['protectedGroups'].items()}
+    public = {r['sourceId'] for r in rows if r['sourceId'] not in rules['aliases'] and not r['variant'].get('mediaReviewHold')}
     failures = []
+    for group, expected in groups.items():
+        if {int(r['sourceId']) for r in rows if r['productId']==group} != expected:
+            failures.append((group,'protected group membership changed'))
+    if not {str(n) for n in rules['aliases'].values()} <= public:
+        failures.append(('aliases','unavailable canonical target'))
+    categories = read(ROOT/'data/category-assignments.json')['assignments']
+    if any(str(i) in categories for i in retired):
+        failures.append(('categories','retired variant'))
+    legacy = read(ROOT/'catalog.json')
+    active = {r['sourceId']:r for r in rows}
+    for model in legacy['products']:
+        for v in model['variants']:
+            sid = str(v['sourceId'])
+            if int(sid) in retired or model['id'] in rules['removedModels'] or str(v.get('article')) in rules['excludedArticles']:
+                failures.append((sid,'excluded legacy record'))
+            if any(not (ROOT/p).is_file() or not own(p,sid) for p in v.get('images',[])):
+                failures.append((sid,'broken legacy gallery'))
+            if v.get('mediaReviewHold') and (v.get('images') or v.get('primaryImage') or v.get('primaryImageVerified')):
+                failures.append((sid,'held legacy record exposes media'))
+            if sid in active and any(v.get(k)!=active[sid]['variant'].get(k) for k in policy.MEDIA):
+                failures.append((sid,'legacy media diverged'))
+    index = read(ROOT/'data/catalog-index.json')
+    if index['schemaVersion']!=4 or index['stats']['models']!=len(index['products']) or index['stats']['variants']!=len(rows):
+        failures.append(('index','stale schema or totals'))
+    for i in rules['removedSourceIds']:
+        if any((ROOT/'assets/products'/str(i)).glob('*')):
+            failures.append((str(i),'removed product assets remain'))
     counts = Counter()
     for r in rows:
         sid = r['sourceId']
@@ -96,6 +131,25 @@ def main():
             failures.append((sid, 'missing/stale review'))
         if any(record.get(k) != r[k] for k in ('article', 'specs', 'name')):
             failures.append((sid, 'variant identity changed'))
+        if int(sid) in retired or r['productId'] in rules['removedModels'] or any(str(v.get(k)) in rules['excludedArticles'] for k in ('article','photoBankCode')):
+            failures.append((sid,'excluded item'))
+        if record.get('identitySha256') != r['identity']:
+            failures.append((sid,'identity or variant label changed; fresh visual approval required'))
+        if record.get('manualReview') or v.get('mediaReviewHold'):
+            if not (record.get('manualReview',{}).get('reason') and v.get('mediaReviewHold') is True
+                    and not r['images'] and not r['primary'] and not r['reviewed']
+                    and not v.get('primaryImageVerified') and record.get('galleryReview')=='pending'
+                    and status=='manual-review' and record.get('galleryPaths')==[] and record.get('galleryBlobs')==[]
+                    and v.get('mediaRevision')==revision([])):
+                failures.append((sid,'manual hold leaked images or retained approval'))
+            if args.release:
+                failures.append((sid,'manual review required'))
+            continue
+        inspected = record.get('normalPositionReview')
+        needs_position = re.search(r'шкаф|комод|тумб|буфет|сервант|витрин|секрет[её]р|бюро|кухонный остров|стол письменный|сундук|раздвиж|раскладн',r['name']+' '+r['specs'],re.I)
+        needs_position = needs_position or bool(set(categories.get(sid,[])) & {'7','8','16'})
+        if (inspected or needs_position) and (not inspected or inspected.get('coverBlob')!=d.get('gitBlobSha') or inspected.get('result')!='complete-assembled-normal'):
+            failures.append((sid,'normal/closed position requires visual review'))
         hold = record.get('releaseHold')
         if hold:
             failures.append((sid, hold['status']))
@@ -108,6 +162,8 @@ def main():
             continue
         paths = r['images']
         blobs = [gitsha(ROOT / path) for path in paths]
+        if set(blobs).intersection(record.get('rejectedBlobs',[])):
+            failures.append((sid,'rejected image content returned'))
         if len(set(blobs)) != len(blobs):
             failures.append((sid, 'duplicate gallery content'))
         if revision([item for pair in zip(paths, blobs) for item in pair]) != v.get('mediaRevision'):
@@ -144,8 +200,9 @@ def main():
     if set(decisions) != {r['sourceId'] for r in rows}:
         failures.append(('catalog', 'coverage mismatch'))
     actual = dict(models=len({r['productId'] for r in rows}), variants=len(rows),
-                  currentGalleryReferences=refs, approvedCovers=counts['approved-cover'],
+                  visibleVariants=len(public), currentGalleryReferences=refs, approvedCovers=counts['approved-cover'],
                   completedGalleryReviews=sum(r.get('galleryReview') == 'approved' for r in decisions.values()))
+    actual['publicationReady'] = actual['approvedCovers']==len(rows) and actual['completedGalleryReviews']==len(rows) and not any(r.get('releaseHold') for r in decisions.values())
     if any(manifest.get(k) != value for k, value in actual.items()):
         failures.append(('catalog', 'stale audit totals'))
     print(json.dumps({'variants':len(rows),'galleryReferences':refs,'statuses':counts,'blockingIssues':len(failures)},ensure_ascii=False))
@@ -165,7 +222,7 @@ def main():
                 blocks.append('<section><h2>'+html.escape(r['sourceId']+' · '+r['name'])+'</h2><p>'+html.escape(str(r['article'])+' · '+r['specs'])+'</p><div>'+''.join(figures)+'</div></section>')
             (out/f'batch-{start//24+1:03}.html').write_text('<meta charset="utf-8"><style>body{font:15px system-ui;margin:20px}section{border-bottom:1px solid #999;padding:12px}section div{display:flex;flex-wrap:wrap;gap:12px}figure{margin:0;width:180px}img{width:180px;height:180px;object-fit:contain;background:#fff}figcaption{overflow-wrap:anywhere;font-size:12px}</style>'+''.join(blocks),encoding='utf-8')
         (out/'inventory.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
-    if args.gate and failures:
+    if (args.gate or args.release) and failures:
         for sid,reason in failures[:20]: print(sid,reason)
         raise SystemExit(1)
 if __name__=='__main__': main()

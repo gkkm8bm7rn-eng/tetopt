@@ -368,11 +368,9 @@
             "assets/products/1884/oct-01.webp",
             "assets/products/1884/oct-02.webp",
             "assets/products/1884/oct-03.webp",
-            "assets/products/1884/oct-04.webp",
-            "assets/products/1884/oct-05.webp",
-            "assets/products/1884/oct-06.webp"
+            "assets/products/1884/oct-04.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 14440,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=14440",
@@ -380,7 +378,12 @@
           "article": "14440",
           "supplierName": "Кресло Урбан/Urban",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "d515d4e7f51a613e9c87"
+          "mediaRevision": "dc90ce8ca249b7dd7e6a",
+          "primaryImageAudit": {
+            "gitBlobSha": "ca4c5f8f327f277a1c95d1acb17dcedc256b75e2",
+            "view": "front-three-quarter",
+            "wholeProduct": true
+          }
         }
       ]
     },
@@ -701,11 +704,9 @@
             "assets/products/1864/oct-01.webp",
             "assets/products/1864/oct-02.webp",
             "assets/products/1864/oct-03.webp",
-            "assets/products/1864/oct-04.webp",
-            "assets/products/1864/oct-05.webp",
-            "assets/products/1864/oct-06.webp"
+            "assets/products/1864/oct-05.webp"
           ],
-          "localImageCount": 7,
+          "localImageCount": 5,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "photoBankCode": 13912,
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=13912",
@@ -713,12 +714,12 @@
           "article": "13912",
           "supplierName": "Кресло Шарм/Charm",
           "primaryImageAudit": {
-            "view": "front-three-quarter",
             "gitBlobSha": "b301515d979060d7515238877c6c145c5a384597",
+            "view": "front-three-quarter",
             "wholeProduct": true
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "cd048a6bf6dd3077c013"
+          "mediaRevision": "1e591a645cab24a1fca4"
         }
       ]
     },
@@ -3324,5 +3325,5 @@
       ]
     }
   },
-  "mediaRevision": "f50be15fe828ffd62657"
+  "mediaRevision": "efe120432d30ae8d4866"
 }
