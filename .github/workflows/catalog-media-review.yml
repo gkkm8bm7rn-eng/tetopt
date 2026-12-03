@@ -21,7 +21,17 @@ jobs:
           if [ -n "$BASE" ] && ! [[ "$BASE" =~ ^0+$ ]]; then
             python3 scripts/check-review-history.py "$BASE"
           fi
+      - name: Protect complete catalog structure
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 scripts/check-catalog-transition.py --self-test
+          if [ -z "$BASE" ] || [[ "$BASE" =~ ^0+$ ]]; then
+            BASE=$(git rev-parse HEAD^)
+          fi
+          python3 scripts/check-catalog-transition.py "$BASE"
       - run: python3 scripts/audit-catalog-media.py --gate
+      - run: python3 scripts/check-update-cycle.py
       - run: node scripts/check-cache-lifecycle.cjs && node scripts/check-card-layout.cjs
       - if: github.event_name == 'pull_request'
         run: python3 scripts/audit-catalog-media.py --release
