@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261203-office-label-223fd6c4f1";
+const SHELL_VERSION="20261203-new-arrivals-b9fbabd95a";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261203-office-label-223fd6c4f1",
+    "url": "index.html?release=20261203-new-arrivals-b9fbabd95a",
     "key": "index.html",
-    "sha256": "ffec0b656ba375a0bd9ff0ce014207e7d238253b2efe62fd2d71b89660e7cdcb"
+    "sha256": "150d9c22b3917a8a612e634c2182d150a6cbee1d44c2c5386486ce8f618bed54"
   },
   {
-    "url": "storefront.css?v=20261203-office-label-223fd6c4f1",
+    "url": "storefront.css?v=20261203-new-arrivals-b9fbabd95a",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261203-office-label-223fd6c4f1",
+    "url": "media-policy.js?v=20261203-new-arrivals-b9fbabd95a",
     "sha256": "2011a7c048ea170fb4820f27695d238911097e90188fefa5d85b290d64bc3d65"
   },
   {
-    "url": "variants.js?v=20261203-office-label-223fd6c4f1",
+    "url": "variants.js?v=20261203-new-arrivals-b9fbabd95a",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261203-office-label-223fd6c4f1",
-    "sha256": "5f20da477c186bbbf85e48910aab544c77b41b2b8294f965bafc32fc3aee64cb"
+    "url": "app.js?v=20261203-new-arrivals-b9fbabd95a",
+    "sha256": "acbcb08ef7e89c1da266b29fdc7eea4563c50f280d6e2bc56b3f9f99de49f82c"
   },
   {
-    "url": "search-fallback.js?v=20261203-office-label-223fd6c4f1",
+    "url": "search-fallback.js?v=20261203-new-arrivals-b9fbabd95a",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261203-office-label-223fd6c4f1",
+    "url": "cart-feedback.js?v=20261203-new-arrivals-b9fbabd95a",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
