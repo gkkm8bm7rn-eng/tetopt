@@ -11,6 +11,14 @@ from catalog_articles import verify_bindings
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / 'audits/full-catalog-media-2026-12-02.json'
+# Owner-authorized 2026-12-03: publish ONLY these exact variants as hidden,
+# never approve their media. All hold-isolation and identity checks still apply.
+# Remove an entry after genuine visual approval; this is not a general bypass.
+APPROVED_HIDDEN_RELEASE = {
+    '1757': ('26162', '83842d563173193e7cb33f4bdf32d1ae254eef69d9926ccefd206db0b804a179'),
+    '1759': ('26159', '437dc5354179e3c19a4958b03c34843a5845cf55c96cf80abf7a9a06d90c01f7'),
+    '1760': ('26160', '6a184f4f5ce50f63d972d35f0027b309f04d99b49aebf9eced332c415d5833ea'),
+}
 def read(p): return json.loads(p.read_text(encoding='utf-8'))
 def gitsha(p):
     b = p.read_bytes()
@@ -81,7 +89,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--html', type=Path)
     parser.add_argument('--gate', action='store_true')
-    parser.add_argument('--release', action='store_true', help='Also require resolution of every manual hold')
+    parser.add_argument('--release', action='store_true', help='Require resolution of every manual hold except exact owner-authorized hidden variants')
     args = parser.parse_args()
     rows = list(inventory())
     manifest = read(AUDIT)
@@ -156,7 +164,12 @@ def main():
                     and v.get('mediaRevision')==revision([])):
                 failures.append((sid,'manual hold leaked images or retained approval'))
             if args.release:
-                failures.append((sid,'manual review required'))
+                approved_hidden = (APPROVED_HIDDEN_RELEASE.get(sid) == (str(r['article']), r['identity'])
+                                   and sid not in public and v.get('mediaReviewHold') is True)
+                if not approved_hidden:
+                    failures.append((sid,'manual review required'))
+                else:
+                    print(sid, 'owner-authorized hidden release exception; visual review still pending')
             continue
         inspected = record.get('normalPositionReview')
         needs_position = re.search(r'шкаф|комод|тумб|буфет|сервант|витрин|секрет[её]р|бюро|кухонный остров|стол письменный|сундук|раздвиж|раскладн',r['name']+' '+r['specs'],re.I)
