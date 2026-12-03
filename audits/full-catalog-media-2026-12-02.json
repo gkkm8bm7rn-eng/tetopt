@@ -6918,7 +6918,7 @@
       "sourceId": "1033",
       "productId": "model-226",
       "name": "Кресло Мелоди/Melody",
-      "article": null,
+      "article": "19026",
       "specs": "ткань/флок, серый, Cats/29",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/1033/01.webp",
@@ -6983,7 +6983,7 @@
         "sourceCatalogPath": "index.html",
         "sourceProductPage": "https://tetchair.ru/products/kreslo-melody-tkan-flok-seryy-cats-29.html"
       },
-      "identitySha256": "e2c73539ad71ec451d145f72ae31ade36b38afe70862fdf0f57d241c14f0ec9d",
+      "identitySha256": "df67a38867cae23503d102932ab9e3aa3062990e00018062e7430b77981a23f7",
       "rejectedBlobs": [
         "a033086b209958010371da353bde1accc249f4c9"
       ]
@@ -36396,7 +36396,7 @@
       "sourceId": "1112",
       "productId": "model-245",
       "name": "Кресло Зеро/Zero",
-      "article": null,
+      "article": "13499",
       "specs": "флок , оранжевый, 18",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1112/02.webp",
@@ -36455,7 +36455,7 @@
         "sourceCatalogPath": "index.html",
         "sourceProductPage": "https://tetchair.ru/products/kreslo-zero-flok-oranzhevyy-18.html"
       },
-      "identitySha256": "dbbb3b82ede4a21c852ad6f23a16430a6a36790ff743d140276b786b3c463c34",
+      "identitySha256": "43a79da12f2806f012f2e6b8463ad9ed032d6a284c0ba2613c4711add17438d1",
       "rejectedBlobs": [
         "8597c57ae0d886bad618fb23d4466db35d5bae87"
       ]
@@ -36464,7 +36464,7 @@
       "sourceId": "1114",
       "productId": "model-245",
       "name": "Кресло Зеро/Zero",
-      "article": null,
+      "article": "19180",
       "specs": "велюр vivaldi, лаванда, 18",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1114/02.webp",
@@ -36511,7 +36511,7 @@
         "assets/products/1114/pb-info-01.webp",
         "assets/products/1114/pb-info-02.webp"
       ],
-      "identitySha256": "04c2bcba3b6ce178958b1673c5524b02695dbb116207f8751d675611be0a1822"
+      "identitySha256": "97970c217a47363bf1a11d675fef3ce2cd8015581ebf1485e71464bb76730508"
     },
     {
       "sourceId": "1014",
@@ -37441,7 +37441,7 @@
       "sourceId": "1039",
       "productId": "model-228",
       "name": "Кресло Ореон Металбл/Oreon Metalbl",
-      "article": null,
+      "article": "25041",
       "specs": "велюр, бежевый, 7",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1039/00-main.webp",
@@ -37482,13 +37482,13 @@
         "assets/products/1039/pb-photo-02.webp",
         "assets/products/1039/pb-photo-03.webp"
       ],
-      "identitySha256": "efe97465f1537c3abf29c21ccbdde4af02d3a618000840078639264a49a255e4"
+      "identitySha256": "619ad919bca4118337a9f391eeff6833659a511876267fda4b83eaa960fe0939"
     },
     {
       "sourceId": "1040",
       "productId": "model-228",
       "name": "Кресло Ореон Металбл/Oreon Metalbl",
-      "article": null,
+      "article": "25043",
       "specs": "велюр, серый, 29",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1040/01.webp",
@@ -37555,7 +37555,7 @@
         "sourceCatalogPath": "index.html",
         "sourceProductPage": "https://tetchair.ru/products/kreslo-oreon-metalbl-velyur-seryy-29.html"
       },
-      "identitySha256": "55f7054ec4be7c69285e7cbaf8e40f37c454f74f11005b60ddf7546779974b50",
+      "identitySha256": "6f37d565851c7ac1efd2dd865ba017066d0573ce45728052b8e4cbd5af10b8e7",
       "rejectedBlobs": [
         "20992727fedabfddb2fa75438a041a096a7d4339"
       ]
@@ -38335,7 +38335,7 @@
       "sourceId": "1056",
       "productId": "model-235",
       "name": "Кресло Селфи/Selfi",
-      "article": null,
+      "article": "15299",
       "specs": "флок , олива, 23",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1056/03.webp",
@@ -38392,7 +38392,7 @@
         "assets/products/1056/pb-photo-03.webp",
         "assets/products/1056/pb-photo-04.webp"
       ],
-      "identitySha256": "22317ddd86a07df0b75f4b00f434f0f7848e12445a366f84b96896881d8415a0"
+      "identitySha256": "fc9322c855994d49d48fb6cddf6571796f69bce753cdc7be06cd1f0b03e6573d"
     },
     {
       "sourceId": "1057",
@@ -38445,7 +38445,7 @@
       "sourceId": "1058",
       "productId": "model-235",
       "name": "Кресло Селфи/Selfi",
-      "article": null,
+      "article": "15302",
       "specs": "флок , серый, 29",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1058/03.webp",
@@ -38486,7 +38486,7 @@
         "assets/products/1058/pb-photo-03.webp",
         "assets/products/1058/pb-photo-04.webp"
       ],
-      "identitySha256": "117cdcf7a810ac338b7b32daed3ad8666b1e19d7eb195658d832c8eb229fa08b"
+      "identitySha256": "c6bc6bb117fa1cc3ef44661d4cadca059556c13ee9aedad6af977b0d23d33b75"
     },
     {
       "sourceId": "101",
@@ -50817,7 +50817,7 @@
       "sourceId": "1219",
       "productId": "model-274",
       "name": "Кресло Азура/Azura",
-      "article": null,
+      "article": "21867",
       "specs": "флок , серый, 29",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1219/01.webp",
@@ -50858,7 +50858,7 @@
         "assets/products/1219/pb-photo-03.webp",
         "assets/products/1219/pb-photo-04.webp"
       ],
-      "identitySha256": "8fc63cbabdf02c2a5a5374a5d3def2b2258196c48c77f23617b13ac95d506097"
+      "identitySha256": "72658dbebb1ff94cbe83673adabbcdb61cbe59dd4ed58ebdffb939cf8f4909aa"
     },
     {
       "sourceId": "1137",

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "18b2cd3fa6be4ece3a24145173eed3f2396a4db8",
+  "checkedOn": "2026-12-03",
+  "method": "Supplier product pages or exact related-product listings, with documented product code/article equivalence (25041 and 15299), matching model and complete specs, unique source and article, corroborated by existing approved supplier media or historical supplier audit. Not a visual re-review; cached pages prove identity only, not current price/stock.",
+  "sources": {
+    "web": {
+      "file": "audits/supplier-article-evidence-2026-12-03.tsv",
+      "sha256": "350d0eb0ece0431be7c778c88dc9afa2bb04a1902b5cb543cbe15b5038ad4c62",
+      "sheet": "TSV",
+      "date": "2026-12-03",
+      "articleColumn": "B",
+      "nameColumn": "C",
+      "specsColumn": "D",
+      "observedTitleColumn": "E",
+      "observedFieldColumn": "F",
+      "sourceUrlColumn": "G"
+    }
+  },
+  "bindings": [
+    {
+      "sourceId": "1033",
+      "article": "19026",
+      "modelId": "model-226",
+      "shard": "details/002.json",
+      "oldIdentity": "e2c73539ad71ec451d145f72ae31ade36b38afe70862fdf0f57d241c14f0ec9d",
+      "newIdentity": "df67a38867cae23503d102932ab9e3aa3062990e00018062e7430b77981a23f7",
+      "source": "web",
+      "sourceRow": 2,
+      "normalizedNameSpecsSha256": "4b3183a6a8e8b6677c7fcaabdbc0a192ffdeec1b54953a765a8a3b864462f267",
+      "sourceHashPrefix": "4b3183a6a8e8b667",
+      "mediaRevision": "df3287b35738e567ed94"
+    },
+    {
+      "sourceId": "1039",
+      "article": "25041",
+      "modelId": "model-228",
+      "shard": "details/005.json",
+      "oldIdentity": "efe97465f1537c3abf29c21ccbdde4af02d3a618000840078639264a49a255e4",
+      "newIdentity": "619ad919bca4118337a9f391eeff6833659a511876267fda4b83eaa960fe0939",
+      "source": "web",
+      "sourceRow": 3,
+      "normalizedNameSpecsSha256": "38af755862d128f323b1cbebf58c584db08a13fb84243d9571f789795b6f3cf4",
+      "sourceHashPrefix": "38af755862d128f3",
+      "mediaRevision": "97f04075435bbea4d902"
+    },
+    {
+      "sourceId": "1040",
+      "article": "25043",
+      "modelId": "model-228",
+      "shard": "details/005.json",
+      "oldIdentity": "55f7054ec4be7c69285e7cbaf8e40f37c454f74f11005b60ddf7546779974b50",
+      "newIdentity": "6f37d565851c7ac1efd2dd865ba017066d0573ce45728052b8e4cbd5af10b8e7",
+      "source": "web",
+      "sourceRow": 4,
+      "normalizedNameSpecsSha256": "c7463b1f5e868fdf28bb449db2dd195414a60b879fbe91d149d5d5a104d31734",
+      "sourceHashPrefix": "c7463b1f5e868fdf",
+      "mediaRevision": "6b8efaf767b6976f914a"
+    },
+    {
+      "sourceId": "1056",
+      "article": "15299",
+      "modelId": "model-235",
+      "shard": "details/005.json",
+      "oldIdentity": "22317ddd86a07df0b75f4b00f434f0f7848e12445a366f84b96896881d8415a0",
+      "newIdentity": "fc9322c855994d49d48fb6cddf6571796f69bce753cdc7be06cd1f0b03e6573d",
+      "source": "web",
+      "sourceRow": 5,
+      "normalizedNameSpecsSha256": "f378672a42f19c115d1a4bf22c6f655573f127ce555a99071c0b08b8aecfc18d",
+      "sourceHashPrefix": "f378672a42f19c11",
+      "mediaRevision": "329df408046976a29b75"
+    },
+    {
+      "sourceId": "1058",
+      "article": "15302",
+      "modelId": "model-235",
+      "shard": "details/005.json",
+      "oldIdentity": "117cdcf7a810ac338b7b32daed3ad8666b1e19d7eb195658d832c8eb229fa08b",
+      "newIdentity": "c6bc6bb117fa1cc3ef44661d4cadca059556c13ee9aedad6af977b0d23d33b75",
+      "source": "web",
+      "sourceRow": 6,
+      "normalizedNameSpecsSha256": "b90ebb71afbc59602f3d4e8212b1cba9ca4395da484d38a702a4cae33c808d92",
+      "sourceHashPrefix": "b90ebb71afbc5960",
+      "mediaRevision": "57a5e883029a6eae7398"
+    },
+    {
+      "sourceId": "1112",
+      "article": "13499",
+      "modelId": "model-245",
+      "shard": "details/005.json",
+      "oldIdentity": "dbbb3b82ede4a21c852ad6f23a16430a6a36790ff743d140276b786b3c463c34",
+      "newIdentity": "43a79da12f2806f012f2e6b8463ad9ed032d6a284c0ba2613c4711add17438d1",
+      "source": "web",
+      "sourceRow": 7,
+      "normalizedNameSpecsSha256": "54cd4fae21f165989877561a786962ba953f5ee57359832ff799fa5180bc6650",
+      "sourceHashPrefix": "54cd4fae21f16598",
+      "mediaRevision": "d526076b7faf3dd64715"
+    },
+    {
+      "sourceId": "1114",
+      "article": "19180",
+      "modelId": "model-245",
+      "shard": "details/005.json",
+      "oldIdentity": "04c2bcba3b6ce178958b1673c5524b02695dbb116207f8751d675611be0a1822",
+      "newIdentity": "97970c217a47363bf1a11d675fef3ce2cd8015581ebf1485e71464bb76730508",
+      "source": "web",
+      "sourceRow": 8,
+      "normalizedNameSpecsSha256": "0e5945b1f8307c509576d9772f4fe14356a28442d35b668942291c0aca444f9c",
+      "sourceHashPrefix": "0e5945b1f8307c50",
+      "mediaRevision": "f7a0f048e3b21ce9ea24"
+    },
+    {
+      "sourceId": "1219",
+      "article": "21867",
+      "modelId": "model-274",
+      "shard": "details/008.json",
+      "oldIdentity": "8fc63cbabdf02c2a5a5374a5d3def2b2258196c48c77f23617b13ac95d506097",
+      "newIdentity": "72658dbebb1ff94cbe83673adabbcdb61cbe59dd4ed58ebdffb939cf8f4909aa",
+      "source": "web",
+      "sourceRow": 9,
+      "normalizedNameSpecsSha256": "13c5c0a6a23495a80fd57cb3f24766ec2e86fc5929cb86077fb406be290275a4",
+      "sourceHashPrefix": "13c5c0a6a23495a8",
+      "mediaRevision": "9a41f04e56326bdef5e4"
+    }
+  ]
+}

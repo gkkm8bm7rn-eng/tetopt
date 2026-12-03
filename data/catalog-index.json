@@ -2563,7 +2563,8 @@
           "retailPrice": 9450,
           "primaryImage": "assets/products/1033/supplier-19026-fda05151643c.webp",
           "label": "серый · Cats/29",
-          "mediaRevision": "df3287b35738e567ed94"
+          "mediaRevision": "df3287b35738e567ed94",
+          "article": "19026"
         },
         {
           "sourceId": 1036,
@@ -12425,7 +12426,8 @@
           "retailPrice": 7800,
           "primaryImage": "assets/products/1112/supplier-13499-3b58e5fee4e8.webp",
           "label": "оранжевый · 18",
-          "mediaRevision": "d526076b7faf3dd64715"
+          "mediaRevision": "d526076b7faf3dd64715",
+          "article": "13499"
         },
         {
           "sourceId": 1114,
@@ -12434,7 +12436,8 @@
           "retailPrice": 8260,
           "primaryImage": "assets/products/1114/pb-photo-01.webp",
           "label": "лаванда · 18",
-          "mediaRevision": "f7a0f048e3b21ce9ea24"
+          "mediaRevision": "f7a0f048e3b21ce9ea24",
+          "article": "19180"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -12742,7 +12745,8 @@
               "hex": "#cbbb9f"
             }
           },
-          "mediaRevision": "97f04075435bbea4d902"
+          "mediaRevision": "97f04075435bbea4d902",
+          "article": "25041"
         },
         {
           "sourceId": 1040,
@@ -12757,7 +12761,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "6b8efaf767b6976f914a"
+          "mediaRevision": "6b8efaf767b6976f914a",
+          "article": "25043"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -12986,7 +12991,8 @@
           "retailPrice": 10250,
           "primaryImage": "assets/products/1056/supplier-15299-4929df67533d.webp",
           "label": "олива · 23",
-          "mediaRevision": "329df408046976a29b75"
+          "mediaRevision": "329df408046976a29b75",
+          "article": "15299"
         },
         {
           "sourceId": 1057,
@@ -13018,7 +13024,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "57a5e883029a6eae7398"
+          "mediaRevision": "57a5e883029a6eae7398",
+          "article": "15302"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -17686,7 +17693,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "9a41f04e56326bdef5e4"
+          "mediaRevision": "9a41f04e56326bdef5e4",
+          "article": "21867"
         }
       ],
       "detailMediaRevision": "0ba8b63a7126f68c0ce4"
