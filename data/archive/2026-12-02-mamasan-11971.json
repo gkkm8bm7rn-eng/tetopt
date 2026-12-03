@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "status": "archived",
+  "archivedOn": "2026-12-02",
+  "reason": "По прямому запросу владельца: архивировать только исполнение 11971 (Mamasan, каркас пекан орех, ткань старт). Фотографии не утверждены, остаются в архиве для возможного восстановления после визуальной проверки.",
+  "originRepository": "gkkm8bm7rn-eng/tetopt",
+  "originCommit": "3d8b9bbdba29f5f035925f6c87f177baf75fb373",
+  "originIndexPath": "data/catalog-index.json",
+  "originDetailsPath": "data/details/008.json",
+  "modelId": "model-305",
+  "sourceIds": [
+    1930
+  ],
+  "articles": [
+    "11971"
+  ],
+  "originalIndexPosition": 297,
+  "originalVariantPosition": 23,
+  "indexProduct": {
+    "id": "model-305",
+    "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
+    "category": "Ротанг",
+    "collection": "РОТАНГ НАТУРАЛЬНЫЙ",
+    "variantCount": 1,
+    "detailShard": "details/008.json",
+    "variants": [
+      {
+        "sourceId": 1930,
+        "specs": "подушка 182х119см, 169х102х80см, пекан орех, ткань, старт",
+        "wholesalePrice": 23896,
+        "retailPrice": 32320,
+        "primaryImage": null,
+        "label": "ткань · старт",
+        "mediaRevision": "e3b0c44298fc1c149afb",
+        "mediaReviewHold": true
+      }
+    ],
+    "detailMediaRevision": "67cff8ba89ae7853e50e"
+  },
+  "detailProduct": {
+    "id": "model-305",
+    "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
+    "category": "Ротанг",
+    "collection": "РОТАНГ НАТУРАЛЬНЫЙ",
+    "variantCount": 1,
+    "variants": [
+      {
+        "sourceId": 1930,
+        "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
+        "category": "Ротанг",
+        "collection": "РОТАНГ НАТУРАЛЬНЫЙ",
+        "specs": "подушка 182х119см, 169х102х80см, пекан орех, ткань, старт",
+        "wholesalePrice": 23896,
+        "retailPrice": 32320,
+        "primaryImage": null,
+        "primaryImageVerified": false,
+        "primaryImageSourceId": 1930,
+        "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
+        "images": [],
+        "localImageCount": 0,
+        "primaryImageStatus": "manual-review",
+        "photoBankCode": 11971,
+        "photoBankSource": "https://price.tetchair.ru/download_photo/?id=11971",
+        "photoBankEnrichedAt": "2026-10-08",
+        "galleryVisuallyReviewed": false,
+        "mediaRevision": "e3b0c44298fc1c149afb",
+        "mediaReviewHold": true
+      }
+    ]
+  },
+  "categoryAssignments": {
+    "1930": [
+      "10"
+    ]
+  },
+  "photoPaths": [
+    "assets/products/1930/oct-00-main.webp",
+    "assets/products/1930/oct-01.webp",
+    "assets/products/1930/oct-02.webp",
+    "assets/products/1930/oct-03.webp",
+    "assets/products/1930/oct-04.webp",
+    "assets/products/1930/oct-05.webp",
+    "assets/products/1930/oct-06.webp"
+  ],
+  "photoBlobs": [
+    {
+      "path": "assets/products/1930/oct-00-main.webp",
+      "gitBlobSha": "ce2b91bf48288b49bc49611945eac0e91b84d0cc"
+    },
+    {
+      "path": "assets/products/1930/oct-01.webp",
+      "gitBlobSha": "bf89bb5d31a9a4ce6e42cd977241a722cfd21c06"
+    },
+    {
+      "path": "assets/products/1930/oct-02.webp",
+      "gitBlobSha": "e7f88604e437b2ce1a98763475519abe24e6b63d"
+    },
+    {
+      "path": "assets/products/1930/oct-03.webp",
+      "gitBlobSha": "5006b4e3de606a325a454521552b15686d5ccd37"
+    },
+    {
+      "path": "assets/products/1930/oct-04.webp",
+      "gitBlobSha": "476c55e93089171343115ff05299a4be6c5805a7"
+    },
+    {
+      "path": "assets/products/1930/oct-05.webp",
+      "gitBlobSha": "152385c5075f0e69138110e2f403e852adefb517"
+    },
+    {
+      "path": "assets/products/1930/oct-06.webp",
+      "gitBlobSha": "b2497acc26d27a997bf6ce62224e069b997e99f4"
+    }
+  ],
+  "photoStorage": "Исходные файлы оставлены на прежних путях; активная галерея пуста.",
+  "mediaReview": {
+    "sourceId": "1930",
+    "productId": "model-305",
+    "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
+    "article": null,
+    "specs": "подушка 182х119см, 169х102х80см, пекан орех, ткань, старт",
+    "shard": "details/008.json",
+    "previousPrimary": "assets/products/1930/oct-00-main.webp",
+    "existingImages": [
+      "assets/products/1930/oct-00-main.webp",
+      "assets/products/1930/oct-01.webp",
+      "assets/products/1930/oct-02.webp",
+      "assets/products/1930/oct-03.webp",
+      "assets/products/1930/oct-04.webp",
+      "assets/products/1930/oct-05.webp",
+      "assets/products/1930/oct-06.webp"
+    ],
+    "decision": {
+      "status": "manual-review"
+    },
+    "galleryReview": "pending",
+    "localReview": "inspected-gallery-and-folder",
+    "galleryBlobs": [],
+    "galleryPaths": [],
+    "manualReview": {
+      "reason": "В архиве пекан 11971 показан тот же коньячный каркас, что у 5774.",
+      "supplierArchive": "https://price.tetchair.ru/download_photo/?id=11971"
+    },
+    "rejectedBlobs": [
+      "152385c5075f0e69138110e2f403e852adefb517",
+      "476c55e93089171343115ff05299a4be6c5805a7",
+      "5006b4e3de606a325a454521552b15686d5ccd37",
+      "b2497acc26d27a997bf6ce62224e069b997e99f4",
+      "bf89bb5d31a9a4ce6e42cd977241a722cfd21c06",
+      "ce2b91bf48288b49bc49611945eac0e91b84d0cc",
+      "e7f88604e437b2ce1a98763475519abe24e6b63d"
+    ],
+    "identitySha256": "94aea5d0f945bf3e8fdd4043deb6e5ba39b9400ed02193672bcb0044d691031f"
+  }
+}

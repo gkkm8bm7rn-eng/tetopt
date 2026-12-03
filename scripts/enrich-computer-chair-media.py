@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import argparse, io, json, re, time, unicodedata, zipfile
+import argparse, json, re, time, unicodedata
 from pathlib import Path
 from urllib.parse import urljoin
 from difflib import SequenceMatcher
@@ -10,7 +10,6 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 DETAIL_DIR=ROOT/'data'/'details'
 AUDIT_PATH=ROOT/'data'/'computer-chair-photo-audit.json'
-ASSET_ROOT=ROOT/'assets'/'products'
 HEADERS={'User-Agent':'Mozilla/5.0 (compatible; FORMA-HOME-media-audit/1.0; +https://gkkm8bm7rn-eng.github.io/tetopt/)'}
 COLLECTION_URLS=[
     'https://tetchair.ru/kollekcii/kresla-tetchair/',
@@ -191,153 +190,6 @@ def audit():
     AUDIT_PATH.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8'); print(json.dumps(summary,ensure_ascii=False))
 
 
-def download_zip(session,code,mode='photo'):
-    suffix='' if mode=='photo' else '&only_info=1'
-    url=f'https://price.tetchair.ru/download_photo/?id={code}{suffix}'
-    for attempt in range(3):
-        try:
-            r=session.get(url,headers=HEADERS,timeout=75)
-            r.raise_for_status()
-            return zipfile.ZipFile(io.BytesIO(r.content)),url
-        except Exception:
-            if attempt==2: raise
-            time.sleep(1.5*(attempt+1))
-
-
-def image_members(archive,info=False):
-    members=[item for item in archive.infolist() if not item.is_dir() and Path(item.filename).suffix.lower() in IMAGE_EXTENSIONS]
-    def key(item):
-        name=norm(Path(item.filename).stem)
-        if info:
-            preferred=0 if re.search(r'размер|габарит|схем|инфограф',name) else 1
-            num=int(re.search(r'(\d+)',name).group(1)) if re.search(r'(\d+)',name) else 999
-            return preferred,num,name
-        main=0 if re.search(r'основн|main|front|фасад',name) else 1
-        num=int(re.search(r'(\d+)',name).group(1)) if re.search(r'(\d+)',name) else 0
-        return main,num,name
-    return sorted(members,key=key)
-
-
-def open_image(data):
-    from PIL import Image,ImageOps
-    img=Image.open(io.BytesIO(data)); img=ImageOps.exif_transpose(img); img.load()
-    return img
-
-
-def dhash(img,size=8):
-    from PIL import Image
-    gray=img.convert('L').resize((size+1,size),Image.Resampling.LANCZOS)
-    px=list(gray.getdata()); value=0
-    for y in range(size):
-        row=y*(size+1)
-        for x in range(size): value=(value<<1)|(1 if px[row+x]>px[row+x+1] else 0)
-    return value
-
-
-def hamming(a,b): return (a^b).bit_count()
-
-
-def existing_hashes(paths):
-    hashes=[]
-    from PIL import Image
-    for rel in paths:
-        path=ROOT/rel
-        if not path.exists(): continue
-        try:
-            with Image.open(path) as img: hashes.append(dhash(img))
-        except Exception: pass
-    return hashes
-
-
-def save_webp(img,path,info=False):
-    from PIL import Image
-    limit=1800 if info else 1500
-    img=img.copy(); img.thumbnail((limit,limit),Image.Resampling.LANCZOS)
-    if img.mode not in {'RGB','RGBA'}: img=img.convert('RGBA' if 'A' in img.getbands() else 'RGB')
-    path.parent.mkdir(parents=True,exist_ok=True)
-    img.save(path,'WEBP',quality=88 if info else 83,method=6)
-
-
-def next_media_path(folder,kind,index):
-    while True:
-        path=folder/f'pb-{kind}-{index:02d}.webp'
-        if not path.exists(): return path,index
-        index+=1
-
-
-def get_variant(shard_data,product_id,source_id):
-    product=shard_data.get('products',{}).get(product_id)
-    if not product: return None
-    return next((v for v in product.get('variants',[]) if str(v.get('sourceId'))==str(source_id)),None)
-
-
-def enrich_one(session,row,shards):
-    match=row.get('match') or {}; code=str(match.get('code') or '')
-    if not code: return {'sourceId':row['sourceId'],'status':'error','error':'supplier code missing'}
-    shard_name=row['shard']; shard=shards.setdefault(shard_name,json.loads((DETAIL_DIR/shard_name).read_text(encoding='utf-8')))
-    variant=get_variant(shard,row['productId'],row['sourceId'])
-    if not variant: return {'sourceId':row['sourceId'],'status':'error','error':'variant missing in shard'}
-    source_id=str(row['sourceId']); folder=ASSET_ROOT/source_id; folder.mkdir(parents=True,exist_ok=True)
-    images=list(dict.fromkeys(variant.get('images') or ([variant.get('primaryImage')] if variant.get('primaryImage') else [])))
-    # Never mix another variant's folder into a computer-chair gallery.
-    own=[p for p in images if re.search(rf'(?:^|/)assets/products/{re.escape(source_id)}/',p)]
-    if own: images=own
-    hashes=existing_hashes(images)
-    added=[]; photo_added=0; info_added=0
-    try:
-        photo_zip,photo_url=download_zip(session,code,'photo')
-        photo_index=1
-        for member in image_members(photo_zip,False):
-            if len(images)>=PHOTO_TARGET: break
-            try: img=open_image(photo_zip.read(member))
-            except Exception: continue
-            fingerprint=dhash(img)
-            if any(hamming(fingerprint,h)<=4 for h in hashes): continue
-            out_path,photo_index=next_media_path(folder,'photo',photo_index); photo_index+=1
-            save_webp(img,out_path,False); rel=out_path.relative_to(ROOT).as_posix(); images.append(rel); added.append(rel); hashes.append(fingerprint); photo_added+=1
-    except Exception as exc:
-        return {'sourceId':source_id,'status':'error','error':f'photo download: {exc}'}
-    info_url=None
-    if len(images)<GALLERY_MAX:
-        try:
-            info_zip,info_url=download_zip(session,code,'info'); info_index=1
-            for member in image_members(info_zip,True):
-                if len(images)>=GALLERY_MAX or info_added>=INFO_MAX: break
-                try: img=open_image(info_zip.read(member))
-                except Exception: continue
-                fingerprint=dhash(img)
-                if any(hamming(fingerprint,h)<=4 for h in hashes): continue
-                out_path,info_index=next_media_path(folder,'info',info_index); info_index+=1
-                save_webp(img,out_path,True); rel=out_path.relative_to(ROOT).as_posix(); images.append(rel); added.append(rel); hashes.append(fingerprint); info_added+=1
-        except Exception:
-            pass
-    variant['images']=images[:GALLERY_MAX]; variant['localImageCount']=len(variant['images'])
-    variant['photoBankCode']=int(code) if code.isdigit() else code
-    variant['photoBankSource']=match.get('url') or photo_url
-    variant['photoBankEnrichedAt']=time.strftime('%Y-%m-%d',time.gmtime())
-    variant['photoBankImageCount']=len([p for p in variant['images'] if f'assets/products/{source_id}/pb-' in p])
-    return {'sourceId':source_id,'productId':row['productId'],'name':row['name'],'supplierCode':code,'status':'updated' if added else 'unchanged','before':row.get('existingImageCount',0),'after':len(variant['images']),'photoAdded':photo_added,'infoAdded':info_added,'files':added,'photoUrl':photo_url,'infoUrl':info_url}
-
-
-def apply_batch(batch_index,batch_size):
-    if not AUDIT_PATH.exists(): raise SystemExit('Audit file is missing; run audit first.')
-    audit_data=json.loads(AUDIT_PATH.read_text(encoding='utf-8'))
-    eligible=[row for row in audit_data.get('variants',[]) if row.get('status')=='matched' and row.get('match',{}).get('code')]
-    eligible.sort(key=lambda r:(r['shard'],int(r['sourceId']) if str(r['sourceId']).isdigit() else str(r['sourceId'])))
-    start=batch_index*batch_size; batch=eligible[start:start+batch_size]
-    if not batch:
-        print(json.dumps({'batchIndex':batch_index,'batchSize':batch_size,'eligible':len(eligible),'processed':0,'done':True},ensure_ascii=False)); return
-    session=requests.Session(); shards={}; results=[]
-    for position,row in enumerate(batch,1):
-        result=enrich_one(session,row,shards); results.append(result); print(json.dumps({'position':position,'of':len(batch),**result},ensure_ascii=False),flush=True)
-    for name,data in shards.items(): (DETAIL_DIR/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-    audit_data.setdefault('applyRuns',[]).append({'at':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'batchIndex':batch_index,'batchSize':batch_size,'start':start,'end':start+len(batch),'results':results})
-    audit_data['applySummary']={'eligible':len(eligible),'lastBatch':batch_index,'updatedThisBatch':sum(r['status']=='updated' for r in results),'unchangedThisBatch':sum(r['status']=='unchanged' for r in results),'errorsThisBatch':sum(r['status']=='error' for r in results)}
-    AUDIT_PATH.write_text(json.dumps(audit_data,ensure_ascii=False,indent=2),encoding='utf-8')
-    if any(r['status']=='error' for r in results): raise SystemExit('One or more supplier downloads failed; batch data and errors were recorded.')
-    print(json.dumps({'batchIndex':batch_index,'batchSize':batch_size,'eligible':len(eligible),'processed':len(batch),'updated':sum(r['status']=='updated' for r in results),'addedFiles':sum(len(r.get('files',[])) for r in results)},ensure_ascii=False))
-
-
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--audit',action='store_true',help='Refresh supplier matching audit')
@@ -345,8 +197,9 @@ def main():
     parser.add_argument('--batch-index',type=int,default=0)
     parser.add_argument('--batch-size',type=int,default=12)
     args=parser.parse_args()
-    if args.apply: apply_batch(args.batch_index,args.batch_size)
-    else: audit()
+    if args.apply:
+        parser.error('Reviewed galleries require scripts/review-gallery.py')
+    audit()
 
 
 if __name__=='__main__': main()

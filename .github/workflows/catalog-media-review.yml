@@ -1,0 +1,27 @@
+name: Catalog media review
+on:
+  push:
+    branches: ['audit/**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check approval history
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE" ] && ! [[ "$BASE" =~ ^0+$ ]]; then
+            python3 scripts/check-review-history.py "$BASE"
+          fi
+      - run: python3 scripts/audit-catalog-media.py --gate
+      - run: node scripts/check-cache-lifecycle.cjs && node scripts/check-card-layout.cjs
+      - if: github.event_name == 'pull_request'
+        run: python3 scripts/audit-catalog-media.py --release
