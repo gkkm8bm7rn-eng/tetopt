@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="20261202-archive-11971-3dfd945cbe";
+const SHELL_VERSION="20261203-office-label-223fd6c4f1";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261202-archive-11971-3dfd945cbe",
+    "url": "index.html?release=20261203-office-label-223fd6c4f1",
     "key": "index.html",
-    "sha256": "887137bb4da3292f5a7cb8e96d46edd42a450e48735e07a33dd5fb0639b4744f"
+    "sha256": "ffec0b656ba375a0bd9ff0ce014207e7d238253b2efe62fd2d71b89660e7cdcb"
   },
   {
-    "url": "storefront.css?v=20261202-archive-11971-3dfd945cbe",
+    "url": "storefront.css?v=20261203-office-label-223fd6c4f1",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=20261202-archive-11971-3dfd945cbe",
+    "url": "media-policy.js?v=20261203-office-label-223fd6c4f1",
     "sha256": "2011a7c048ea170fb4820f27695d238911097e90188fefa5d85b290d64bc3d65"
   },
   {
-    "url": "variants.js?v=20261202-archive-11971-3dfd945cbe",
+    "url": "variants.js?v=20261203-office-label-223fd6c4f1",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=20261202-archive-11971-3dfd945cbe",
-    "sha256": "93f365d478197a4d01ff20701b2e812ce3d001c5743545004db33d3e0b29705e"
+    "url": "app.js?v=20261203-office-label-223fd6c4f1",
+    "sha256": "5f20da477c186bbbf85e48910aab544c77b41b2b8294f965bafc32fc3aee64cb"
   },
   {
-    "url": "search-fallback.js?v=20261202-archive-11971-3dfd945cbe",
+    "url": "search-fallback.js?v=20261203-office-label-223fd6c4f1",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261202-archive-11971-3dfd945cbe",
+    "url": "cart-feedback.js?v=20261203-office-label-223fd6c4f1",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];

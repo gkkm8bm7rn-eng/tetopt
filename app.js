@@ -30,10 +30,10 @@ const CATEGORY_TREE=[
   {id:'interior',label:'Интерьерная мебель',icon:'⌂',codes:['1','2','14','15','16','7','8','5','3','6','11','4','13'],children:[['1','Стулья'],['2','Барные и полубарные стулья'],['14','Обеденные столы'],['15','Журнальные и кофейные столы'],['16','Письменные столы'],['7','Комоды и тумбы'],['8','Шкафы и стеллажи'],['5','Диваны'],['3','Кресла'],['6','Модульная мягкая мебель'],['11','Кровати'],['4','Пуфы, банкетки и табуреты'],['13','Декор и аксессуары']]},
   {id:'outdoor',label:'Садовая мебель',icon:'♧',codes:['9','10'],children:[['9','Мебель из металла'],['10','Мебель из ротанга']]},
   {id:'horeca',label:'Мебель для HoReCa',icon:'▦',codes:['18'],children:[]},
-  {id:'office',label:'Офисные кресла',icon:'◒',codes:['12'],children:[]}
+  {id:'office',label:'Офисные и компьютерные кресла',icon:'◒',codes:['12'],children:[]}
 ];
-const MOBILE_CATEGORY_LABELS={all:'Все',interior:'Интерьер',outdoor:'Сад',horeca:'HoReCa',office:'Офисные кресла'};
-const MOBILE_ALL_LABELS={interior:'Вся интерьерная мебель',outdoor:'Вся садовая мебель',horeca:'Вся мебель для HoReCa',office:'Все офисные кресла'};
+const MOBILE_CATEGORY_LABELS={all:'Все',interior:'Интерьер',outdoor:'Сад',horeca:'HoReCa',office:'Офисные и компьютерные кресла'};
+const MOBILE_ALL_LABELS={interior:'Вся интерьерная мебель',outdoor:'Вся садовая мебель',horeca:'Вся мебель для HoReCa',office:'Все офисные и компьютерные кресла'};
 let expandedMobileCategory=null;
 const CATEGORY_BY_CODE=new Map(CATEGORY_TREE.flatMap(main=>main.codes.map(code=>[code,{main,label:main.children.find(child=>child[0]===code)?.[1]||main.label}])));
 const categoryCodes=product=>(product.categoryCodes||[]).map(String);
@@ -71,7 +71,7 @@ function isRattanFurniture(product){const text=outdoorCatalogText(product);retur
 function isForgedOutdoorFurniture(product){const text=outdoorCatalogText(product);return/(?:^|[^а-яё])ковк[а-яё]*(?:$|[^а-яё])/iu.test(text)}
 function enrichCatalogProduct(product){
   const computerChair=isComputerChair(product),bedroom=product.category==='Спальня',rattan=isRattanFurniture(product),outdoor=isForgedOutdoorFurniture(product),construction=constructionDescriptor(product);
-  const searchTerms=[computerChair?'компьютерное кресло компьютерные кресла офисное кресло офисные кресла':'',rattan?RATTAN_TERMS:'',outdoor?OUTDOOR_FURNITURE_TERMS:''].filter(Boolean).join(' ');
+  const searchTerms=[computerChair?'компьютерное кресло компьютерные кресла офисное кресло офисные кресла офисные и компьютерные кресла':'',rattan?RATTAN_TERMS:'',outdoor?OUTDOOR_FURNITURE_TERMS:''].filter(Boolean).join(' ');
   const assignedCodes=[...new Set((product.variants||[]).flatMap(variant=>state.categoryAssignments[String(variant.sourceId)]||[]))];
   const codes=categoryCodes(product).length?categoryCodes(product):assignedCodes.length?assignedCodes:computerChair?['12']:bedroom?['11']:rattan?['10']:outdoor?['9']:['13'];
   return {...product,categoryCodes:codes,category:categoryLabel(codes[0])||product.category,constructionKey:construction.key,kindLabel:categoryLabel(codes[0]),searchTerms};
