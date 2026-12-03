@@ -2158,7 +2158,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=19377",
           "photoBankEnrichedAt": "2026-10-08",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "0a65ff246b19a2eacb44"
+          "mediaRevision": "0a65ff246b19a2eacb44",
+          "article": "19377"
         },
         {
           "sourceId": 20027,
@@ -2293,7 +2294,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "f336df9d7c16d7b6f590"
+          "mediaRevision": "f336df9d7c16d7b6f590",
+          "article": "19029"
         },
         {
           "sourceId": 1027,
@@ -4359,7 +4361,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=21206",
           "photoBankEnrichedAt": "2026-10-08",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "26d920aed8eec1cf3ba9"
+          "mediaRevision": "26d920aed8eec1cf3ba9",
+          "article": "21206"
         },
         {
           "sourceId": 1805,
@@ -4384,7 +4387,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=21215",
           "photoBankEnrichedAt": "2026-10-08",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "60d6158f29f8a84ad25e"
+          "mediaRevision": "60d6158f29f8a84ad25e",
+          "article": "21215"
         }
       ]
     },
@@ -7278,7 +7282,8 @@
           "photoBankEnrichedAt": "2026-08-20",
           "photoBankImageCount": 4,
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "1c247f461f768bb88f48"
+          "mediaRevision": "1c247f461f768bb88f48",
+          "article": "19518"
         },
         {
           "sourceId": 1088,
@@ -8040,7 +8045,8 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "65e7af110d308a45807e"
+          "mediaRevision": "65e7af110d308a45807e",
+          "article": "14328"
         },
         {
           "sourceId": 469,

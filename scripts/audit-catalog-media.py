@@ -7,6 +7,7 @@ No production writes. A nonzero exit from --gate blocks publication.
 import argparse, hashlib, html, json, re
 from collections import Counter
 import catalog_policy as policy
+from catalog_articles import verify_bindings
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / 'audits/full-catalog-media-2026-12-02.json'
@@ -91,7 +92,7 @@ def main():
     retired = set(rules['removedSourceIds'] + rules['retiredDuplicates'])
     groups = {k:set(v) for k,v in rules['protectedGroups'].items()}
     public = {r['sourceId'] for r in rows if r['sourceId'] not in rules['aliases'] and not r['variant'].get('mediaReviewHold')}
-    failures = []
+    failures = verify_bindings(rows, rules)
     for group, expected in groups.items():
         if {int(r['sourceId']) for r in rows if r['productId']==group} != expected:
             failures.append((group,'protected group membership changed'))

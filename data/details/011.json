@@ -1354,7 +1354,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "5d124188e9c4ac8192fb"
+          "mediaRevision": "5d124188e9c4ac8192fb",
+          "article": "20296"
         },
         {
           "sourceId": 1547,
@@ -1377,7 +1378,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "557c004cc4d632b898df"
+          "mediaRevision": "557c004cc4d632b898df",
+          "article": "20297"
         }
       ]
     },
@@ -1557,7 +1559,8 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "7a27faa9549312f40f74"
+          "mediaRevision": "7a27faa9549312f40f74",
+          "article": "12771"
         }
       ]
     },
@@ -1628,7 +1631,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "eab1339bb9601e63a5de"
+          "mediaRevision": "eab1339bb9601e63a5de",
+          "article": "11968"
         }
       ]
     },

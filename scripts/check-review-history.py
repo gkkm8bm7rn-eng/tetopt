@@ -3,6 +3,7 @@
 import argparse
 import subprocess
 from catalog_policy import ROOT, POLICY, AUDIT, load, revision
+from catalog_articles import read_bindings, article_only_change
 import json
 
 
@@ -20,6 +21,7 @@ def verify(base):
     after = {r['sourceId']:r for r in load(AUDIT)['rows']}
     if set(before)-set(after)-retired:
         raise ValueError('Previously reviewed records removed without a retirement decision')
+    bindings = read_bindings()
     for sid,r in after.items():
         prev=before.get(sid,{})
         changed=any(prev.get(k)!=r.get(k) for k in ('decision','galleryReview','galleryPaths','galleryBlobs','productId','article','specs','name'))
@@ -28,6 +30,8 @@ def verify(base):
         if not changed:
             if set(prev.get('rejectedBlobs',[]))-set(r.get('rejectedBlobs',[])):
                 raise ValueError('Rejected hashes disappeared: '+sid)
+            continue
+        if article_only_change(prev,r,bindings.get(sid)):
             continue
         if r.get('manualReview',{}).get('reason') and not r['galleryPaths']:
             continue

@@ -2045,7 +2045,7 @@
       "sourceId": "1900",
       "productId": "model-574",
       "name": "Кресло Сакура/Sakura",
-      "article": null,
+      "article": "24858",
       "specs": "сетка, серый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1900/oct-00-main.webp",
@@ -2086,13 +2086,13 @@
         "assets/products/1900/oct-05.webp",
         "assets/products/1900/oct-06.webp"
       ],
-      "identitySha256": "eb7a6ab91e4161dd6102eb3912faeb16c5ada42d492ee07434cd3c78fe72e6d7"
+      "identitySha256": "7182ea8505267f282663120a4a32d3a1560a0f08ac4c6632824872403352d0c1"
     },
     {
       "sourceId": "1901",
       "productId": "model-574",
       "name": "Кресло Сакура/Sakura",
-      "article": null,
+      "article": "24859",
       "specs": "сетка, черный",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1901/oct-00-main.webp",
@@ -2133,7 +2133,7 @@
         "assets/products/1901/oct-05.webp",
         "assets/products/1901/oct-06.webp"
       ],
-      "identitySha256": "abd507958026e85efd0c9fe5f2b8256451be0c1cb45a0dc0aaa6595286d1ca1a"
+      "identitySha256": "c24490b391c724795cd6a72e30201e3ab6ae96db2ce977a7b82d351bc2697035"
     },
     {
       "sourceId": "1304",
@@ -3404,7 +3404,7 @@
       "sourceId": "1821",
       "productId": "model-563",
       "name": "Стул обеденный Каса/Casa",
-      "article": null,
+      "article": "26190",
       "specs": "велюр/букле, светло-серый, HYP 07",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1821/oct-00-main.webp",
@@ -3433,7 +3433,7 @@
         "assets/products/1821/oct-01.webp",
         "assets/products/1821/oct-02.webp"
       ],
-      "identitySha256": "aa336807ede6fcd423ea1f8e1a58422c90f8b05d1302c36a9d9e0af91773e6d5"
+      "identitySha256": "eabdc673cb018981b58afbb748a2284d4c55464c83b559da6a6962080363348a"
     },
     {
       "sourceId": "845",
@@ -5834,7 +5834,7 @@
       "sourceId": "276",
       "productId": "model-108",
       "name": "Стул обеденный Хадсон/Hudson",
-      "article": null,
+      "article": "25522",
       "specs": "дерево гевея/МДФ, темный орех, ткань кор.-зол. 1505-9, 44х42х89см",
       "shard": "details/001.json",
       "previousPrimary": "assets/products/276/03.webp",
@@ -5863,7 +5863,7 @@
         "assets/products/276/01.webp",
         "assets/products/276/02.webp"
       ],
-      "identitySha256": "97c42a5714a7c1c82dc5468f6cf8a79e88cfec3e8807905c626fc86d2fa2749b"
+      "identitySha256": "10417e40e73a6b84682f862f78e2be11ff435fa348751ff97e04e1fff7f8ceae"
     },
     {
       "sourceId": "277",
@@ -6992,7 +6992,7 @@
       "sourceId": "1036",
       "productId": "model-226",
       "name": "Кресло Мелоди/Melody",
-      "article": null,
+      "article": "19029",
       "specs": "ткань/флок, серый, Botanica 08 cherry/29 ",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/1036/01.webp",
@@ -7033,7 +7033,7 @@
         "assets/products/1036/pb-photo-03.webp",
         "assets/products/1036/pb-photo-04.webp"
       ],
-      "identitySha256": "9b5ba1db813887e29d98abb31da36d2009e380cfebd4dde7e72a44d84a52a61a"
+      "identitySha256": "118c98a44aa5d8ce1d6400b510f288e0aa661ac75fd3cb6e3f09aaf9401cb6f1"
     },
     {
       "sourceId": "1027",
@@ -7513,7 +7513,7 @@
       "sourceId": "1809",
       "productId": "model-562",
       "name": "Стул Чилли Х/Chilly X (мод. 7096-1)",
-      "article": null,
+      "article": "17252",
       "specs": "ткань/металл, 45х53х88см, темно-серый бархат 14/черный",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1809/oct-00-main.webp",
@@ -7542,7 +7542,7 @@
         "assets/products/1809/oct-01.webp",
         "assets/products/1809/oct-02.webp"
       ],
-      "identitySha256": "9b18c976ce35ae488520f892aacbe79732cfdb6707a12dcacd239f53656243d8"
+      "identitySha256": "9f4f4abb783c8430b2b41a1ce66b9d0b8790e140d8c8e3708284cb0951b9a4d1"
     },
     {
       "sourceId": "34",
@@ -8581,7 +8581,7 @@
       "sourceId": "546",
       "productId": "model-147",
       "name": "Стул обеденный Ля Русс/La Rousse",
-      "article": null,
+      "article": "21648",
       "specs": "ткань рогожка, коричневый/черный, 3м7-147, 49х50х93см",
       "shard": "details/001.json",
       "previousPrimary": "assets/products/546/00-main.webp",
@@ -8613,7 +8613,7 @@
         "assets/products/546/01.webp",
         "assets/products/546/03.webp"
       ],
-      "identitySha256": "32c619c3e6bd838ec4c4028f186d628ee8582d84eb45e70d1ff82f3b4d3a2dcc"
+      "identitySha256": "46a14ed7c53837cb65903dee0fe82726d8d7d4aba569f21077bb5679c210044d"
     },
     {
       "sourceId": "550",
@@ -9855,7 +9855,7 @@
       "sourceId": "566",
       "productId": "model-149",
       "name": "Стул обеденный Медео/Medeo",
-      "article": null,
+      "article": "24302",
       "specs": "велюр, 47х56х89, изумрудный",
       "shard": "details/001.json",
       "previousPrimary": "assets/products/566/00-main.webp",
@@ -9887,7 +9887,7 @@
         "assets/products/566/02.webp",
         "assets/products/566/03.webp"
       ],
-      "identitySha256": "36b053cb14e7286c3b74d8f22fc1746a2f6c773f4de7c66d87d996d2d13b462e"
+      "identitySha256": "c0fac8d70528d3f7c90553ef617d9f3013c3b869f89326a25cd50cfb370e0e97"
     },
     {
       "sourceId": "570",
@@ -10129,7 +10129,7 @@
       "sourceId": "584",
       "productId": "model-149",
       "name": "Стул обеденный Медео/Medeo",
-      "article": null,
+      "article": "25570",
       "specs": "LT, велюр, коричневый, 6",
       "shard": "details/001.json",
       "previousPrimary": "assets/products/584/01.webp",
@@ -10172,7 +10172,7 @@
         "sourceProductPage": "https://tetchair.ru/products/stul-obedennyy-medeo-lt-velyur-korichnevyy-6.html",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       },
-      "identitySha256": "76d2218299b2eae21ed2b49b54dd7cbd88fac6aaac4bf4d171cdb6f599699566",
+      "identitySha256": "3f20f28ac526ec24bcf4c1129a9539de922276517700e5f4389dd4743284169c",
       "rejectedBlobs": [
         "67da51ec1ea94e1321c3b7b3b2ca2781653f0630",
         "feaf5df00ce8f5722ac36b1133819c4c5467d93a"
@@ -11368,7 +11368,7 @@
       "sourceId": "611",
       "productId": "model-152",
       "name": "Стул обеденный Свит/Sweet",
-      "article": null,
+      "article": "24300",
       "specs": "велюр, 46х55х88, синий ",
       "shard": "details/001.json",
       "previousPrimary": "assets/products/611/00-main.webp",
@@ -11400,7 +11400,7 @@
         "assets/products/611/01.webp",
         "assets/products/611/03.webp"
       ],
-      "identitySha256": "3d9b70133b158ac46595104757c860ac126ff4bfe536fbd89f048015857e7b1d"
+      "identitySha256": "25a330494a677c857e5e631ce70f20a284b7724e722f9f00f93caa64ae7c559d"
     },
     {
       "sourceId": "612",
@@ -11571,7 +11571,7 @@
       "sourceId": "616",
       "productId": "model-152",
       "name": "Стул обеденный Свит/Sweet",
-      "article": null,
+      "article": "24816",
       "specs": "LT, велюр, серый/черный, 29, 41х55х88см",
       "shard": "details/001.json",
       "previousPrimary": "assets/products/616/00-main.webp",
@@ -11603,7 +11603,7 @@
         "assets/products/616/01.webp",
         "assets/products/616/02.webp"
       ],
-      "identitySha256": "159334e591b0789448671fe8eefbbddfbc7a097cec844a0132c1bc6bba383b7c"
+      "identitySha256": "160d41fb3c6fd2df1c572e3ca217af57622263660fd1d4edf0ec585ef6e7f209"
     },
     {
       "sourceId": "617",
@@ -13845,7 +13845,7 @@
       "sourceId": "1865",
       "productId": "model-212",
       "name": "Кресло Комфорт Лт/Comfort Lt (22)",
-      "article": null,
+      "article": "19377",
       "specs": "велюр vivaldi, лаванда, 18",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/1865/oct-00-main.webp",
@@ -13882,7 +13882,7 @@
         "assets/products/1865/oct-03.webp",
         "assets/products/1865/oct-04.webp"
       ],
-      "identitySha256": "76f6128e5c5511790b7fa68ad28af21109dc93aa186807f38d374cbfae61a020",
+      "identitySha256": "791b9220d86921692fed5927b8664170e76720294c4e508843babab066c177dc",
       "rejectedBlobs": [
         "0b35392cc30ca34c25d6e54265539037498c8d02",
         "ca2b159d84f89b8f2f339cc71333266cf16465a2"
@@ -16052,7 +16052,7 @@
       "sourceId": "1804",
       "productId": "model-126",
       "name": "Стул Бриз/Breeze (мод.JSC-58)",
-      "article": null,
+      "article": "21206",
       "specs": "велюр/металл, 44х53х86см, светло-голубой HLR60/черный",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/1804/oct-00-main.webp",
@@ -16081,13 +16081,13 @@
         "assets/products/1804/oct-01.webp",
         "assets/products/1804/oct-02.webp"
       ],
-      "identitySha256": "6905db55700f911be8ff05335ac1410b5b1aef043d3edde6d6052fffb7b74ac2"
+      "identitySha256": "e771cc276abdc63f852edbad3ce3e59d0160bbaed40eee8016b62fcb81e26f0e"
     },
     {
       "sourceId": "1805",
       "productId": "model-126",
       "name": "Стул Бриз/Breeze (мод.JSC-58)",
-      "article": null,
+      "article": "21215",
       "specs": "велюр/металл, 44х53х86см, кремовый HLR5/натуральный",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/1805/oct-00-main.webp",
@@ -16116,7 +16116,7 @@
         "assets/products/1805/oct-01.webp",
         "assets/products/1805/oct-02.webp"
       ],
-      "identitySha256": "0cf28143bc62ed963b69cd1de77965048b8292502a25824820c105a0228cbae3"
+      "identitySha256": "c58825f32b30d4ca88cba80d30b887290e2e530636f00dd1cb041752d650e999"
     },
     {
       "sourceId": "692",
@@ -20647,7 +20647,7 @@
       "sourceId": "1087",
       "productId": "model-239",
       "name": "Кресло Тренди/Trendy (22)",
-      "article": null,
+      "article": "19518",
       "specs": "кож/зам/ткань, бордо/бордо, 36-7/13",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/1087/01.webp",
@@ -20688,7 +20688,7 @@
         "assets/products/1087/pb-photo-03.webp",
         "assets/products/1087/pb-photo-04.webp"
       ],
-      "identitySha256": "42ed5d3efdae3f81ea5596ba1dfad8ba9508d8562bfe045cf428aa925b32b5e3"
+      "identitySha256": "28138cae5bd3d285ba2248e85ce5edba0eaae5c8168d2dc8246aeee951004027"
     },
     {
       "sourceId": "1088",
@@ -21845,7 +21845,7 @@
       "sourceId": "468",
       "productId": "model-137",
       "name": "Стул Монро/Monro (мод. 710)",
-      "article": null,
+      "article": "14328",
       "specs": "ткань/металл, 55х51х78см, серый бархат 26/черный",
       "shard": "details/002.json",
       "previousPrimary": "assets/products/468/00-main.webp",
@@ -21877,7 +21877,7 @@
         "assets/products/468/01.webp",
         "assets/products/468/03.webp"
       ],
-      "identitySha256": "8c06bd73a7aca513346ca02dfd8a193122e331e5f9a67d86b644285356a48645"
+      "identitySha256": "16e472990f7a51fd8a13a01e7780b469b075d9def4be0210ed59b5ca3130b119"
     },
     {
       "sourceId": "469",
@@ -24287,7 +24287,7 @@
       "sourceId": "198",
       "productId": "model-73",
       "name": "Стул Кроссман/Crossman",
-      "article": null,
+      "article": "21625",
       "specs": "Нью, Многослойный березовый шпон, капучино/велюр бежевый",
       "shard": "details/003.json",
       "previousPrimary": "assets/products/198/00-main.webp",
@@ -24319,7 +24319,7 @@
         "assets/products/198/03.webp",
         "assets/products/198/01.webp"
       ],
-      "identitySha256": "26da14668935219f77a667109354658b7f236cad6f3bed9861ba6ab6ffd99c09"
+      "identitySha256": "97dbfb554ae224c8051dd502d307035d4725d44d7102ecb2eb54f58cf5aaf42d"
     },
     {
       "sourceId": "199",
@@ -27188,7 +27188,7 @@
       "sourceId": "798",
       "productId": "model-175",
       "name": "Стул Тулип/Tulip (мод.73-1)",
-      "article": null,
+      "article": "21123",
       "specs": "дерево/пластик/экокожа, 47,5х55х80см, прозрачный ",
       "shard": "details/003.json",
       "previousPrimary": "assets/products/798/00-main.webp",
@@ -27230,7 +27230,7 @@
         "assets/products/797/02.webp": "byte-identical to retained own frame",
         "assets/products/797/01.webp": "byte-identical to retained own frame"
       },
-      "identitySha256": "39683889045e79c8e1f97c1f75c343aea121705f1dfda2509bc78eddd57b8dda"
+      "identitySha256": "85cde81dd5e6f34f3d1d71592ffeae2404f84c4c84595fe5669145ec3e3898f8"
     },
     {
       "sourceId": "1834",
@@ -32145,7 +32145,7 @@
       "sourceId": "1799",
       "productId": "model-123",
       "name": "Стул Арк/Arc",
-      "article": null,
+      "article": "19939",
       "specs": "велюр/металл, 46х52х88см, пыльно-розовый/белый",
       "shard": "details/004.json",
       "previousPrimary": "assets/products/1799/oct-00-main.webp",
@@ -32174,7 +32174,7 @@
         "assets/products/1799/oct-01.webp",
         "assets/products/1799/oct-02.webp"
       ],
-      "identitySha256": "bd2e00b56869695a73a5f5c8eb16e4f24c557b9b4340a77c816ac44f42bec859"
+      "identitySha256": "845b857785c46c4d5410f4789f6c0e9384f2bd086979b6ebb099378c0e4adc35"
     },
     {
       "sourceId": "181",
@@ -32659,7 +32659,7 @@
       "sourceId": "160",
       "productId": "model-60",
       "name": "Стул барный Синди Бар Чаир/Cindy Bar Chair (мод.80-1)",
-      "article": null,
+      "article": "21240",
       "specs": "дерево бук/металл/пластик, 50х51х109см, белый 70029/ натуральный",
       "shard": "details/004.json",
       "previousPrimary": "assets/products/160/02.webp",
@@ -32718,7 +32718,7 @@
         "assets/products/162/01.webp": "byte-identical to retained own frame",
         "assets/products/162/03.webp": "byte-identical to retained own frame"
       },
-      "identitySha256": "c16027cda29533d554db32460f532ff2aa42d360140399bee5670252776dfefc"
+      "identitySha256": "f8d854b45bb5ba51c634451d2c79b1716f6945227e072ea942a4a33cce01563a"
     },
     {
       "sourceId": "251",
@@ -35198,7 +35198,7 @@
       "sourceId": "1861",
       "productId": "model-203",
       "name": "Кресло Арена Металбл/Arena Metalbl",
-      "article": null,
+      "article": "25148",
       "specs": "ткань,велюр, серый/черный, KUB 05/TW-11/35",
       "shard": "details/004.json",
       "previousPrimary": "assets/products/1861/oct-00-main.webp",
@@ -35239,7 +35239,7 @@
         "assets/products/1861/oct-05.webp",
         "assets/products/1861/oct-06.webp"
       ],
-      "identitySha256": "1c8741ea746bd328876ca6261ef473b2ecb8bac43f1dff973f76b6d2416719ac"
+      "identitySha256": "2f412548b4b535f82480f0838b0f96b42f1b12fb03002780414de87b20e87776"
     },
     {
       "sourceId": "925",
@@ -35386,7 +35386,7 @@
       "sourceId": "935",
       "productId": "model-206",
       "name": "Кресло Босс Люкс/Boss Lux",
-      "article": null,
+      "article": "19272",
       "specs": "флок , серый, 29",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/935/00-main.webp",
@@ -35418,7 +35418,7 @@
         "assets/products/935/01.webp",
         "assets/products/935/03.webp"
       ],
-      "identitySha256": "50e4414b50eb16f7e6d6ac70d722caefb102f57f7f8afb257a7449f179657641"
+      "identitySha256": "dc61380447833a9c46a3ff5d8048f83437dd3ed8677283a529fa89e6dc174295"
     },
     {
       "sourceId": "936",
@@ -37335,7 +37335,7 @@
       "sourceId": "1041",
       "productId": "model-229",
       "name": "Кресло Оксфорд/Oxford хром",
-      "article": null,
+      "article": "21163",
       "specs": "флок , серый, 29",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1041/00-main.webp",
@@ -37382,13 +37382,13 @@
         "assets/products/1041/pb-info-01.webp",
         "assets/products/1041/pb-info-02.webp"
       ],
-      "identitySha256": "639abb73eb47c109dec962af98978cfebc8cfeb728474eadddaa95e9d48dc164"
+      "identitySha256": "5637aa64a64c08e1cdda79aadc6c55fd34583c7fbb97e28aaa06b52148bb2694"
     },
     {
       "sourceId": "1042",
       "productId": "model-229",
       "name": "Кресло Оксфорд/Oxford хром",
-      "article": null,
+      "article": "21164",
       "specs": "флок , бежевый, 7",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1042/02.webp",
@@ -37435,7 +37435,7 @@
         "assets/products/1042/pb-info-01.webp",
         "assets/products/1042/pb-info-02.webp"
       ],
-      "identitySha256": "a6f487b6d2db7997a33bfcc2d733c09232ed44a6bf6f91ef0fcbcdb4b26d6f0a"
+      "identitySha256": "58a37f9ae8253e7bef245de0ea296e5b354e6358a417cecf3e4628476a972077"
     },
     {
       "sourceId": "1039",
@@ -37611,7 +37611,7 @@
       "sourceId": "1044",
       "productId": "model-230",
       "name": "Кресло Парма/Parma (22)",
-      "article": null,
+      "article": "25035",
       "specs": "велюр/ткань, коричневый, 6/TW-24",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1044/02.webp",
@@ -37652,7 +37652,7 @@
         "assets/products/1044/pb-photo-03.webp",
         "assets/products/1044/pb-photo-04.webp"
       ],
-      "identitySha256": "d7d7bcd427252352414d2213ce2f5c8f5e821b95ceac972bcfb010da5f529264"
+      "identitySha256": "e6c0d42d5d7b63b1d6734dc077a0a3445641d507e925dfab713844a046826729"
     },
     {
       "sourceId": "1046",
@@ -37939,7 +37939,7 @@
       "sourceId": "72",
       "productId": "model-32",
       "name": "Стол обеденный раздвижной Гент/Gent",
-      "article": null,
+      "article": "19130",
       "specs": "ЛДСП, 110-145х68,6х75,5см, дуб вотан/белый",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/72/00-main.webp",
@@ -37971,7 +37971,7 @@
         "assets/products/72/03.webp",
         "assets/products/72/01.webp"
       ],
-      "identitySha256": "9cb00de752c6d72f3d9ad2e8d930ff7f294bb6e445cb5cdbe5ede72680691472",
+      "identitySha256": "371e8b711daed794e9cecb5efe30bdfa5e1812e63febf4fa0846c6bea2dabccd",
       "normalPositionReview": {
         "coverBlob": "523f408fb91b615715bd63b053a04b8a93bcc4b9",
         "result": "complete-assembled-normal"
@@ -38534,7 +38534,7 @@
       "sourceId": "102",
       "productId": "model-42",
       "name": "Стол обеденный раздвижной Малтидо/Maltido",
-      "article": null,
+      "article": "20626",
       "specs": "ЛДСП/HPL/металл, 130-160х75х75см, гранит тёмный/чёрный",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/102/00-main.webp",
@@ -38566,7 +38566,7 @@
         "assets/products/102/02.webp",
         "assets/products/102/01.webp"
       ],
-      "identitySha256": "bafe87c14c7ea1ad4156f61a0fb78fb69bab49c88c100c90857a13daac267435",
+      "identitySha256": "bb3847134f54ff034fbc704539d041bbd18b4fb017bcdf89e047c9d9c23fc73d",
       "normalPositionReview": {
         "coverBlob": "60374121d3fa42e4efbe075913ecb3da89a6040d",
         "result": "complete-assembled-normal"
@@ -39830,7 +39830,7 @@
       "sourceId": "239",
       "productId": "model-88",
       "name": "Стул Свиден/Sweden",
-      "article": null,
+      "article": "21623",
       "specs": "Нью, Многослойный березовый шпон, коричневый/велюр бежевый",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/239/00-main.webp",
@@ -39862,7 +39862,7 @@
         "assets/products/239/03.webp",
         "assets/products/239/01.webp"
       ],
-      "identitySha256": "c01fd24812e4c03dbeaf1fb3d2165988a11bc6650a40a692f67651f3ba76fb5e"
+      "identitySha256": "b8649d72b87652571fb4ea33161a6728a14eb2bfa21e70782396c40a491e7f43"
     },
     {
       "sourceId": "240",
@@ -40668,7 +40668,7 @@
       "sourceId": "1162",
       "productId": "model-261",
       "name": "Кресло Кидди/Kiddy",
-      "article": null,
+      "article": "10729",
       "specs": "ткань, бирюзовый",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1162/02.webp",
@@ -40713,13 +40713,13 @@
         "assets/products/1162/03.webp",
         "assets/products/1162/01.webp"
       ],
-      "identitySha256": "919b37001115de671077e76330042db92394f2d06f8584c1e425a01d32c13931"
+      "identitySha256": "fd9bc4e1c9614bdf85c995bcbf58931316b8d50aab8d530e97055cfdeb88f723"
     },
     {
       "sourceId": "1164",
       "productId": "model-261",
       "name": "Кресло Кидди/Kiddy",
-      "article": null,
+      "article": "20516",
       "specs": "кож/зам, бирюзовый",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1164/03.webp",
@@ -40792,7 +40792,7 @@
         "sourceCatalogPath": "index.html",
         "sourceProductPage": "https://tetchair.ru/products/kreslo-kiddy-kozh-zam-biryuzovyy.html"
       },
-      "identitySha256": "0204489a9ebf200d03cce3e049c701f7db0ddd0234289e8ac5d83fe495b87ca6"
+      "identitySha256": "d71ad4df1664defa16b9bb5a8a90661e049761a94c3518a6ddd9e2dff49b0c58"
     },
     {
       "sourceId": "944",
@@ -41285,7 +41285,7 @@
       "sourceId": "1052",
       "productId": "model-233",
       "name": "Кресло Рейсер Гт Нью/Racer Gt New",
-      "article": null,
+      "article": "13249",
       "specs": "кож/зам/ткань, металлик/красный, 36/08",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1052/01.webp",
@@ -41326,7 +41326,7 @@
         "assets/products/1052/pb-photo-03.webp",
         "assets/products/1052/pb-photo-04.webp"
       ],
-      "identitySha256": "2c1c38798b4315d200570dd194eac3995ccd77c2f139b76e242cec642bac87e8"
+      "identitySha256": "b78f7fbfc76f5859bc3d6410d7fac6793cec4c5212dcdca19e7b9ad9eefdfb89"
     },
     {
       "sourceId": "1053",
@@ -41379,7 +41379,7 @@
       "sourceId": "1054",
       "productId": "model-234",
       "name": "Кресло Рио Пл/Rio Pl",
-      "article": null,
+      "article": "25439",
       "specs": "флок , серый, 29",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1054/02.webp",
@@ -41431,7 +41431,7 @@
         },
         "matchedBy": "catalog-photoBankCode"
       },
-      "identitySha256": "3bf539400635c58ab413513aa1c33fcf1df1033b8b875bfa1d07ed5dea686631",
+      "identitySha256": "0111e39aba05bbf7065e32f2b49752ac839fcde9b6e88da4523682efda53d747",
       "rejectedBlobs": [
         "687156773a259f116eaf0e408703d6882370b1cd",
         "83397ac338b82f2175f00eeac1e2dad93345a4a0",
@@ -41442,7 +41442,7 @@
       "sourceId": "1055",
       "productId": "model-234",
       "name": "Кресло Рио Пл/Rio Pl",
-      "article": null,
+      "article": "25440",
       "specs": "ткань, серый, KUB 05",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1055/02.webp",
@@ -41483,7 +41483,7 @@
         "assets/products/1055/pb-photo-03.webp",
         "assets/products/1055/pb-photo-04.webp"
       ],
-      "identitySha256": "8b327d3c8d50294025b885608b7b7f132c50878a0be0287d14b0f7c65c58b0bd"
+      "identitySha256": "465523b7ec1b3e6dd0ae699acdbad3ba50796d27b00e268491cae26ba1e63ab8"
     },
     {
       "sourceId": "1272",
@@ -43170,7 +43170,7 @@
       "sourceId": "1885",
       "productId": "model-242",
       "name": "Кресло Урбан С/Urban S (на полозьях)",
-      "article": null,
+      "article": "25815",
       "specs": "велюр, синий, 32",
       "shard": "details/006.json",
       "previousPrimary": "assets/products/1885/oct-00-main.webp",
@@ -43207,7 +43207,7 @@
         "assets/products/1885/oct-05.webp",
         "assets/products/1885/oct-06.webp"
       ],
-      "identitySha256": "8567986791175278e7c66e599ad3113655d4f146d4f2ddc45cd7b1a5dae57fd2",
+      "identitySha256": "29be2a7d78a6c5758017da33f10ae0dd18cd1f6d4a81e508e17e75da3e3bdebc",
       "rejectedBlobs": [
         "285d6a0cfa2e935b6d3d4e8814c915420d2b4922",
         "bbe1ef0a7ef769276d8ed3ddd18e1aa0a19a2844"
@@ -44614,7 +44614,7 @@
       "sourceId": "1776",
       "productId": "model-84",
       "name": "Стул Один/Odin",
-      "article": null,
+      "article": "24415",
       "specs": "дерево вяз/ротанг, груша №3, 42х45х78см",
       "shard": "details/007.json",
       "previousPrimary": "assets/products/1776/oct-00-main.webp",
@@ -44643,7 +44643,7 @@
         "assets/products/1776/oct-01.webp",
         "assets/products/1776/oct-02.webp"
       ],
-      "identitySha256": "cbb553cce007f84a0928932a9172ec225c0a566948391eca394b43365788f56e"
+      "identitySha256": "265ccb046b2f67ac7f47163e98cfe773dbac34034639d163eb28e8efe1ad489b"
     },
     {
       "sourceId": "183",
@@ -44871,7 +44871,7 @@
       "sourceId": "1775",
       "productId": "model-77",
       "name": "Стул Фенрир/Fenrir",
-      "article": null,
+      "article": "24400",
       "specs": "дерево вяз, 42х45х85см, груша №3 ",
       "shard": "details/007.json",
       "previousPrimary": "assets/products/1775/oct-00-main.webp",
@@ -44900,7 +44900,7 @@
         "assets/products/1775/oct-01.webp",
         "assets/products/1775/oct-02.webp"
       ],
-      "identitySha256": "6da7a0e3cf4bf88b3a36b40f532505bebefbaf845d6a3bd2326471492f6205d1"
+      "identitySha256": "5c9adf60e8d06002ae3645db52f3c488c7a8c6edff9b368ac4e5d6ff61736cc6"
     },
     {
       "sourceId": "219",
@@ -45114,7 +45114,7 @@
       "sourceId": "1662",
       "productId": "model-480",
       "name": "Стул Secret de Maison Авиатор/Aviator (мод. M-2092)",
-      "article": null,
+      "article": "11473",
       "specs": "металл/кожа буйвола, 51х61х88см, коричневый",
       "shard": "details/007.json",
       "previousPrimary": "assets/products/1662/00-main.webp",
@@ -45146,7 +45146,7 @@
         "assets/products/1662/02.webp",
         "assets/products/1662/03.webp"
       ],
-      "identitySha256": "17361b039f8eaa0ddebc774f5fae210c44f71e45b5764c453678d9f450bee8b7"
+      "identitySha256": "3f2e5b73a8dc1538b45763ebf6fd7587382c7908041e40c540fd710f206282eb"
     },
     {
       "sourceId": "1465",
@@ -45190,7 +45190,7 @@
       "sourceId": "1689",
       "productId": "model-507",
       "name": "Стул Secret de Maison Брайтон/Brighton (мод. OD-001)",
-      "article": null,
+      "article": "20385",
       "specs": "массив акации, 45х45х95см, серый/античный серый",
       "shard": "details/007.json",
       "previousPrimary": "assets/products/1689/00-main.webp",
@@ -45222,7 +45222,7 @@
         "assets/products/1689/01.webp",
         "assets/products/1689/03.webp"
       ],
-      "identitySha256": "a15835689c958cd6c3df40cb63e51cd43d83393f0921ef049b3f9dc157a4422d"
+      "identitySha256": "d0ef02d83a7fe141d0c034912834759ee5cbcccb46b946040bb23a4ec25a8eb0"
     },
     {
       "sourceId": "1572",
@@ -45578,7 +45578,7 @@
       "sourceId": "1664",
       "productId": "model-482",
       "name": "Стул Secret de Maison Рино 2/Rino 2 (мод. 2188)",
-      "article": null,
+      "article": "10630",
       "specs": "металл/кожа буйвола, 47х45х79см, коричневый",
       "shard": "details/007.json",
       "previousPrimary": "assets/products/1664/00-main.webp",
@@ -45610,7 +45610,7 @@
         "assets/products/1664/01.webp",
         "assets/products/1664/03.webp"
       ],
-      "identitySha256": "297c3ea27875e1c9633099068bea89612a28d3f5f6e9478ad36e7eeb1f86aa1d"
+      "identitySha256": "29fbe3ac3ee8b48d69d4f3a048edb25da8a9ee76f84342f5a32d2bc151800079"
     },
     {
       "sourceId": "1665",
@@ -47037,7 +47037,7 @@
       "sourceId": "1338",
       "productId": "model-305",
       "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "25285",
       "specs": "169х102х80см, коньячный, матрац 182х119см, ткань серо-бежевая 3м 16/2",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1338/02.webp",
@@ -47066,7 +47066,7 @@
         "assets/products/1338/01.webp",
         "assets/products/1338/03.webp"
       ],
-      "identitySha256": "870581f03235bbb3c7c9c6ac6b802c594cd7e0ea63f732bc1481d032889dd92d",
+      "identitySha256": "cb5ea1b377f1e1708c6b57f10fee006195419979420cc7c16a426339086260c3",
       "normalPositionReview": {
         "coverBlob": "bbe9e907aa62a84e094c3bdd6cda965fdac77a36",
         "result": "complete-assembled-normal"
@@ -47872,7 +47872,7 @@
       "sourceId": "1340",
       "productId": "model-305",
       "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "25287",
       "specs": "169х102х80см, пекан орех, матрац 182х119см, ткань серо-бежевая 3м 16/2",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1340/00-main.webp",
@@ -47904,7 +47904,7 @@
         "assets/products/1340/01.webp",
         "assets/products/1340/03.webp"
       ],
-      "identitySha256": "3a244efb4b10aee976713b5d018dcf9dccb7ed67f760ded9e26ab76ef2dbad59",
+      "identitySha256": "5319259b7762a86376d6fff70f0589d5536fbacb07bd8da4a47e8f452f5666aa",
       "normalPositionReview": {
         "coverBlob": "1d677b22a605091442e579b5fc837bfc51e2f9eb",
         "result": "complete-assembled-normal"
@@ -47956,7 +47956,7 @@
       "sourceId": "1927",
       "productId": "model-305",
       "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "5774",
       "specs": "подушка 182х119см, 169х102х80см, коньячный, ткань, старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1927/oct-00-main.webp",
@@ -47997,7 +47997,7 @@
         "assets/products/1927/oct-05.webp",
         "assets/products/1927/oct-06.webp"
       ],
-      "identitySha256": "f43ffdb20e630c4cd937e6f14a67508894b49a0ad9f97a55640096760a46ee55",
+      "identitySha256": "b97676835acf656e16671da207cd9e296e42c1b8d3df991f7db250d6bfb4ec88",
       "normalPositionReview": {
         "coverBlob": "a1bb8fb837c8b0659066604b90f520777f1971a0",
         "result": "complete-assembled-normal"
@@ -48007,7 +48007,7 @@
       "sourceId": "1928",
       "productId": "model-305",
       "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "6803",
       "specs": "подушка 182х119см, 169х102х80см, медовый, ткань, старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1928/oct-00-main.webp",
@@ -48048,7 +48048,7 @@
         "assets/products/1928/oct-05.webp",
         "assets/products/1928/oct-06.webp"
       ],
-      "identitySha256": "f45e1c5c824c38374fc63def894e7708dedd21d362c5df7580a0421735056751",
+      "identitySha256": "5137002788b84f3b70103132bb4c16b01f4d589ffc03e3e7fa434f9491b67f60",
       "normalPositionReview": {
         "coverBlob": "81027c2a4cc4b1ab7f4b47cead6a7c99ba438bee",
         "result": "complete-assembled-normal"
@@ -48058,7 +48058,7 @@
       "sourceId": "1929",
       "productId": "model-305",
       "name": "Диван Мамасан/Mamasan (23/02 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "8194",
       "specs": "подушка 182х119см, 169х102х80см, античный черно-коричневый, ткань, старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1929/oct-00-main.webp",
@@ -48099,7 +48099,7 @@
         "assets/products/1929/oct-05.webp",
         "assets/products/1929/oct-06.webp"
       ],
-      "identitySha256": "f18ea788c35a6c116a6eef1cc63e2af7c7c35dc54f3d0b88924c31ea41324dfb",
+      "identitySha256": "40b12300c9b34f9bc8b5836eba9722c0fb72a2252e8000cde4aab74add5b725d",
       "normalPositionReview": {
         "coverBlob": "fd4ee294bbd3ab1275911f824782090c361c7284",
         "result": "complete-assembled-normal"
@@ -48308,7 +48308,7 @@
       "sourceId": "1345",
       "productId": "model-306",
       "name": "Кресло Папасан/Papasan (23/01 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "5898",
       "specs": "диаметр подушки 129см, 115х101х104см, коньячный, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1345/00-main.webp",
@@ -48340,7 +48340,7 @@
         "assets/products/1345/01.webp",
         "assets/products/1345/03.webp"
       ],
-      "identitySha256": "26f5105b32f2fa28c72336a495108a3cf1e2eb6adfbc0054d0f528fa805b2836"
+      "identitySha256": "705f44a13b79f35c92ab428bbfbec1d568c974e26ebd1690f84671373cf4d0f2"
     },
     {
       "sourceId": "1358",
@@ -48422,7 +48422,7 @@
       "sourceId": "1346",
       "productId": "model-306",
       "name": "Кресло Папасан/Papasan (23/01 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "6804",
       "specs": "диаметр подушки 129см, 115х101х104см, медовый, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1346/00-main.webp",
@@ -48454,7 +48454,7 @@
         "assets/products/1346/03.webp",
         "assets/products/1346/02.webp"
       ],
-      "identitySha256": "ed52dfcf5de098669ff21885bdaa0686854e5f23642aea26ee9fb29acaf77d06"
+      "identitySha256": "40f8934d4585c7758ff27f5b9a022451dc359cdbf2a4069d27dc29e5c0868102"
     },
     {
       "sourceId": "1359",
@@ -48536,7 +48536,7 @@
       "sourceId": "1347",
       "productId": "model-306",
       "name": "Кресло Папасан/Papasan (23/01 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "7223",
       "specs": "диаметр подушки 129см, 115х101х104см, античный черно-коричневый, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1347/00-main.webp",
@@ -48568,7 +48568,7 @@
         "assets/products/1347/02.webp",
         "assets/products/1347/01.webp"
       ],
-      "identitySha256": "61afa9543fc973162085be9a301a7e38fefba947ecdea8e66cdc476a8e5233db"
+      "identitySha256": "54409dd48273e54af87d9c74c8ad767d74d0b900f24cdc99f017795836f99401"
     },
     {
       "sourceId": "1349",
@@ -48726,7 +48726,7 @@
       "sourceId": "1348",
       "productId": "model-306",
       "name": "Кресло Папасан/Papasan (23/01 W) /с подушкой и ремешками/",
-      "article": null,
+      "article": "10889",
       "specs": "диаметр подушки 129см, 115х101х104см, пекан орех, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1348/00-main.webp",
@@ -48758,7 +48758,7 @@
         "assets/products/1348/01.webp",
         "assets/products/1348/03.webp"
       ],
-      "identitySha256": "21e10ffc609cdaac128cada5c6ec831ca44ebd8111226ccc75c1b0ef964e48b6"
+      "identitySha256": "247788f7e1adff2c91d01a0144f4fa2f6a174be8705ec40678b31fc31aac8e1b"
     },
     {
       "sourceId": "1360",
@@ -49327,7 +49327,7 @@
       "sourceId": "1423",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "2038",
       "specs": "натур. кожа, тёмно-коричневый",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1423/01.webp",
@@ -49380,7 +49380,7 @@
         "assets/products/1423/supplier-2038-e06b0798c7b8.webp",
         "assets/products/1423/supplier-2038-dc707997bf81.webp"
       ],
-      "identitySha256": "3bb0b5380d4d642c93fef6c5838cc2f2163c98607001ddda43dd2069e94cc6c7",
+      "identitySha256": "2d9196795235243e403df1e4bec1789ec66976b400a2624572c547645105d419",
       "normalPositionReview": {
         "coverBlob": "919a2ba3ebb4c0c577fe02995166728f489c0b97",
         "result": "complete-assembled-normal"
@@ -49395,7 +49395,7 @@
       "sourceId": "1425",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "13844",
       "specs": "57см, экошерсть, коричневый, 1811-5",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1425/01.webp",
@@ -49440,7 +49440,7 @@
         "productPage": "https://tetchair.ru/products/mebel-nyy-remeshok-57-sm-57-sm-ekosherst-korichnevyy-1811-5.html",
         "productPageListedImages": 1
       },
-      "identitySha256": "a9925a5a08858cc98c14e100ddf88641240f799871af1b1a36e3af9a599554b0",
+      "identitySha256": "57646e83a45776211f312eeba962042a1fe952b6a889affcf650ed6bb9a26d67",
       "normalPositionReview": {
         "coverBlob": "89a409c0734c4f010994f63c4047a385b0f7656f",
         "result": "complete-assembled-normal"
@@ -49454,7 +49454,7 @@
       "sourceId": "1428",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "13847",
       "specs": "57см, ткань, коричневый, 3м7-147, 57х3х0,5см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1428/02.webp",
@@ -49495,7 +49495,7 @@
         "assets/products/1428/02.webp",
         "assets/products/1428/supplier-13847-6115eb0a0aa4.webp"
       ],
-      "identitySha256": "9103918ede092ab415289ed61a1fe023ce84b2991bbe666e3c87b44f1bda47a1",
+      "identitySha256": "a9970cdee626c217c1157d23e453c402571d3f224ab16ead34be8d69dc115e75",
       "normalPositionReview": {
         "coverBlob": "0e1e42a591277d2151c69a57a5da95c24e4065cb",
         "result": "complete-assembled-normal"
@@ -49509,7 +49509,7 @@
       "sourceId": "1424",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "8932",
       "specs": "57см, ткань, старт, 57х3х0,5см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1424/02.webp",
@@ -49536,7 +49536,7 @@
         "assets/products/1424/02.webp",
         "assets/products/1424/01.webp"
       ],
-      "identitySha256": "9d40542c6dacf470a419c295d1442de7ed4014504a4a701658c329b8801c1868",
+      "identitySha256": "a4ad26e2af061edd4b1ed16995aa8c28e1d26f8e0d13866ba22c0dc23c4a6805",
       "normalPositionReview": {
         "coverBlob": "423c9d4d806eda598d46d6c6cf7240dd37ff41dc",
         "result": "complete-assembled-normal"
@@ -49549,7 +49549,7 @@
       "sourceId": "1426",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "13845",
       "specs": "57см, флок, олива, 23, 57х3х0,5см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1426/02.webp",
@@ -49576,7 +49576,7 @@
         "assets/products/1426/02.webp",
         "assets/products/1426/01.webp"
       ],
-      "identitySha256": "a9d775d1142c906b3acb994a91bf7e381e626c295ffc75f9077c473327fe7d37",
+      "identitySha256": "2b3c6d454f00239db5031fd6a44755ba9404ceee52cc21c171cd4eccc9994c44",
       "normalPositionReview": {
         "coverBlob": "b089a22d0502e2c176cf8ed974578b290d1c30d4",
         "result": "complete-assembled-normal"
@@ -49589,7 +49589,7 @@
       "sourceId": "1430",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "25750",
       "specs": "57см, рогожка, меланж, 57х3х0,5см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1430/02.webp",
@@ -49618,7 +49618,7 @@
         "assets/products/1430/02.webp",
         "assets/products/1430/03.webp"
       ],
-      "identitySha256": "eeb68df6c6e1dade0bf34d940db336c48a6079b05e7c09e85145246b0ccb865d",
+      "identitySha256": "ac9c1ffcf8e39ab33aa98200f14fca49b8861369da9a519432391dee73face35",
       "normalPositionReview": {
         "coverBlob": "df331adccc32b2dd3a9c255f67cc2c071e6fe428",
         "result": "complete-assembled-normal"
@@ -49628,7 +49628,7 @@
       "sourceId": "1427",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "13846",
       "specs": "57см, ткань, оранжевый, с 23, 57х3х0,5см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1427/02.webp",
@@ -49655,7 +49655,7 @@
         "assets/products/1427/02.webp",
         "assets/products/1427/01.webp"
       ],
-      "identitySha256": "a2368c4371742a99d4f03cfd67047119480b2858c626931e3da942af9f1964df",
+      "identitySha256": "88ad1ae894f882f6c2b6e0663e2377b36bd9523c63d90b173008bcf71d58b073",
       "normalPositionReview": {
         "coverBlob": "9865f9615c04ad62ac43880213f8ccd3c72f2de6",
         "result": "complete-assembled-normal"
@@ -49668,7 +49668,7 @@
       "sourceId": "1429",
       "productId": "model-322",
       "name": "Мебельный ремешок Мамасан/Папасан",
-      "article": null,
+      "article": "25288",
       "specs": "57см, ткань, серо-бежевый, 3м 16/2, 57х3х0,5см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1429/02.webp",
@@ -49695,7 +49695,7 @@
         "assets/products/1429/02.webp",
         "assets/products/1429/01.webp"
       ],
-      "identitySha256": "c765bfd51042fcfdbe9d4562026a82b9e6fe63ba6b39e9e9a428f04736180b23",
+      "identitySha256": "b12dff596cfe33fb9ac4320d9bd5a7cdbc5eb0988b9a00549cedd6f606769879",
       "normalPositionReview": {
         "coverBlob": "d09b807728a728d1016eeec3c88f059a423d90a1",
         "result": "complete-assembled-normal"
@@ -49888,7 +49888,7 @@
       "sourceId": "1377",
       "productId": "model-311",
       "name": "Кресло-качалка Папасан/Papasan (W 23/01 B) /с подушкой/",
-      "article": null,
+      "article": "6808",
       "specs": "115х78х104см, медовый, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1377/02.webp",
@@ -49929,7 +49929,7 @@
         "assets/products/1377/02.webp",
         "assets/products/1377/supplier-6808-fa7b515d1323.webp"
       ],
-      "identitySha256": "30be01f8c95ed66db64f5f5c43899f4eb08015e01c92ce26ab8bf7577b4e56be",
+      "identitySha256": "9744314f88cada89d549dddb02bc06dcd76e7fb3167c1e8a9f85833473a226f5",
       "rejectedBlobs": [
         "1312d710555e8f9020c0520f6544aeac89d81546",
         "a067c4a5c6d780f332bb254fb7b12370b204443e"
@@ -50053,7 +50053,7 @@
       "sourceId": "1379",
       "productId": "model-311",
       "name": "Кресло-качалка Папасан/Papasan (W 23/01 B) /с подушкой/",
-      "article": null,
+      "article": "12626",
       "specs": "115х78х104см, пекан орех, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1379/00-main.webp",
@@ -50085,7 +50085,7 @@
         "assets/products/1379/01.webp",
         "assets/products/1379/02.webp"
       ],
-      "identitySha256": "9202ea976f3a511db1cc36de177d6aabf20e97294da2204e69b8a4ec26376b70"
+      "identitySha256": "212594845d1a59a23673fd106e98e9fce421ae754c12f9f9446e6c12be702ddf"
     },
     {
       "sourceId": "1391",
@@ -50167,7 +50167,7 @@
       "sourceId": "1932",
       "productId": "model-311",
       "name": "Кресло-качалка Папасан/Papasan (W 23/01 B) /с подушкой/",
-      "article": null,
+      "article": "5773",
       "specs": "115х78х104см, коньячный, ткань старт",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/1932/oct-00-main.webp",
@@ -50205,7 +50205,7 @@
         "assets/products/1932/oct-04.webp",
         "assets/products/1932/oct-05.webp"
       ],
-      "identitySha256": "7ebc885b8bf2e32cb9a471f7fd548190c8163474deda66219c0404342728c67b"
+      "identitySha256": "11493ea2fa40780a76bc9741d971db1a94d55a426dd871bb5769e0207c2f0824"
     },
     {
       "sourceId": "1933",
@@ -51269,7 +51269,7 @@
       "sourceId": "100",
       "productId": "model-41",
       "name": "Стол Бертоя/Bertoia (мод.GT21)",
-      "article": null,
+      "article": "20595",
       "specs": "металл/стекло 8мм, черный, 110х110х75см",
       "shard": "details/008.json",
       "previousPrimary": "assets/products/100/00-main.webp",
@@ -51301,7 +51301,7 @@
         "assets/products/100/02.webp",
         "assets/products/100/03.webp"
       ],
-      "identitySha256": "bec19858c60fe191907a93355a42c19dda0d5fb4dd19c969ee715c45c8120d62",
+      "identitySha256": "f8c788d750a447e917cdc54e861cbedc154afded8389df46816bbd0cd160c89b",
       "normalPositionReview": {
         "coverBlob": "9061f8537a5b06c2af538eb1e002a43d8df38843",
         "result": "complete-assembled-normal"
@@ -51673,7 +51673,7 @@
       "sourceId": "691",
       "productId": "model-164",
       "name": "Стул Ибей/Ebay (мод 03)",
-      "article": null,
+      "article": "14173",
       "specs": "металл/пластик, 52х46х83,5, серый",
       "shard": "details/009.json",
       "previousPrimary": "assets/products/691/02.webp",
@@ -51718,7 +51718,7 @@
         "assets/products/691/03.webp",
         "assets/products/691/01.webp"
       ],
-      "identitySha256": "7deb385c4f091e717cd8c4406c8eb152658749cd798c8d32938d5451d1254287"
+      "identitySha256": "6dcc30d0665955e193d0a8d1a9a0d156e0c0aa377fa58146c0e44fef5a4dba6d"
     },
     {
       "sourceId": "690",
@@ -51785,7 +51785,7 @@
       "sourceId": "1290",
       "productId": "model-289",
       "name": "Стол Вд-06/Wd-06",
-      "article": null,
+      "article": "15245",
       "specs": "concrete/серый цемент",
       "shard": "details/009.json",
       "previousPrimary": "assets/products/1290/00-main.webp",
@@ -51817,7 +51817,7 @@
         "assets/products/1290/02.webp",
         "assets/products/1290/03.webp"
       ],
-      "identitySha256": "e39de3c3d0de7da8d84a3b4349fd90845fb729298cec31c6fa5cd038205cbc98",
+      "identitySha256": "29cecf10ffdfde48fa0cebbb31178f981ef9fdda7026129a65c2dcd1804a3da2",
       "normalPositionReview": {
         "coverBlob": "cd43cd8fba6663a53b6e962429bace838593dc3f",
         "result": "complete-assembled-normal"
@@ -56039,7 +56039,7 @@
       "sourceId": "1687",
       "productId": "model-505",
       "name": "Комод Secret de Maison Брайтон/Brighton (мод. OD-003)",
-      "article": null,
+      "article": "20387",
       "specs": "массив акации/массив манго/МДФ, 102х50х100см, античный серый/серый",
       "shard": "details/010.json",
       "previousPrimary": "assets/products/1687/00-main.webp",
@@ -56071,7 +56071,7 @@
         "assets/products/1687/03.webp",
         "assets/products/1687/02.webp"
       ],
-      "identitySha256": "7808232bc36aa18276a2b1f3c6adfd24f3619c2f386bf5739fb972039cb52467",
+      "identitySha256": "420b9800f47456536eabac53650fbc5f62ef2776f79a287d556ba83f51babdda",
       "normalPositionReview": {
         "coverBlob": "260f05cec825711b1e2e733ddcdc95bb596716db",
         "result": "complete-assembled-normal"
@@ -58439,7 +58439,7 @@
       "sourceId": "1546",
       "productId": "model-391",
       "name": "Поднос Secret de Maison Мапле2/Maple2 (мод. 9586)",
-      "article": null,
+      "article": "20296",
       "specs": "алюминиевый сплав, 34х17х5,5см, серебряный",
       "shard": "details/011.json",
       "previousPrimary": "assets/products/1546/00-main.webp",
@@ -58471,13 +58471,13 @@
         "assets/products/1546/02.webp",
         "assets/products/1546/03.webp"
       ],
-      "identitySha256": "f1f7716ccd44a487553b948f6c98532ba9ad8d3aa569aaeec3678c6487e54c4f"
+      "identitySha256": "230459a54de3cef971f7940c909c859b72ef5ce359b497508f469fdc3bfdcd0d"
     },
     {
       "sourceId": "1547",
       "productId": "model-391",
       "name": "Поднос Secret de Maison Мапле2/Maple2 (мод. 9586)",
-      "article": null,
+      "article": "20297",
       "specs": "алюминиевый сплав, 34х17х5,5см, золотой",
       "shard": "details/011.json",
       "previousPrimary": "assets/products/1547/00-main.webp",
@@ -58509,7 +58509,7 @@
         "assets/products/1547/02.webp",
         "assets/products/1547/03.webp"
       ],
-      "identitySha256": "f1b5c61fd604ed4fce6a339f2ab572f54413e737038969aadb70dd8dc234858b"
+      "identitySha256": "11f9bf612cbbef4783d3f542c4d38eee7880579c0a7984feb40a9ccda88bbd8f"
     },
     {
       "sourceId": "1718",
@@ -58668,7 +58668,7 @@
       "sourceId": "1642",
       "productId": "model-460",
       "name": "Фоторамка Secret de Maison ЛяАмур/L`Amour (мод. M-9237)",
-      "article": null,
+      "article": "12771",
       "specs": "массив манго, 20х25см, натуральный",
       "shard": "details/011.json",
       "previousPrimary": "assets/products/1642/02.webp",
@@ -58695,7 +58695,7 @@
         "assets/products/1642/02.webp",
         "assets/products/1642/01.webp"
       ],
-      "identitySha256": "726b5072daf7a61a4ae28ed5466c7b72ba031a9adc1fa914a422892e35fde705",
+      "identitySha256": "dd82ace1f2bf0411864dbfd2d4ac81801f75dc69756b209ea5cd970f1e97dec4",
       "rejectedBlobs": [
         "25c2c24c8db053e6cfb5af5330dd8567c2e48ae1"
       ]
@@ -58743,7 +58743,7 @@
       "sourceId": "1439",
       "productId": "model-331",
       "name": "Стол обеденный Secret de Maison Калидо/Kalido 200х100х78см",
-      "article": null,
+      "article": "11968",
       "specs": "дерево тик, 200х100х78см, серый/натуральный",
       "shard": "details/011.json",
       "previousPrimary": "assets/products/1439/00-main.webp",
@@ -58775,7 +58775,7 @@
         "assets/products/1439/01.webp",
         "assets/products/1439/03.webp"
       ],
-      "identitySha256": "fcf7312aab5ed865f7601ee90f0c4ed60a26c005f4cbf11a5b7a2e02404793e0",
+      "identitySha256": "8e41eef25137f14b9500dd583916960d1b94c505cfa64022c67d83fa8aa73cb7",
       "normalPositionReview": {
         "coverBlob": "4ef7f1df8e1efa49f722544307e82a8d3ffa4f53",
         "result": "complete-assembled-normal"
@@ -59521,7 +59521,7 @@
       "sourceId": "1541",
       "productId": "model-386",
       "name": "Монетница Secret de Maison Мапле3/Maple3 (мод. 9350)",
-      "article": null,
+      "article": "20286",
       "specs": "алюминиевый сплав, 33х30,5х5,5см, серебряный",
       "shard": "details/012.json",
       "previousPrimary": "assets/products/1541/00-main.webp",
@@ -59553,7 +59553,7 @@
         "assets/products/1541/03.webp",
         "assets/products/1541/02.webp"
       ],
-      "identitySha256": "345d730959a0fe2d717ca9955feb7bb4c49b1ab0f0fdc099e867ddab9aefbbd8"
+      "identitySha256": "1d20c2e03451f8c711470cc6c0b9c9968c8a4f52f78ea9122ed215af877b63fd"
     },
     {
       "sourceId": "1542",
@@ -60057,7 +60057,7 @@
       "sourceId": "1632",
       "productId": "model-451",
       "name": "Набор чаш Secret de Maison Винз/Vinz (мод. LS-0186)",
-      "article": null,
+      "article": "20447",
       "specs": "бамбук, 30х30х12/25х25х10/20х20х8см, бежевый",
       "shard": "details/012.json",
       "previousPrimary": "assets/products/1632/00-main.webp",
@@ -60089,13 +60089,13 @@
         "assets/products/1632/01.webp",
         "assets/products/1632/03.webp"
       ],
-      "identitySha256": "e8d4cfb9a8a0442d76c6b0cd99af9f3f02c2e902a627b7483f7a8875c09d9c63"
+      "identitySha256": "606b8c2acb2cf0ebbe76c75bb78db31bf67813f0a780dc3c516b7144878a728f"
     },
     {
       "sourceId": "1585",
       "productId": "model-416",
       "name": "Обувница Secret de Maison Рими/Rimi с 2-я корзинами (мод.TT-BH003)",
-      "article": null,
+      "article": "15041",
       "specs": "МДФ+павловния, 80х33х47, белый ",
       "shard": "details/012.json",
       "previousPrimary": "assets/products/1585/00-main.webp",
@@ -60127,7 +60127,7 @@
         "assets/products/1585/01.webp",
         "assets/products/1585/03.webp"
       ],
-      "identitySha256": "fefcb4f5f93a3295de0dff8606097ee120c11fccc3489265512f7fc403f0581d",
+      "identitySha256": "8653d27c67932853ddbf2530afc66436bd2cfda458d0009f69c7c675b38f5872",
       "normalPositionReview": {
         "coverBlob": "2328d17598f25ea903af714bf1bee3fe261a6085",
         "result": "complete-assembled-normal"
@@ -61858,7 +61858,7 @@
       "sourceId": "1528",
       "productId": "model-380",
       "name": "Декор Secret de Maison Лиф4/Leaf4 (мод. 9762)",
-      "article": null,
+      "article": "20264",
       "specs": "алюминиевый сплав, 14х10х16см, белая платина/античный белый",
       "shard": "details/013.json",
       "previousPrimary": "assets/products/1528/01.webp",
@@ -61887,7 +61887,7 @@
         "assets/products/1528/01.webp",
         "assets/products/1528/03.webp"
       ],
-      "identitySha256": "1fb0be95defe92d308382164430abfa43843d44123a25938d73c044b384923a5"
+      "identitySha256": "4b7418d32075915635cd08329892f744ea77164a5069a0fb9a68ae4cf1100ecb"
     },
     {
       "sourceId": "1529",
@@ -62259,7 +62259,7 @@
       "sourceId": "1619",
       "productId": "model-439",
       "name": "Набор ваз Secret de Maison Кропту/Kroptu (мод. LS-0005)",
-      "article": null,
+      "article": "20395",
       "specs": "металл: алюминий, 24х45/19х36см, черный",
       "shard": "details/013.json",
       "previousPrimary": "assets/products/1619/01.webp",
@@ -62288,13 +62288,13 @@
         "assets/products/1619/02.webp",
         "assets/products/1619/03.webp"
       ],
-      "identitySha256": "b36e8d7011edc8ff303df4c4f28e849ba416610e923c71736deb5c1e4182948d"
+      "identitySha256": "8b9b93408cc65f01b945971ace2f60e07aefdabf3da0ea8d179f22bd008a71db"
     },
     {
       "sourceId": "1631",
       "productId": "model-450",
       "name": "Набор статуэток Secret de Maison Рефлекс/Reflex (мод. LS-0002)",
-      "article": null,
+      "article": "20394",
       "specs": "металл: алюминий, 15х50/15х42см, черный",
       "shard": "details/013.json",
       "previousPrimary": "assets/products/1631/01.webp",
@@ -62323,7 +62323,7 @@
         "assets/products/1631/02.webp",
         "assets/products/1631/03.webp"
       ],
-      "identitySha256": "3cc7815a11b1a18730ab74aadbe264bf3383c063491320154895491183effe61"
+      "identitySha256": "3966aef724417a9a42cf80885bb8a13d3ea89943c282341dec72a7fd90cf2a76"
     },
     {
       "sourceId": "1550",
@@ -62434,7 +62434,7 @@
       "sourceId": "1634",
       "productId": "model-453",
       "name": "Подушка Secret de Maison Британ/Britain (мод. M-3943)",
-      "article": null,
+      "article": "10269",
       "specs": "ткань хлопок, 50х50см",
       "shard": "details/013.json",
       "previousPrimary": "assets/products/1634/01.webp",
@@ -62477,7 +62477,7 @@
         "sourceProductPage": "https://tetchair.ru/products/podushka-secret-de-maison-britain-mod-m-3943-tkan-hlopok-50-h-50.html",
         "galleryNote": "Проверенные материалы содержат один пригодный самостоятельный кадр этого исполнения. Дубли, рекламные коллажи и другие исполнения исключены."
       },
-      "identitySha256": "a0c6aa823de793b0d6c4b42011f1849812cf502d79800513bdf9ea811725e9a1",
+      "identitySha256": "c8d7070a3261c1299d17c59bd887ed0b2e31835a99e32d2895e311c5c7ba146c",
       "rejectedBlobs": [
         "25c2c24c8db053e6cfb5af5330dd8567c2e48ae1",
         "943ece7bd2f2e2835821732693bdd2d68d8e2011"
@@ -63034,7 +63034,7 @@
       "sourceId": "1590",
       "productId": "model-418",
       "name": "Модуль мягкий кресельный Secret de Maison Баско/Basco (мод. MA-112)",
-      "article": null,
+      "article": "13065",
       "specs": "хлопковые узоры, 80х80х20см, синий",
       "shard": "details/014.json",
       "previousPrimary": "assets/products/1590/00-main.webp",
@@ -63066,7 +63066,7 @@
         "assets/products/1590/02.webp",
         "assets/products/1590/03.webp"
       ],
-      "identitySha256": "a988e95e1789d1285ccd4fb46f6c22dac27315b17db18ae63d6c366656f89ef4"
+      "identitySha256": "7dd45677af3a1ae7c19d51858d3e56e8419470fd2fd7832b66a7cc882f2205bb"
     },
     {
       "sourceId": "1681",
@@ -63508,7 +63508,7 @@
       "sourceId": "1581",
       "productId": "model-412",
       "name": "Оливес Салад Плейт/Olives Salad Plate (мод. C/1176)|Тарелка для салата \"ОЛИВКИ\"",
-      "article": null,
+      "article": "11397",
       "specs": "керамика, Д23см",
       "shard": "details/014.json",
       "previousPrimary": "assets/products/1581/02.webp",
@@ -63534,13 +63534,13 @@
         "assets/products/1581/02.webp",
         "assets/products/1581/01.webp"
       ],
-      "identitySha256": "6718e74f195adaf476a9f01b00c934f76c3a70b4b1cc59741a177b21e6444d5f"
+      "identitySha256": "b5406947851acfe8e306b376c3eff209ade1c12620beafb4cee579fe1f3c580e"
     },
     {
       "sourceId": "1582",
       "productId": "model-413",
       "name": "Стакан Secret de Maison Лионалс/Lyonnals (мод. 626501)",
-      "article": null,
+      "article": "11528",
       "specs": "стекло, Д8х11,3см",
       "shard": "details/014.json",
       "previousPrimary": "assets/products/1582/02.webp",
@@ -63566,13 +63566,13 @@
         "assets/products/1582/01.webp",
         "assets/products/1582/02.webp"
       ],
-      "identitySha256": "f1460971dfbcce529a27e95d7d9f1a57416ff6af8f0e7acd72489010e55e82f0"
+      "identitySha256": "366466b2b608b5ec174e24e552506475fae1dc64d6b4620fcd7507fbdd1735ea"
     },
     {
       "sourceId": "1584",
       "productId": "model-415",
       "name": "Тарелка салатная Secret de Maison Версалес/Versailles (мод. 634701)",
-      "article": null,
+      "article": "11542",
       "specs": "стекло, Д19см",
       "shard": "details/014.json",
       "previousPrimary": "assets/products/1584/02.webp",
@@ -63598,7 +63598,7 @@
         "assets/products/1584/02.webp",
         "assets/products/1584/01.webp"
       ],
-      "identitySha256": "bd2b64c506f289acaebc0425668930373298edaaa336bfd4cda2bbea8537bfea"
+      "identitySha256": "2310c50d761701ec48bfcad77b19336e8d06a0794e3308c81d8ffb757f371488"
     },
     {
       "sourceId": "1686",
@@ -64007,7 +64007,7 @@
       "sourceId": "1737",
       "productId": "model-547",
       "name": "Стол Тонет/Thonet (мод.T9151)",
-      "article": null,
+      "article": "20500",
       "specs": "дерево вяз, 60х75см, темный орех №5 ",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1737/oct-00-main.webp",
@@ -64036,7 +64036,7 @@
         "assets/products/1737/oct-01.webp",
         "assets/products/1737/oct-02.webp"
       ],
-      "identitySha256": "cf6c60c91e32482f029211c9c8207ae6d5efb8ee200d32bf29e211ab9e89dcb1",
+      "identitySha256": "293371c33d31c2d2684c26ae36eb1e23c337c55505d0d659558f4da38a01bc46",
       "normalPositionReview": {
         "coverBlob": "55e1bb24d0cbb524807f78cf070d291dae99bd06",
         "result": "complete-assembled-normal"
@@ -64390,7 +64390,7 @@
       "sourceId": "1770",
       "productId": "model-557",
       "name": "Стул Гермес/Hermes",
-      "article": null,
+      "article": "20121",
       "specs": "дерево гевея, 43х49х94см, слоновая кость, ткань серая ",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1770/oct-00-main.webp",
@@ -64419,13 +64419,13 @@
         "assets/products/1770/oct-01.webp",
         "assets/products/1770/oct-02.webp"
       ],
-      "identitySha256": "17d80d9b56735c53e57cb43564a0e0b6fffd201a68392383bc8355857f6f8cf7"
+      "identitySha256": "5838a0000aeed2039e5d735f245ed62957b836425ec89e80aae95df447b01a09"
     },
     {
       "sourceId": "1772",
       "productId": "model-559",
       "name": "Стул Дольче/Dolce жёсткое сиденье",
-      "article": null,
+      "article": "20654",
       "specs": "бук, МДФ, 40х46х100см, коричневый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1772/oct-00-main.webp",
@@ -64454,13 +64454,13 @@
         "assets/products/1772/oct-01.webp",
         "assets/products/1772/oct-02.webp"
       ],
-      "identitySha256": "ed7a5dca86b8c8bf798cf990783bc61cc6e9af1b384fdc5b8b71f76c70c61729"
+      "identitySha256": "e8e3c81f7212bc166959cf59ffdedb50fe0429db19696271f1a0022edc042946"
     },
     {
       "sourceId": "1773",
       "productId": "model-559",
       "name": "Стул Дольче/Dolce жёсткое сиденье",
-      "article": null,
+      "article": "20666",
       "specs": "бук, МДФ, 40х46х100см, айвори вайт",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1773/oct-00-main.webp",
@@ -64489,13 +64489,13 @@
         "assets/products/1773/oct-01.webp",
         "assets/products/1773/oct-02.webp"
       ],
-      "identitySha256": "d51d3ffaba6ebbdf2e967d118c9de60d8c5434052e76a23289f9c68a8a3123e3"
+      "identitySha256": "c27b84a7f61eaf799c81e126acfbf7146645440a4181e2954a06d505fed63dbf"
     },
     {
       "sourceId": "1777",
       "productId": "model-560",
       "name": "Стул Суртур/Surtur",
-      "article": null,
+      "article": "24403",
       "specs": "дерево вяз/ткань лен, черный/черный лен, 54х53х74см",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1777/oct-00-main.webp",
@@ -64524,13 +64524,13 @@
         "assets/products/1777/oct-01.webp",
         "assets/products/1777/oct-02.webp"
       ],
-      "identitySha256": "b7b9998025a034c4565719d660727363206513d076859384623bc22953259dd7"
+      "identitySha256": "f051cecb9c06f4d64ca77c2e0d715583e2d658ace227c4cd54668a9ff952f3a8"
     },
     {
       "sourceId": "1800",
       "productId": "model-561",
       "name": "Стул Бриз/Breeze (мод.4724)",
-      "article": null,
+      "article": "19185",
       "specs": "велюр/металл, 44х53х87см, коралловый (HLR44)/белый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1800/oct-00-main.webp",
@@ -64559,13 +64559,13 @@
         "assets/products/1800/oct-01.webp",
         "assets/products/1800/oct-02.webp"
       ],
-      "identitySha256": "ae07ccb21f8ff1761b7bc17eaddcb612be5220de40dc1afed8d789de6ba176e1"
+      "identitySha256": "aa4a78f7fa9b28dfa361b8098e5043f792199f90fb64b783905f27ea66f4211e"
     },
     {
       "sourceId": "1801",
       "productId": "model-561",
       "name": "Стул Бриз/Breeze (мод.4724)",
-      "article": null,
+      "article": "19336",
       "specs": "велюр/металл, 44х53х87см, бирюзовый (HLR60)/черный",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1801/oct-00-main.webp",
@@ -64594,7 +64594,7 @@
         "assets/products/1801/oct-01.webp",
         "assets/products/1801/oct-02.webp"
       ],
-      "identitySha256": "6880047533ba20eeb4d118ec9365b485a0139089db3dc0259e9f0b1f08c56153"
+      "identitySha256": "4cd6541ee1841887c79a6cf576989720c6a0a51778d523b69e6ee83b3ff20249"
     },
     {
       "sourceId": "1802",
@@ -64635,7 +64635,7 @@
       "sourceId": "1803",
       "productId": "model-561",
       "name": "Стул Бриз/Breeze (мод.4724)",
-      "article": null,
+      "article": "24672",
       "specs": "велюр/металл, 44х53х87см, темно-бирюзовый (HLR62)/черный",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1803/oct-00-main.webp",
@@ -64664,13 +64664,13 @@
         "assets/products/1803/oct-01.webp",
         "assets/products/1803/oct-02.webp"
       ],
-      "identitySha256": "0239d0d9885cde02c754005944e4c270733830e1d988f21f1deac7f3d9ce71b4"
+      "identitySha256": "089117c23873d15405d37f7de733737fa67cd6f8462e47692b1dd6f72c70fbae"
     },
     {
       "sourceId": "1822",
       "productId": "model-564",
       "name": "Кресло Медальон/Medalion (мод.922)",
-      "article": null,
+      "article": "11724",
       "specs": "пластик, 56,5х53,2х92,5см, бесцветный",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1822/oct-00-main.webp",
@@ -64711,7 +64711,7 @@
         "assets/products/1822/oct-05.webp",
         "assets/products/1822/oct-06.webp"
       ],
-      "identitySha256": "4bc9c4b146f59cdfe9fdbedd305146b20995f7e19271d2431332279dcdd4937e"
+      "identitySha256": "15960bf3c0c6730a09b93a8ffca66402ab63fb372b4f2f8cf44857b3fcc16295"
     },
     {
       "sourceId": "1852",
@@ -64860,7 +64860,7 @@
       "sourceId": "1870",
       "productId": "model-566",
       "name": "Кресло Дублин/Dublin (26)",
-      "article": null,
+      "article": "25904",
       "specs": "букле, коричневый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1870/oct-00-main.webp",
@@ -64901,7 +64901,7 @@
         "assets/products/1870/oct-05.webp",
         "assets/products/1870/oct-06.webp"
       ],
-      "identitySha256": "d626fbd357df61373fc9f63d2dbcfd48d25d5f557157e17cbc26066a24d85412"
+      "identitySha256": "cc40ac32c88710ad44e2e29c078d5c2420269ccbaa0866aab3b89a083e33b345"
     },
     {
       "sourceId": "1871",
@@ -64951,7 +64951,7 @@
       "sourceId": "1872",
       "productId": "model-568",
       "name": "Кресло Флаффи/Fluffy",
-      "article": null,
+      "article": "25656",
       "specs": "велюр/букле (HYP), бежевый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1872/oct-00-main.webp",
@@ -64992,7 +64992,7 @@
         "assets/products/1872/oct-05.webp",
         "assets/products/1872/oct-06.webp"
       ],
-      "identitySha256": "fe0887dec8bc6213a950e7bcc8e179a73b548712ed958c9392fd345655ded772"
+      "identitySha256": "55f0fabbcedf3aa5b0f65494e10b9f6e507ea11cf4d110e2031e0b19819bc48e"
     },
     {
       "sourceId": "1873",
@@ -65104,7 +65104,7 @@
       "sourceId": "1875",
       "productId": "model-568",
       "name": "Кресло Флаффи/Fluffy",
-      "article": null,
+      "article": "25909",
       "specs": "вельвет, оранжевый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1875/oct-00-main.webp",
@@ -65145,13 +65145,13 @@
         "assets/products/1875/oct-05.webp",
         "assets/products/1875/oct-06.webp"
       ],
-      "identitySha256": "e34287fe73a9c0f94e09647ead7fe48b65a0a2c51dcd6324162c385e980fcb26"
+      "identitySha256": "cac429a8c80e0b922c4bd717dcefff569e1bc0f6d2b26fd5ea9ccf5aec35b263"
     },
     {
       "sourceId": "1876",
       "productId": "model-568",
       "name": "Кресло Флаффи/Fluffy",
-      "article": null,
+      "article": "26038",
       "specs": "вельвет, бежевый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1876/oct-00-main.webp",
@@ -65192,13 +65192,13 @@
         "assets/products/1876/oct-05.webp",
         "assets/products/1876/oct-06.webp"
       ],
-      "identitySha256": "5d386a632ff0c328fb14cceababb10a6168ab687d26cc58e69c343ffc7f7a455"
+      "identitySha256": "feddcb0cfd6b60958faaa0138a9a523a465e493854a75bc6d66ffb7f5afe1a82"
     },
     {
       "sourceId": "1877",
       "productId": "model-568",
       "name": "Кресло Флаффи/Fluffy",
-      "article": null,
+      "article": "26039",
       "specs": "вельвет, серый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1877/oct-00-main.webp",
@@ -65239,13 +65239,13 @@
         "assets/products/1877/oct-05.webp",
         "assets/products/1877/oct-06.webp"
       ],
-      "identitySha256": "c9b1097de145cc60de4febb08fb76bfe8e8fea155242b9ee9629c8a02d56424a"
+      "identitySha256": "ea49bd19ab0a60b5cb1704180fbd701e7aaad831f57b970ff819192dffcbc099"
     },
     {
       "sourceId": "1880",
       "productId": "model-569",
       "name": "Кресло Селфи Металбл/Selfi Metalbl",
-      "article": null,
+      "article": "25049",
       "specs": "велюр, серый, 29",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1880/oct-00-main.webp",
@@ -65286,7 +65286,7 @@
         "assets/products/1880/oct-05.webp",
         "assets/products/1880/oct-06.webp"
       ],
-      "identitySha256": "cdea97bd330181d27affc4bbbadc31729c2bde475ff74caefa3f2a3857b3299c"
+      "identitySha256": "20612c085b236a030dd9dbf213ff3232cafadc7507853edcadea34bae1e142f8"
     },
     {
       "sourceId": "1887",
@@ -65386,7 +65386,7 @@
       "sourceId": "1891",
       "productId": "model-571",
       "name": "Кресло Альфа/Alpha",
-      "article": null,
+      "article": "24729",
       "specs": "иск. кожа, Brown (коричневый)",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1891/oct-00-main.webp",
@@ -65423,7 +65423,7 @@
         "assets/products/1891/oct-04.webp",
         "assets/products/1891/oct-05.webp"
       ],
-      "identitySha256": "f5e8a53d76cad86925f050999d202f5fb32ec16f2dc50bb0f695a71c34451110",
+      "identitySha256": "b60d604bf2ae08ea62eef4a7c38977e539837f7c2a8460c48a38081f84daf2a7",
       "rejectedBlobs": [
         "4082cfcd97d4abba213880b437e7c8eb86db8ecb",
         "4366a65f295af2843d10716abc5de2e94b4d9a3c"
@@ -66135,7 +66135,7 @@
       "sourceId": "1959",
       "productId": "model-583",
       "name": "Комплект 3 столика Secret de Maison Брахма/Brahma (мод. ND-009)",
-      "article": null,
+      "article": "13537",
       "specs": "массив манго/латунная чеканка, 56х36х50/41х30х45/24х24х40см, коричневый",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1959/oct-00-main.webp",
@@ -66164,7 +66164,7 @@
         "assets/products/1959/oct-00-main.webp",
         "assets/products/1959/oct-01.webp"
       ],
-      "identitySha256": "0669ac7d8a1a42f3dab809d7d0d56e44041e71c692708cf5a942ef1d3141bcfc",
+      "identitySha256": "72bdebcaf1cbdc11bd077da16225e50234524c85f1dfeedfb037a49d2d08da34",
       "normalPositionReview": {
         "coverBlob": "cbc16313647beec3616e0299729ee8a49ae73b35",
         "result": "complete-assembled-normal"
@@ -66174,7 +66174,7 @@
       "sourceId": "1960",
       "productId": "model-584",
       "name": "Столик Secret de Maison 3 Слона/3 Slona (мод. ND-005)",
-      "article": null,
+      "article": "13535",
       "specs": "массив манго/латунная чеканка, Д48х19см, черный/этническая роспись",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1960/oct-00-main.webp",
@@ -66203,7 +66203,7 @@
         "assets/products/1960/oct-01.webp",
         "assets/products/1960/oct-02.webp"
       ],
-      "identitySha256": "d3eb55962a55ba213911520bc5c0e3380052a00468760873d44a423c31acc8e9",
+      "identitySha256": "32e1ee4f45e47e01e8decd5d098944e85a55d059bf5825af1e656b636f9745c3",
       "normalPositionReview": {
         "coverBlob": "9601581b6d67b4c9949b42acadc65cdb476a5c8d",
         "result": "complete-assembled-normal"
@@ -66213,7 +66213,7 @@
       "sourceId": "1961",
       "productId": "model-585",
       "name": "Столик Secret de Maison Фумо/Fumo (мод. ND-027)",
-      "article": null,
+      "article": "14148",
       "specs": "массив манго/алюминий, 38х38х46см, коричневый/чеканка",
       "shard": "details/015.json",
       "previousPrimary": "assets/products/1961/oct-00-main.webp",
@@ -66242,7 +66242,7 @@
         "assets/products/1961/oct-01.webp",
         "assets/products/1961/oct-02.webp"
       ],
-      "identitySha256": "32b69457ae21564bf363f336fc2b3105e196ba60dceeb93c7879a0c839996f67",
+      "identitySha256": "a5c5eac5b321f4b32e108f2e5cd2101423f9aab8feb6fac6815389bef4d2cd18",
       "normalPositionReview": {
         "coverBlob": "31570833de128cddf8e3cde011945ca400908a98",
         "result": "complete-assembled-normal"

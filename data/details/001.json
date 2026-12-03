@@ -28,7 +28,8 @@
           "localImageCount": 3,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "185e32e0d875d0d0a957"
+          "mediaRevision": "185e32e0d875d0d0a957",
+          "article": "25522"
         },
         {
           "sourceId": 277,
@@ -2468,7 +2469,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "3f1891462df746b730b0"
+          "mediaRevision": "3f1891462df746b730b0",
+          "article": "21648"
         },
         {
           "sourceId": 550,
@@ -3390,7 +3392,8 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "49ec7e615680b555551b"
+          "mediaRevision": "49ec7e615680b555551b",
+          "article": "24302"
         },
         {
           "sourceId": 570,
@@ -3546,7 +3549,8 @@
             "view": "front-three-quarter",
             "gitBlobSha": "8347ca85935ec8fd5fbba113ce6d5fd600dc21bf",
             "wholeProduct": true
-          }
+          },
+          "article": "25570"
         }
       ]
     },
@@ -4383,7 +4387,8 @@
             }
           },
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "c1b2564e000b57f20afd"
+          "mediaRevision": "c1b2564e000b57f20afd",
+          "article": "24300"
         },
         {
           "sourceId": 612,
@@ -4504,7 +4509,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "9f2fdcb2bff430335cc7"
+          "mediaRevision": "9f2fdcb2bff430335cc7",
+          "article": "24816"
         },
         {
           "sourceId": 617,

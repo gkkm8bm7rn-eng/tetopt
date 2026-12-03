@@ -947,7 +947,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=19939",
           "photoBankEnrichedAt": "2026-10-08",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "f7696fe5abc08dc08cd7"
+          "mediaRevision": "f7696fe5abc08dc08cd7",
+          "article": "19939"
         }
       ]
     },
@@ -1385,7 +1386,8 @@
           "localImageCount": 4,
           "primaryImageStatus": "visual-audit-2026-12-02",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "8c75de17164e818d0c9b"
+          "mediaRevision": "8c75de17164e818d0c9b",
+          "article": "21240"
         }
       ]
     },
@@ -3197,7 +3199,8 @@
           "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25148",
           "photoBankEnrichedAt": "2026-10-08",
           "galleryVisuallyReviewed": true,
-          "mediaRevision": "d57e38c313d3d00c4f9f"
+          "mediaRevision": "d57e38c313d3d00c4f9f",
+          "article": "25148"
         }
       ]
     },

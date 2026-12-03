@@ -657,7 +657,8 @@
           "retailPrice": 37100,
           "primaryImage": "assets/products/1900/oct-00-main.webp",
           "label": "сетка · серый",
-          "mediaRevision": "0bcf8118cb60eaf60abe"
+          "mediaRevision": "0bcf8118cb60eaf60abe",
+          "article": "24858"
         },
         {
           "sourceId": 1901,
@@ -666,7 +667,8 @@
           "retailPrice": 37100,
           "primaryImage": "assets/products/1901/oct-00-main.webp",
           "label": "сетка · черный",
-          "mediaRevision": "1c42da61dcd4d576573a"
+          "mediaRevision": "1c42da61dcd4d576573a",
+          "article": "24859"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -1194,7 +1196,8 @@
           "retailPrice": 5590,
           "primaryImage": "assets/products/1821/oct-00-main.webp",
           "label": "светло-серый · HYP 07",
-          "mediaRevision": "14c891e715a341d1d035"
+          "mediaRevision": "14c891e715a341d1d035",
+          "article": "26190"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -2157,7 +2160,8 @@
           "retailPrice": 4270,
           "primaryImage": "assets/products/276/03.webp",
           "label": "ткань кор.-зол. 1505-9 · 44х42х89см",
-          "mediaRevision": "185e32e0d875d0d0a957"
+          "mediaRevision": "185e32e0d875d0d0a957",
+          "article": "25522"
         },
         {
           "sourceId": 277,
@@ -2568,7 +2572,8 @@
           "retailPrice": 8990,
           "primaryImage": "assets/products/1036/pb-photo-01.webp",
           "label": "серый · Botanica 08 cherry/29",
-          "mediaRevision": "f336df9d7c16d7b6f590"
+          "mediaRevision": "f336df9d7c16d7b6f590",
+          "article": "19029"
         },
         {
           "sourceId": 1027,
@@ -2720,7 +2725,8 @@
           "retailPrice": 4340,
           "primaryImage": "assets/products/1809/oct-00-main.webp",
           "label": "45х53х88см · темно-серый бархат 14/черный",
-          "mediaRevision": "d18b8a59257c1db6e273"
+          "mediaRevision": "d18b8a59257c1db6e273",
+          "article": "17252"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -3086,7 +3092,8 @@
           "retailPrice": 3780,
           "primaryImage": "assets/products/546/00-main.webp",
           "label": "3м7-147 · 49х50х93см",
-          "mediaRevision": "3f1891462df746b730b0"
+          "mediaRevision": "3f1891462df746b730b0",
+          "article": "21648"
         },
         {
           "sourceId": 550,
@@ -3503,7 +3510,8 @@
               "hex": "#356c5b"
             }
           },
-          "mediaRevision": "49ec7e615680b555551b"
+          "mediaRevision": "49ec7e615680b555551b",
+          "article": "24302"
         },
         {
           "sourceId": 570,
@@ -3573,7 +3581,8 @@
           "retailPrice": 4610,
           "primaryImage": "assets/products/584/01.webp",
           "label": "коричневый · 6",
-          "mediaRevision": "1a74f8b3c90d53eea2dc"
+          "mediaRevision": "1a74f8b3c90d53eea2dc",
+          "article": "25570"
         }
       ],
       "detailMediaRevision": "6f2c3feda06be51446a5"
@@ -4033,7 +4042,8 @@
               "hex": "#51657a"
             }
           },
-          "mediaRevision": "c1b2564e000b57f20afd"
+          "mediaRevision": "c1b2564e000b57f20afd",
+          "article": "24300"
         },
         {
           "sourceId": 612,
@@ -4084,7 +4094,8 @@
           "retailPrice": 4610,
           "primaryImage": "assets/products/616/00-main.webp",
           "label": "29 · 41х55х88см",
-          "mediaRevision": "9f2fdcb2bff430335cc7"
+          "mediaRevision": "9f2fdcb2bff430335cc7",
+          "article": "24816"
         },
         {
           "sourceId": 617,
@@ -4852,7 +4863,8 @@
           "retailPrice": 14490,
           "primaryImage": "assets/products/1865/oct-00-main.webp",
           "label": "лаванда · 18",
-          "mediaRevision": "0a65ff246b19a2eacb44"
+          "mediaRevision": "0a65ff246b19a2eacb44",
+          "article": "19377"
         },
         {
           "sourceId": 20027,
@@ -5640,7 +5652,8 @@
           "retailPrice": 3080,
           "primaryImage": "assets/products/1804/oct-00-main.webp",
           "label": "44х53х86см · светло-голубой HLR60/черный",
-          "mediaRevision": "26d920aed8eec1cf3ba9"
+          "mediaRevision": "26d920aed8eec1cf3ba9",
+          "article": "21206"
         },
         {
           "sourceId": 1805,
@@ -5649,7 +5662,8 @@
           "retailPrice": 3080,
           "primaryImage": "assets/products/1805/oct-00-main.webp",
           "label": "44х53х86см · кремовый HLR5/натуральный",
-          "mediaRevision": "60d6158f29f8a84ad25e"
+          "mediaRevision": "60d6158f29f8a84ad25e",
+          "article": "21215"
         }
       ],
       "detailMediaRevision": "5ea2c443fe2ede8ca64b"
@@ -7043,7 +7057,8 @@
           "retailPrice": 12920,
           "primaryImage": "assets/products/1087/pb-photo-01.webp",
           "label": "бордо/бордо · 36-7/13",
-          "mediaRevision": "1c247f461f768bb88f48"
+          "mediaRevision": "1c247f461f768bb88f48",
+          "article": "19518"
         },
         {
           "sourceId": 1088,
@@ -7376,7 +7391,8 @@
               "hex": "#171717"
             }
           },
-          "mediaRevision": "65e7af110d308a45807e"
+          "mediaRevision": "65e7af110d308a45807e",
+          "article": "14328"
         },
         {
           "sourceId": 469,
@@ -8224,7 +8240,8 @@
           "retailPrice": 5000,
           "primaryImage": "assets/products/198/00-main.webp",
           "label": "Многослойный березовый шпон · капучино/велюр бежевый",
-          "mediaRevision": "19abb3a246eb82e1bde3"
+          "mediaRevision": "19abb3a246eb82e1bde3",
+          "article": "21625"
         },
         {
           "sourceId": 199,
@@ -9090,7 +9107,8 @@
           "retailPrice": 4700,
           "primaryImage": "assets/products/798/00-main.webp",
           "label": "5х55х80см · прозрачный",
-          "mediaRevision": "a98b4e12dc938fef0497"
+          "mediaRevision": "a98b4e12dc938fef0497",
+          "article": "21123"
         },
         {
           "sourceId": 1834,
@@ -10735,7 +10753,8 @@
           "retailPrice": 4130,
           "primaryImage": "assets/products/1799/oct-00-main.webp",
           "label": "46х52х88см · пыльно-розовый/белый",
-          "mediaRevision": "f7696fe5abc08dc08cd7"
+          "mediaRevision": "f7696fe5abc08dc08cd7",
+          "article": "19939"
         }
       ],
       "detailMediaRevision": "efe120432d30ae8d4866"
@@ -10964,7 +10983,8 @@
           "retailPrice": 5000,
           "primaryImage": "assets/products/160/supplier-21240-256a48198705.webp",
           "label": "50х51х109см · белый 70029/ натуральный",
-          "mediaRevision": "8c75de17164e818d0c9b"
+          "mediaRevision": "8c75de17164e818d0c9b",
+          "article": "21240"
         }
       ],
       "detailMediaRevision": "efe120432d30ae8d4866"
@@ -11995,7 +12015,8 @@
           "retailPrice": 23100,
           "primaryImage": "assets/products/1861/oct-00-main.webp",
           "label": "серый/черный · KUB 05/TW-11/35",
-          "mediaRevision": "d57e38c313d3d00c4f9f"
+          "mediaRevision": "d57e38c313d3d00c4f9f",
+          "article": "25148"
         }
       ],
       "detailMediaRevision": "efe120432d30ae8d4866"
@@ -12083,7 +12104,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "396497b9510e3ae33931"
+          "mediaRevision": "396497b9510e3ae33931",
+          "article": "19272"
         },
         {
           "sourceId": 936,
@@ -12677,7 +12699,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "cf8d8e4d89f1a260c63d"
+          "mediaRevision": "cf8d8e4d89f1a260c63d",
+          "article": "21163"
         },
         {
           "sourceId": 1042,
@@ -12692,7 +12715,8 @@
               "hex": "#cbbb9f"
             }
           },
-          "mediaRevision": "5a5dcfe1d8fc81e8e8ed"
+          "mediaRevision": "5a5dcfe1d8fc81e8e8ed",
+          "article": "21164"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -12764,7 +12788,8 @@
           "retailPrice": 10780,
           "primaryImage": "assets/products/1044/pb-photo-01.webp",
           "label": "коричневый · 6/TW-24",
-          "mediaRevision": "1106b85ccef025678775"
+          "mediaRevision": "1106b85ccef025678775",
+          "article": "25035"
         },
         {
           "sourceId": 1046,
@@ -12834,7 +12859,8 @@
           "retailPrice": 14140,
           "primaryImage": "assets/products/72/00-main.webp",
           "label": "5см · дуб вотан/белый",
-          "mediaRevision": "ea26d09545ed2850f141"
+          "mediaRevision": "ea26d09545ed2850f141",
+          "article": "19130"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -13023,7 +13049,8 @@
           "retailPrice": 30310,
           "primaryImage": "assets/products/102/00-main.webp",
           "label": "130-160х75х75см · гранит тёмный/чёрный",
-          "mediaRevision": "16d11524a1e92b9fec63"
+          "mediaRevision": "16d11524a1e92b9fec63",
+          "article": "20626"
         },
         {
           "sourceId": 103,
@@ -13377,7 +13404,8 @@
           "retailPrice": 5000,
           "primaryImage": "assets/products/239/00-main.webp",
           "label": "Многослойный березовый шпон · коричневый/велюр бежевый",
-          "mediaRevision": "0f68066b6c478fa06bf7"
+          "mediaRevision": "0f68066b6c478fa06bf7",
+          "article": "21623"
         },
         {
           "sourceId": 240,
@@ -13655,7 +13683,8 @@
           "retailPrice": 6860,
           "primaryImage": "assets/products/1162/supplier-10729-cf9dd3a458df.webp",
           "label": "ткань · бирюзовый",
-          "mediaRevision": "ed488b2215ab8cc4da9f"
+          "mediaRevision": "ed488b2215ab8cc4da9f",
+          "article": "10729"
         },
         {
           "sourceId": 1164,
@@ -13664,7 +13693,8 @@
           "retailPrice": 7360,
           "primaryImage": "assets/products/1164/supplier-20516-4aca9b3ab583.webp",
           "label": "кож/зам · бирюзовый",
-          "mediaRevision": "5b0ca115f2cb254d83db"
+          "mediaRevision": "5b0ca115f2cb254d83db",
+          "article": "20516"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -13833,7 +13863,8 @@
           "retailPrice": 15260,
           "primaryImage": "assets/products/1052/pb-photo-01.webp",
           "label": "металлик/красный · 36/08",
-          "mediaRevision": "062e0d46c9308dd3eb89"
+          "mediaRevision": "062e0d46c9308dd3eb89",
+          "article": "13249"
         },
         {
           "sourceId": 1053,
@@ -13870,7 +13901,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "d95d4b51c030b21d1880"
+          "mediaRevision": "d95d4b51c030b21d1880",
+          "article": "25439"
         },
         {
           "sourceId": 1055,
@@ -13885,7 +13917,8 @@
               "hex": "#8b8b86"
             }
           },
-          "mediaRevision": "000c008aec331157eb9a"
+          "mediaRevision": "000c008aec331157eb9a",
+          "article": "25440"
         }
       ],
       "detailMediaRevision": "bae8aa9d8a0bfdfb00d1"
@@ -14464,7 +14497,8 @@
           "retailPrice": 12740,
           "primaryImage": "assets/products/1885/oct-00-main.webp",
           "label": "синий · 32",
-          "mediaRevision": "f4c78cc2d424108f2da9"
+          "mediaRevision": "f4c78cc2d424108f2da9",
+          "article": "25815"
         }
       ],
       "detailMediaRevision": "60aca4efc178014ec07d"
@@ -15242,7 +15276,8 @@
           "retailPrice": 19650,
           "primaryImage": "assets/products/1776/oct-00-main.webp",
           "label": "груша №3 · 42х45х78см",
-          "mediaRevision": "85cd730212e2c6e71dfc"
+          "mediaRevision": "85cd730212e2c6e71dfc",
+          "article": "24415"
         }
       ],
       "detailMediaRevision": "4e5d3804e343c6280dec"
@@ -15391,7 +15426,8 @@
           "retailPrice": 25650,
           "primaryImage": "assets/products/1775/oct-00-main.webp",
           "label": "42х45х85см · груша №3",
-          "mediaRevision": "0ede3ca2fc681f260563"
+          "mediaRevision": "0ede3ca2fc681f260563",
+          "article": "24400"
         }
       ],
       "detailMediaRevision": "4e5d3804e343c6280dec"
@@ -15543,7 +15579,8 @@
           "retailPrice": 68000,
           "primaryImage": "assets/products/1662/00-main.webp",
           "label": "51х61х88см · коричневый",
-          "mediaRevision": "f72595f2858639d0d658"
+          "mediaRevision": "f72595f2858639d0d658",
+          "article": "11473"
         }
       ],
       "detailMediaRevision": "4e5d3804e343c6280dec"
@@ -15591,7 +15628,8 @@
           "retailPrice": 69400,
           "primaryImage": "assets/products/1689/00-main.webp",
           "label": "45х45х95см · серый/античный серый",
-          "mediaRevision": "33ddb53a5a57829e4e94"
+          "mediaRevision": "33ddb53a5a57829e4e94",
+          "article": "20385"
         }
       ],
       "detailMediaRevision": "4e5d3804e343c6280dec"
@@ -15818,7 +15856,8 @@
           "retailPrice": 27400,
           "primaryImage": "assets/products/1664/00-main.webp",
           "label": "47х45х79см · коричневый",
-          "mediaRevision": "781e247818d5a424828d"
+          "mediaRevision": "781e247818d5a424828d",
+          "article": "10630"
         }
       ],
       "detailMediaRevision": "4e5d3804e343c6280dec"
@@ -16427,7 +16466,8 @@
           "retailPrice": 35560,
           "primaryImage": "assets/products/1338/02.webp",
           "label": "матрац 182х119см · ткань серо-бежевая 3м 16/2",
-          "mediaRevision": "9c424ead2f9410722113"
+          "mediaRevision": "9c424ead2f9410722113",
+          "article": "25285"
         },
         {
           "sourceId": 1343,
@@ -16658,7 +16698,8 @@
           "retailPrice": 35560,
           "primaryImage": "assets/products/1340/00-main.webp",
           "label": "матрац 182х119см · ткань серо-бежевая 3м 16/2",
-          "mediaRevision": "83e773d73e30a8656ecc"
+          "mediaRevision": "83e773d73e30a8656ecc",
+          "article": "25287"
         },
         {
           "sourceId": 1344,
@@ -16678,7 +16719,8 @@
           "retailPrice": 32320,
           "primaryImage": "assets/products/1927/oct-00-main.webp",
           "label": "ткань · старт",
-          "mediaRevision": "7284b1642d56fd4dd6ce"
+          "mediaRevision": "7284b1642d56fd4dd6ce",
+          "article": "5774"
         },
         {
           "sourceId": 1928,
@@ -16687,7 +16729,8 @@
           "retailPrice": 32320,
           "primaryImage": "assets/products/1928/oct-00-main.webp",
           "label": "ткань · старт",
-          "mediaRevision": "17d03056ee6f2e2b1556"
+          "mediaRevision": "17d03056ee6f2e2b1556",
+          "article": "6803"
         },
         {
           "sourceId": 1929,
@@ -16696,7 +16739,8 @@
           "retailPrice": 32320,
           "primaryImage": "assets/products/1929/oct-00-main.webp",
           "label": "ткань · старт",
-          "mediaRevision": "78b2897dce58b8d30ff0"
+          "mediaRevision": "78b2897dce58b8d30ff0",
+          "article": "8194"
         }
       ],
       "detailMediaRevision": "0ba8b63a7126f68c0ce4"
@@ -16804,7 +16848,8 @@
           "retailPrice": 19590,
           "primaryImage": "assets/products/1345/00-main.webp",
           "label": "коньячный · ткань старт",
-          "mediaRevision": "f7c23b3280a45c9bda67"
+          "mediaRevision": "f7c23b3280a45c9bda67",
+          "article": "5898"
         },
         {
           "sourceId": 1358,
@@ -16835,7 +16880,8 @@
           "retailPrice": 19590,
           "primaryImage": "assets/products/1346/00-main.webp",
           "label": "медовый · ткань старт",
-          "mediaRevision": "eaaa7a4ff5675b90eccc"
+          "mediaRevision": "eaaa7a4ff5675b90eccc",
+          "article": "6804"
         },
         {
           "sourceId": 1359,
@@ -16872,7 +16918,8 @@
               "hex": "#76533e"
             }
           },
-          "mediaRevision": "959eb975af375965039b"
+          "mediaRevision": "959eb975af375965039b",
+          "article": "7223"
         },
         {
           "sourceId": 1349,
@@ -16949,7 +16996,8 @@
               "hex": "#76563e"
             }
           },
-          "mediaRevision": "4dbd9b487e4b4c9ba650"
+          "mediaRevision": "4dbd9b487e4b4c9ba650",
+          "article": "10889"
         },
         {
           "sourceId": 1360,
@@ -17208,7 +17256,8 @@
           "retailPrice": 90,
           "primaryImage": "assets/products/1423/supplier-2038-a3e297c73b4f.webp",
           "label": "натур. кожа · тёмно-коричневый",
-          "mediaRevision": "616af26effbd3fb1d7d1"
+          "mediaRevision": "616af26effbd3fb1d7d1",
+          "article": "2038"
         },
         {
           "sourceId": 1425,
@@ -17217,7 +17266,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1425/01.webp",
           "label": "коричневый · 1811-5",
-          "mediaRevision": "4b532bd825ca078ce15c"
+          "mediaRevision": "4b532bd825ca078ce15c",
+          "article": "13844"
         },
         {
           "sourceId": 1428,
@@ -17226,7 +17276,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1428/02.webp",
           "label": "57х3х0 · 5см",
-          "mediaRevision": "e7238edc1c5ebf1d6db4"
+          "mediaRevision": "e7238edc1c5ebf1d6db4",
+          "article": "13847"
         },
         {
           "sourceId": 1424,
@@ -17235,7 +17286,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1424/02.webp",
           "label": "57х3х0 · 5см",
-          "mediaRevision": "6280ded18abaa9f0d772"
+          "mediaRevision": "6280ded18abaa9f0d772",
+          "article": "8932"
         },
         {
           "sourceId": 1426,
@@ -17244,7 +17296,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1426/02.webp",
           "label": "57х3х0 · 5см",
-          "mediaRevision": "5edd6579d5ef34727b22"
+          "mediaRevision": "5edd6579d5ef34727b22",
+          "article": "13845"
         },
         {
           "sourceId": 1430,
@@ -17253,7 +17306,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1430/01.webp",
           "label": "57х3х0 · 5см",
-          "mediaRevision": "e756dc827d0d89e228a0"
+          "mediaRevision": "e756dc827d0d89e228a0",
+          "article": "25750"
         },
         {
           "sourceId": 1427,
@@ -17262,7 +17316,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1427/02.webp",
           "label": "57х3х0 · 5см",
-          "mediaRevision": "93e6e610f6f1e07e3155"
+          "mediaRevision": "93e6e610f6f1e07e3155",
+          "article": "13846"
         },
         {
           "sourceId": 1429,
@@ -17271,7 +17326,8 @@
           "retailPrice": 30,
           "primaryImage": "assets/products/1429/02.webp",
           "label": "57х3х0 · 5см",
-          "mediaRevision": "7cc9a3f6a8bf9c2bcbb5"
+          "mediaRevision": "7cc9a3f6a8bf9c2bcbb5",
+          "article": "25288"
         }
       ],
       "detailMediaRevision": "0ba8b63a7126f68c0ce4"
@@ -17368,7 +17424,8 @@
           "retailPrice": 29040,
           "primaryImage": "assets/products/1377/02.webp",
           "label": "медовый · ткань старт",
-          "mediaRevision": "be44dd73ce7ca5ef9654"
+          "mediaRevision": "be44dd73ce7ca5ef9654",
+          "article": "6808"
         },
         {
           "sourceId": 1390,
@@ -17410,7 +17467,8 @@
           "retailPrice": 29040,
           "primaryImage": "assets/products/1379/00-main.webp",
           "label": "пекан орех · ткань старт",
-          "mediaRevision": "14063ae1cc513334084e"
+          "mediaRevision": "14063ae1cc513334084e",
+          "article": "12626"
         },
         {
           "sourceId": 1391,
@@ -17441,7 +17499,8 @@
           "retailPrice": 29040,
           "primaryImage": "assets/products/1932/oct-00-main.webp",
           "label": "коньячный · ткань старт",
-          "mediaRevision": "0380f0e9b723ef47af52"
+          "mediaRevision": "0380f0e9b723ef47af52",
+          "article": "5773"
         },
         {
           "sourceId": 1933,
@@ -17807,7 +17866,8 @@
           "retailPrice": 35000,
           "primaryImage": "assets/products/100/00-main.webp",
           "label": "черный · 110х110х75см",
-          "mediaRevision": "a76eb98ab82ae09456d8"
+          "mediaRevision": "a76eb98ab82ae09456d8",
+          "article": "20595"
         }
       ],
       "detailMediaRevision": "0ba8b63a7126f68c0ce4"
@@ -17965,7 +18025,8 @@
           "retailPrice": 4700,
           "primaryImage": "assets/products/691/supplier-14173-664d09640e6c.webp",
           "label": "5 · серый",
-          "mediaRevision": "ffe909340e03420abda8"
+          "mediaRevision": "ffe909340e03420abda8",
+          "article": "14173"
         },
         {
           "sourceId": 690,
@@ -17994,7 +18055,8 @@
           "retailPrice": 6610,
           "primaryImage": "assets/products/1290/00-main.webp",
           "label": "concrete/серый цемент",
-          "mediaRevision": "232b332791c3cdfebf25"
+          "mediaRevision": "232b332791c3cdfebf25",
+          "article": "15245"
         }
       ],
       "detailMediaRevision": "55b1ea55fbd3a910ca61"
@@ -19916,7 +19978,8 @@
           "retailPrice": 141000,
           "primaryImage": "assets/products/1687/00-main.webp",
           "label": "102х50х100см · античный серый/серый",
-          "mediaRevision": "847b73f7210e2835e5bf"
+          "mediaRevision": "847b73f7210e2835e5bf",
+          "article": "20387"
         }
       ],
       "detailMediaRevision": "8c1fbc0eb64eef6c36d4"
@@ -21122,7 +21185,8 @@
           "retailPrice": 7400,
           "primaryImage": "assets/products/1546/01.webp",
           "label": "5см · серебряный",
-          "mediaRevision": "5d124188e9c4ac8192fb"
+          "mediaRevision": "5d124188e9c4ac8192fb",
+          "article": "20296"
         },
         {
           "sourceId": 1547,
@@ -21131,7 +21195,8 @@
           "retailPrice": 7400,
           "primaryImage": "assets/products/1547/01.webp",
           "label": "5см · золотой",
-          "mediaRevision": "557c004cc4d632b898df"
+          "mediaRevision": "557c004cc4d632b898df",
+          "article": "20297"
         }
       ],
       "detailMediaRevision": "35915e3a3196474c4b3c"
@@ -21256,7 +21321,8 @@
               "hex": "#b99b71"
             }
           },
-          "mediaRevision": "7a27faa9549312f40f74"
+          "mediaRevision": "7a27faa9549312f40f74",
+          "article": "12771"
         }
       ],
       "detailMediaRevision": "35915e3a3196474c4b3c"
@@ -21304,7 +21370,8 @@
           "retailPrice": 191080,
           "primaryImage": "assets/products/1439/00-main.webp",
           "label": "200х100х78см · серый/натуральный",
-          "mediaRevision": "eab1339bb9601e63a5de"
+          "mediaRevision": "eab1339bb9601e63a5de",
+          "article": "11968"
         }
       ],
       "detailMediaRevision": "35915e3a3196474c4b3c"
@@ -21719,7 +21786,8 @@
           "retailPrice": 5200,
           "primaryImage": "assets/products/1541/00-main.webp",
           "label": "5см · серебряный",
-          "mediaRevision": "be4ab15f97edaf38ccd3"
+          "mediaRevision": "be4ab15f97edaf38ccd3",
+          "article": "20286"
         }
       ],
       "detailMediaRevision": "878d07067728ef9dc15b"
@@ -22039,7 +22107,8 @@
           "retailPrice": 11600,
           "primaryImage": "assets/products/1632/00-main.webp",
           "label": "30х30х12/25х25х10/20х20х8см · бежевый",
-          "mediaRevision": "e5cec3f319ff86386775"
+          "mediaRevision": "e5cec3f319ff86386775",
+          "article": "20447"
         }
       ],
       "detailMediaRevision": "878d07067728ef9dc15b"
@@ -22065,7 +22134,8 @@
               "hex": "#f5f3ee"
             }
           },
-          "mediaRevision": "2d3bb05d1bb0b152e1e2"
+          "mediaRevision": "2d3bb05d1bb0b152e1e2",
+          "article": "15041"
         }
       ],
       "detailMediaRevision": "878d07067728ef9dc15b"
@@ -22875,7 +22945,8 @@
           "retailPrice": 3200,
           "primaryImage": "assets/products/1528/02.webp",
           "label": "14х10х16см · белая платина/античный белый",
-          "mediaRevision": "88a8cfa36c32fe203cda"
+          "mediaRevision": "88a8cfa36c32fe203cda",
+          "article": "20264"
         }
       ],
       "detailMediaRevision": "347dac8d53fa1eb39397"
@@ -23087,7 +23158,8 @@
               "hex": "#171717"
             }
           },
-          "mediaRevision": "22ae734da6ffdb353c4b"
+          "mediaRevision": "22ae734da6ffdb353c4b",
+          "article": "20395"
         }
       ],
       "detailMediaRevision": "347dac8d53fa1eb39397"
@@ -23113,7 +23185,8 @@
               "hex": "#171717"
             }
           },
-          "mediaRevision": "0eb1bb031ba93367e62a"
+          "mediaRevision": "0eb1bb031ba93367e62a",
+          "article": "20394"
         }
       ],
       "detailMediaRevision": "347dac8d53fa1eb39397"
@@ -23205,7 +23278,8 @@
           "retailPrice": 6600,
           "primaryImage": "assets/products/1634/01.webp",
           "label": "ткань хлопок · 50х50см",
-          "mediaRevision": "df2949b0f65d6a1c5307"
+          "mediaRevision": "df2949b0f65d6a1c5307",
+          "article": "10269"
         }
       ],
       "detailMediaRevision": "347dac8d53fa1eb39397"
@@ -23504,7 +23578,8 @@
           "retailPrice": 43200,
           "primaryImage": "assets/products/1590/00-main.webp",
           "label": "80х80х20см · синий",
-          "mediaRevision": "97438cc19d4344a86e75"
+          "mediaRevision": "97438cc19d4344a86e75",
+          "article": "13065"
         }
       ],
       "detailMediaRevision": "6f96f4353a1afc67a598"
@@ -23818,7 +23893,8 @@
           "retailPrice": 1000,
           "primaryImage": "assets/products/1581/02.webp",
           "label": "керамика · Д23см",
-          "mediaRevision": "cedc48aa6b09e18ac726"
+          "mediaRevision": "cedc48aa6b09e18ac726",
+          "article": "11397"
         }
       ],
       "detailMediaRevision": "6f96f4353a1afc67a598"
@@ -23838,7 +23914,8 @@
           "retailPrice": 800,
           "primaryImage": "assets/products/1582/01.webp",
           "label": "Д8х11 · 3см",
-          "mediaRevision": "ea4cbe47b365591ad5da"
+          "mediaRevision": "ea4cbe47b365591ad5da",
+          "article": "11528"
         }
       ],
       "detailMediaRevision": "6f96f4353a1afc67a598"
@@ -23858,7 +23935,8 @@
           "retailPrice": 1000,
           "primaryImage": "assets/products/1584/02.webp",
           "label": "стекло · Д19см",
-          "mediaRevision": "43df4b3cd8c0985ca5bb"
+          "mediaRevision": "43df4b3cd8c0985ca5bb",
+          "article": "11542"
         }
       ],
       "detailMediaRevision": "6f96f4353a1afc67a598"
@@ -24043,7 +24121,8 @@
           "retailPrice": 24600,
           "primaryImage": "assets/products/1737/oct-00-main.webp",
           "label": "60х75см · темный орех №5",
-          "mediaRevision": "f7bab4fff9b1503e2b95"
+          "mediaRevision": "f7bab4fff9b1503e2b95",
+          "article": "20500"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24209,7 +24288,8 @@
           "retailPrice": 6010,
           "primaryImage": "assets/products/1770/oct-00-main.webp",
           "label": "слоновая кость · ткань серая",
-          "mediaRevision": "7c48d8b14062969e210f"
+          "mediaRevision": "7c48d8b14062969e210f",
+          "article": "20121"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24229,7 +24309,8 @@
           "retailPrice": 15120,
           "primaryImage": "assets/products/1772/oct-00-main.webp",
           "label": "40х46х100см · коричневый",
-          "mediaRevision": "28e55dddc932e2032007"
+          "mediaRevision": "28e55dddc932e2032007",
+          "article": "20654"
         },
         {
           "sourceId": 1773,
@@ -24238,7 +24319,8 @@
           "retailPrice": 17920,
           "primaryImage": "assets/products/1773/oct-00-main.webp",
           "label": "40х46х100см · айвори вайт",
-          "mediaRevision": "9fcef7d13a19319443b3"
+          "mediaRevision": "9fcef7d13a19319443b3",
+          "article": "20666"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24258,7 +24340,8 @@
           "retailPrice": 34650,
           "primaryImage": "assets/products/1777/oct-00-main.webp",
           "label": "черный/черный лен · 54х53х74см",
-          "mediaRevision": "9b66465d5e70cd8c7ba3"
+          "mediaRevision": "9b66465d5e70cd8c7ba3",
+          "article": "24403"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24278,7 +24361,8 @@
           "retailPrice": 3080,
           "primaryImage": "assets/products/1800/oct-00-main.webp",
           "label": "44х53х87см · коралловый (HLR44)/белый",
-          "mediaRevision": "7dee09193fd7d057ceba"
+          "mediaRevision": "7dee09193fd7d057ceba",
+          "article": "19185"
         },
         {
           "sourceId": 1801,
@@ -24287,7 +24371,8 @@
           "retailPrice": 3080,
           "primaryImage": "assets/products/1801/oct-00-main.webp",
           "label": "44х53х87см · бирюзовый (HLR60)/черный",
-          "mediaRevision": "edc62aa3cd1257107e5b"
+          "mediaRevision": "edc62aa3cd1257107e5b",
+          "article": "19336"
         },
         {
           "sourceId": 1802,
@@ -24307,7 +24392,8 @@
           "retailPrice": 3080,
           "primaryImage": "assets/products/1803/oct-00-main.webp",
           "label": "44х53х87см · темно-бирюзовый (HLR62)/черный",
-          "mediaRevision": "83cc97c34419c0d5bc82"
+          "mediaRevision": "83cc97c34419c0d5bc82",
+          "article": "24672"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24327,7 +24413,8 @@
           "retailPrice": 10500,
           "primaryImage": "assets/products/1822/oct-00-main.webp",
           "label": "5см · бесцветный",
-          "mediaRevision": "448eb62deeae01c955ee"
+          "mediaRevision": "448eb62deeae01c955ee",
+          "article": "11724"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24395,7 +24482,8 @@
           "retailPrice": 14840,
           "primaryImage": "assets/products/1870/oct-00-main.webp",
           "label": "букле · коричневый",
-          "mediaRevision": "3e90a18a5a38c12ef493"
+          "mediaRevision": "3e90a18a5a38c12ef493",
+          "article": "25904"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24437,7 +24525,8 @@
           "retailPrice": 14700,
           "primaryImage": "assets/products/1872/oct-00-main.webp",
           "label": "велюр/букле (HYP) · бежевый",
-          "mediaRevision": "df695786076f0c0232b6"
+          "mediaRevision": "df695786076f0c0232b6",
+          "article": "25656"
         },
         {
           "sourceId": 1873,
@@ -24472,7 +24561,8 @@
           "retailPrice": 14700,
           "primaryImage": "assets/products/1875/oct-00-main.webp",
           "label": "вельвет · оранжевый",
-          "mediaRevision": "1f9eaf52bbab586bab43"
+          "mediaRevision": "1f9eaf52bbab586bab43",
+          "article": "25909"
         },
         {
           "sourceId": 1876,
@@ -24481,7 +24571,8 @@
           "retailPrice": 14700,
           "primaryImage": "assets/products/1876/oct-00-main.webp",
           "label": "вельвет · бежевый",
-          "mediaRevision": "f019a182201ee1ce61e6"
+          "mediaRevision": "f019a182201ee1ce61e6",
+          "article": "26038"
         },
         {
           "sourceId": 1877,
@@ -24490,7 +24581,8 @@
           "retailPrice": 14700,
           "primaryImage": "assets/products/1877/oct-00-main.webp",
           "label": "вельвет · серый",
-          "mediaRevision": "d0fa267bdd6bb20ab001"
+          "mediaRevision": "d0fa267bdd6bb20ab001",
+          "article": "26039"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24510,7 +24602,8 @@
           "retailPrice": 10220,
           "primaryImage": "assets/products/1880/oct-00-main.webp",
           "label": "серый · 29",
-          "mediaRevision": "71e6af5b195ebe954dea"
+          "mediaRevision": "71e6af5b195ebe954dea",
+          "article": "25049"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24563,7 +24656,8 @@
           "retailPrice": 14770,
           "primaryImage": "assets/products/1891/oct-00-main.webp",
           "label": "иск. кожа · Brown (коричневый)",
-          "mediaRevision": "5f3f2c1f2e988b2e438b"
+          "mediaRevision": "5f3f2c1f2e988b2e438b",
+          "article": "24729"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24864,7 +24958,8 @@
           "retailPrice": 29200,
           "primaryImage": "assets/products/1959/oct-02.webp",
           "label": "56х36х50/41х30х45/24х24х40см · коричневый",
-          "mediaRevision": "494e70464650e78f6e11"
+          "mediaRevision": "494e70464650e78f6e11",
+          "article": "13537"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24884,7 +24979,8 @@
           "retailPrice": 19000,
           "primaryImage": "assets/products/1960/oct-00-main.webp",
           "label": "Д48х19см · черный/этническая роспись",
-          "mediaRevision": "cc2fe083a0573f5051aa"
+          "mediaRevision": "cc2fe083a0573f5051aa",
+          "article": "13535"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
@@ -24904,7 +25000,8 @@
           "retailPrice": 18000,
           "primaryImage": "assets/products/1961/oct-00-main.webp",
           "label": "38х38х46см · коричневый/чеканка",
-          "mediaRevision": "14c8f83c3b5b3fe75a32"
+          "mediaRevision": "14c8f83c3b5b3fe75a32",
+          "article": "14148"
         }
       ],
       "detailMediaRevision": "6844043e6f18e38b1788"
