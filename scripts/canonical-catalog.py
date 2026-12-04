@@ -13,6 +13,7 @@ from catalog_policy import ROOT, load, validate
 INDEX = "data/catalog-index.json"
 CATEGORIES = "data/category-assignments.json"
 POLICY = "data/catalog-policy.json"
+MERCHANDISING = "merchandising.json"
 
 def without(doc, key):
     return {k:v for k,v in doc.items() if k != key}
@@ -30,7 +31,7 @@ def order_map(items, key):
     return result
 
 def source_documents():
-    paths = [INDEX, CATEGORIES, POLICY] + [
+    paths = [INDEX, CATEGORIES, POLICY, MERCHANDISING] + [
         p.relative_to(ROOT).as_posix() for p in sorted((ROOT/"data/details").glob("*.json"))]
     return {p:load(ROOT/p) for p in paths}
 
@@ -61,7 +62,8 @@ def pack(docs):
         raise ValueError("Unrepresented detail model")
     return {"schemaVersion":1,"kind":"tetopt-canonical-catalog",
             "indexMeta":without(index,"products"),"shards":shard_meta,"models":models,
-            "categories":docs[CATEGORIES],"policy":docs[POLICY]}
+            "categories":docs[CATEGORIES],"policy":docs[POLICY],
+            "merchandising":docs[MERCHANDISING]}
 
 def compile_bundle(bundle):
     if bundle["schemaVersion"]!=1 or bundle["kind"]!="tetopt-canonical-catalog":
@@ -90,7 +92,8 @@ def compile_bundle(bundle):
             raise ValueError("Invalid variant order "+mid)
         index["products"].append({**im,"variants":[projected[sid] for sid in order]})
         by_shard[shard][mid] = {**dm,"variants":fulls}
-    docs = {INDEX:index,CATEGORIES:bundle["categories"],POLICY:bundle["policy"]}
+    docs = {INDEX:index,CATEGORIES:bundle["categories"],POLICY:bundle["policy"],
+            MERCHANDISING:bundle["merchandising"]}
     for p,s in bundle["shards"].items():
         if len(s["modelOrder"])!=len(by_shard[p]) or set(s["modelOrder"])!=set(by_shard[p]):
             raise ValueError("Invalid shard model membership "+p)
@@ -141,7 +144,7 @@ def main():
         docs = compile_bundle(bundle)
         # Reject malformed shard paths before any writes.
         import re
-        if any(p not in {INDEX,CATEGORIES,POLICY} and
+        if any(p not in {INDEX,CATEGORIES,POLICY,MERCHANDISING} and
                not re.fullmatch(r"data/details/[0-9]+\.json",p) for p in docs):
             raise ValueError("Invalid compiled path")
         out.mkdir(parents=True)

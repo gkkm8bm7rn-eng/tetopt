@@ -63,7 +63,7 @@ def snapshot(read, shard_paths):
         add(path + "/metadata", {k:v for k,v in d.items() if k != "products"})
         for mid,m in d["products"].items():
             model(path + "/model/" + mid, m)
-    for path in ("data/catalog-policy.json", "data/category-assignments.json"):
+    for path in ("data/catalog-policy.json", "data/category-assignments.json", "merchandising.json"):
         add(path, read(path))
     # Legacy file is not a source of truth, but its existing records must not
     # silently regress, disappear, or be regrouped during a commercial import.
@@ -117,6 +117,7 @@ def self_test():
             paths[0]:{"products":{"m":m}},
             "data/catalog-policy.json":{"aliases":{}},
             "data/category-assignments.json":{"assignments":{"1":["a"]}},
+            "merchandising.json":{"order":["m"]},
             "catalog.json":{"products":[m]}}
     a, _ = snapshot(docs.__getitem__, paths)
     candidate = deepcopy(docs)
@@ -129,6 +130,7 @@ def self_test():
         "model-id": lambda d: d["data/catalog-index.json"]["products"][0].update(id="other"),
         "article": lambda d: d["data/catalog-index.json"]["products"][0]["variants"][0].update(article="X"),
         "gallery": lambda d: d[paths[0]]["products"]["m"]["variants"][0]["images"].reverse(),
+        "merchandising": lambda d: d["merchandising.json"]["order"].append("other"),
         "category": lambda d: d["data/category-assignments.json"]["assignments"].update({"1":["b"]}),
         "exclusion": lambda d: d["data/catalog-policy.json"]["aliases"].update({"1":2}),
         "delete": lambda d: d["data/catalog-index.json"]["products"][0]["variants"].pop(),
