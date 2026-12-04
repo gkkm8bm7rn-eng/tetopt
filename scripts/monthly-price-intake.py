@@ -15,10 +15,42 @@ import xml.etree.ElementTree as ET
 import zipfile
 from catalog_policy import ROOT, POLICY, load, validate
 
-RULE_VERSION = "2026-11-28-v1"
-# Owner's previously archived TETOpt article; keep out of intake even though
-# the published catalog-policy.json currently lacks this explicit entry.
-ARCHIVED_ARTICLES = {"15068"}
+RULE_KEYS = {"schemaVersion","version","wholesaleRegularFactor","wholesalePromoFactor",
+             "designerRegularFactor","designerPromoFactor","wholesaleRound","designerRound",
+             "stepRub","extraExcludedArticles"}
+ROUND_MODES = {"ceil":ROUND_CEILING,"half_up":ROUND_HALF_UP}
+
+def validate_rules(doc):
+    if not isinstance(doc,dict) or set(doc)!=RULE_KEYS or type(doc["schemaVersion"]) is not int or doc["schemaVersion"]!=1:
+        raise ValueError("Invalid private pricing rules schema")
+    if not isinstance(doc["version"],str) or not doc["version"].strip():
+        raise ValueError("Missing pricing rule version")
+    result=dict(doc)
+    for k in ("wholesaleRegularFactor","wholesalePromoFactor","designerRegularFactor","designerPromoFactor"):
+        if not isinstance(doc[k],str):
+            raise ValueError("Price factors must be decimal strings")
+        try:
+            n=Decimal(doc[k])
+        except InvalidOperation as exc:
+            raise ValueError("Invalid price factor") from exc
+        if not n.is_finite() or not 0<n<=10:
+            raise ValueError("Invalid price factor range")
+        result[k]=n
+    if doc["wholesaleRound"] not in ROUND_MODES or doc["designerRound"] not in ROUND_MODES:
+        raise ValueError("Invalid rounding mode")
+    if type(doc["stepRub"]) is not int or not 0<doc["stepRub"]<=1000:
+        raise ValueError("Invalid rounding step")
+    extra=doc["extraExcludedArticles"]
+    if not isinstance(extra,list) or any(not isinstance(a,str) or not re.fullmatch(r"[0-9]+",a) for a in extra) or len(set(extra))!=len(extra):
+        raise ValueError("Invalid extra exclusions")
+    return result
+
+def private_rules(path):
+    resolved=path.resolve()
+    if resolved==ROOT or ROOT in resolved.parents:
+        raise ValueError("Pricing rules must remain outside public checkout")
+    return validate_rules(load(resolved))
+
 HEADERS = {
     "article": ("артикул",),
     "name": ("наименование товара",),
@@ -62,10 +94,10 @@ def money(value, optional=False):
     # December workbook uses zero in optional promo columns for no promotion.
     return None if n==0 else n
 
-def round10(n, mode):
-    return int((n/Decimal(10)).to_integral_value(rounding=mode)*10)
+def round_price(n, mode, step):
+    return int((n/Decimal(step)).to_integral_value(rounding=mode)*step)
 
-def calculate(row):
+def calculate(row, pricing):
     w=money(row.get("wholesale"))
     wp=money(row.get("wholesalePromo"), optional=True)
     r=money(row.get("retail"))
@@ -76,8 +108,11 @@ def calculate(row):
         raise ValueError("Wholesale promotion exceeds regular wholesale")
     if rp is not None and rp>r:
         raise ValueError("Retail promotion exceeds regular retail")
-    opt=round10((wp if wp is not None else w)*Decimal("1.15"),ROUND_CEILING)
-    designer=round10((rp*Decimal("0.90")) if rp is not None else r*Decimal("0.85"),ROUND_HALF_UP)
+    step=pricing["stepRub"]
+    opt=round_price((wp if wp is not None else w)*pricing["wholesalePromoFactor" if wp is not None else "wholesaleRegularFactor"],
+                    ROUND_MODES[pricing["wholesaleRound"]],step)
+    designer=round_price((rp if rp is not None else r)*pricing["designerPromoFactor" if rp is not None else "designerRegularFactor"],
+                         ROUND_MODES[pricing["designerRound"]],step)
     if not 0<opt<r or not 0<designer<r:
         raise ValueError("Calculated price not strictly between zero and ordinary retail")
     return {"wholesaleSite":{"price":opt,"referenceRetail":int(r),
@@ -156,13 +191,13 @@ def catalog_records():
             records.append({**v,"modelId":m["id"],"modelName":m["name"]})
     return records
 
-def plan(rows, records, rules):
+def plan(rows, records, rules, pricing):
     by_article=defaultdict(list)
     by_identity=defaultdict(list)
     unbound_names=defaultdict(list)
     by_photo=defaultdict(list)
     aliases=rules["aliases"]
-    excluded=set(map(str,rules["excludedArticles"]))|ARCHIVED_ARTICLES
+    excluded=set(map(str,rules["excludedArticles"]))|set(pricing["extraExcludedArticles"])
     for v in records:
         sid=str(v["sourceId"])
         if v.get("article"):
@@ -193,7 +228,7 @@ def plan(rows, records, rules):
             add("review",row,a,"Invalid, incomplete, duplicate, or formula-based input")
             continue
         try:
-            prices=calculate(row)
+            prices=calculate(row,pricing)
         except ValueError as exc:
             add("review",row,a,str(exc))
             continue
@@ -239,20 +274,29 @@ def plan(rows, records, rules):
     # No absence-derived deletes, no guessed IDs, and no price or media writes.
     return report
 
+def test_rules():
+    # Arbitrary test-only factors, never production pricing.
+    return validate_rules({"schemaVersion":1,"version":"TEST ONLY",
+        "wholesaleRegularFactor":"1.07","wholesalePromoFactor":"1.08",
+        "designerRegularFactor":"0.83","designerPromoFactor":"0.92",
+        "wholesaleRound":"ceil","designerRound":"half_up","stepRub":10,
+        "extraExcludedArticles":["987654321"]})
+
 def self_test():
+    pricing=test_rules()
     r={"article":"123","row":2,"name":"chair","specs":"red","wholesale":"1000",
        "wholesalePromo":"","retail":"2000","retailPromo":"0"}
-    assert calculate(r)["wholesaleSite"]["price"]==1150
-    assert calculate(r)["designerSite"]["price"]==1700
-    assert calculate(dict(r,wholesalePromo="901",retailPromo="1505"))["wholesaleSite"]["price"]==1040
-    assert calculate(dict(r,retailPromo="1505"))["designerSite"]["price"]==1350
-    assert calculate(dict(r,retail="2010"))["designerSite"]["price"]==1710
-    assert calculate(dict(r,retailPromo="1500"))["designerSite"]["discountNumerator"]==650
-    assert round10(Decimal("1005"),ROUND_HALF_UP)==1010
+    assert calculate(r,pricing)["wholesaleSite"]["price"]==1070
+    assert calculate(r,pricing)["designerSite"]["price"]==1660
+    assert calculate(dict(r,wholesalePromo="901",retailPromo="1505"),pricing)["wholesaleSite"]["price"]==980
+    assert calculate(dict(r,retailPromo="1505"),pricing)["designerSite"]["price"]==1380
+    assert calculate(dict(r,retail="2010"),pricing)["designerSite"]["price"]==1670
+    assert calculate(dict(r,retailPromo="1500"),pricing)["designerSite"]["discountNumerator"]==620
+    assert round_price(Decimal("1005"),ROUND_HALF_UP,10)==1010
     for bad in [dict(r,wholesale="0"),dict(r,retail="0"),dict(r,wholesalePromo="-5"),
                 dict(r,retailPromo="NaN"),dict(r,wholesale="2000"),dict(r,retailPromo="3000")]:
         try:
-            calculate(bad)
+            calculate(bad,pricing)
         except ValueError:
             pass
         else:
@@ -263,12 +307,12 @@ def self_test():
     rules={"aliases":{},"excludedArticles":["20642","11971"]}
     report=plan([r,dict(r,article="444",name="table",specs="blue"),
                  dict(r,article="555",name="lamp",specs="metal"),
-                 dict(r,article="15068"),dict(r,article="20642")],records,rules)
+                 dict(r,article="987654321"),dict(r,article="20642")],records,rules,pricing)
     assert len(report["updates"])==1 and len(report["review"])==1
     assert len(report["newCandidates"])==1 and len(report["excluded"])==2
     assert report["notInPriceList"]==[{"sourceId":3,"article":"777"}]
-    assert not plan([r,r],records,rules)["updates"]
-    assert not plan([dict(r,specs="green")],records,rules)["updates"]
+    assert not plan([r,r],records,rules,pricing)["updates"]
+    assert not plan([dict(r,specs="green")],records,rules,pricing)["updates"]
     # Synthetic real XLSX container, reordered columns, zero promo and blank promo.
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"test.xlsx"
@@ -281,32 +325,36 @@ def self_test():
                 return "".join('<c r="'+chr(65+i)+str(row)+'" t="inlineStr"><is><t>'+v+'</t></is></c>' for i,v in enumerate(values))
             z.writestr("xl/worksheets/sheet1.xml",'<worksheet xmlns="'+NS["m"]+'"><sheetData><row r="1">'+cells(hdr,1)+'</row><row r="2">'+cells(vals,2)+'</row></sheetData></worksheet>')
         sheet,header,rows=xlsx_rows(path)
-        assert sheet=="Price" and header==1 and calculate(rows[0])==calculate(r)
+        assert sheet=="Price" and header==1 and calculate(rows[0],pricing)==calculate(r,pricing)
     print("PASS: dual pricing, decimal rounding, rejected prices, new candidates, exclusions, duplicates and XLSX header mapping")
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("xlsx",type=Path,nargs="?")
     parser.add_argument("--output",type=Path)
+    parser.add_argument("--rules",type=Path,help="Private pricing configuration outside checkout")
     parser.add_argument("--self-test",action="store_true")
     args=parser.parse_args()
     if args.self_test:
         self_test()
         if not args.xlsx:
             return
-    if not args.xlsx or not args.output:
-        parser.error("Provide XLSX and new external --output JSON")
+    if not args.xlsx or not args.output or not args.rules:
+        parser.error("Provide XLSX, external --rules and new external --output JSON")
     out=args.output.resolve()
     if out==ROOT or ROOT in out.parents or out.exists():
         raise ValueError("Choose new private output outside repository")
     validate()
+    pricing=private_rules(args.rules)
     sheet,header,rows=xlsx_rows(args.xlsx)
-    result=plan(rows,catalog_records(),load(POLICY))
-    doc={"schemaVersion":1,"ruleVersion":RULE_VERSION,
+    result=plan(rows,catalog_records(),load(POLICY),pricing)
+    doc={"schemaVersion":1,"ruleVersion":pricing["version"],
+         "rulesSha256":hashlib.sha256(args.rules.read_bytes()).hexdigest(),
          "sourceSha256":hashlib.sha256(args.xlsx.read_bytes()).hexdigest(),
          "sheet":sheet,"headerRow":header,"rowCount":len(rows),**result}
     out.parent.mkdir(parents=True,exist_ok=True)
-    with out.open("x",encoding="utf-8") as f:
+    import os
+    with os.fdopen(os.open(out,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600),"w",encoding="utf-8") as f:
         json.dump(doc,f,ensure_ascii=False,indent=2)
     print(json.dumps({k:len(v) for k,v in result.items()},ensure_ascii=False))
 
