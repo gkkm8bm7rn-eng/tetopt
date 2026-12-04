@@ -36,6 +36,7 @@ jobs:
       - run: python3 scripts/audit-catalog-media.py --gate
       - run: python3 scripts/check-update-cycle.py
       - run: python3 scripts/canonical-catalog.py --verify
+      - run: python3 scripts/export-designer-catalog.py --verify
       - run: node scripts/check-cache-lifecycle.cjs && node scripts/check-card-layout.cjs
       - if: github.event_name == 'pull_request'
         run: python3 scripts/audit-catalog-media.py --release

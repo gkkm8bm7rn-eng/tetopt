@@ -30,8 +30,8 @@ def export_catalog(include_internal=False):
             if sid in seen:
                 raise ValueError('Duplicate source ID '+sid)
             seen.add(sid)
-            # Do not export supplier wholesale cost, source workbooks, archived products,
-            # or internal photo-review records to the designer-facing snapshot.
+            # Commercial storefront export, NOT a designer-facing export.
+            # Use export-designer-catalog.py for the separate allowlisted projection.
             keys = ('sourceId','article','supplierName','name','specs','axes',
                     'wholesalePrice','retailPrice','availability','isNew','attributes',
                     'primaryImage','images','mediaRevision')
