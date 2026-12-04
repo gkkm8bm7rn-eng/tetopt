@@ -17,11 +17,11 @@ from catalog_policy import ROOT, POLICY, load, validate
 
 RULE_KEYS = {"schemaVersion","version","wholesaleRegularFactor","wholesalePromoFactor",
              "designerRegularFactor","designerPromoFactor","wholesaleRound","designerRound",
-             "stepRub","extraExcludedArticles"}
+             "stepRub","wholesaleExcludedArticles","designerExcludedArticles"}
 ROUND_MODES = {"ceil":ROUND_CEILING,"half_up":ROUND_HALF_UP}
 
 def validate_rules(doc):
-    if not isinstance(doc,dict) or set(doc)!=RULE_KEYS or type(doc["schemaVersion"]) is not int or doc["schemaVersion"]!=1:
+    if not isinstance(doc,dict) or set(doc)!=RULE_KEYS or type(doc["schemaVersion"]) is not int or doc["schemaVersion"]!=2:
         raise ValueError("Invalid private pricing rules schema")
     if not isinstance(doc["version"],str) or not doc["version"].strip():
         raise ValueError("Missing pricing rule version")
@@ -40,9 +40,10 @@ def validate_rules(doc):
         raise ValueError("Invalid rounding mode")
     if type(doc["stepRub"]) is not int or not 0<doc["stepRub"]<=1000:
         raise ValueError("Invalid rounding step")
-    extra=doc["extraExcludedArticles"]
-    if not isinstance(extra,list) or any(not isinstance(a,str) or not re.fullmatch(r"[0-9]+",a) for a in extra) or len(set(extra))!=len(extra):
-        raise ValueError("Invalid extra exclusions")
+    for channel in ("wholesaleExcludedArticles","designerExcludedArticles"):
+        extra=doc[channel]
+        if not isinstance(extra,list) or any(not isinstance(a,str) or not re.fullmatch(r"[0-9]+",a) for a in extra) or len(set(extra))!=len(extra):
+            raise ValueError("Invalid channel exclusions")
     return result
 
 def private_rules(path):
@@ -97,29 +98,43 @@ def money(value, optional=False):
 def round_price(n, mode, step):
     return int((n/Decimal(step)).to_integral_value(rounding=mode)*step)
 
-def calculate(row, pricing):
-    w=money(row.get("wholesale"))
-    wp=money(row.get("wholesalePromo"), optional=True)
+def reference_retail(row):
     r=money(row.get("retail"))
-    rp=money(row.get("retailPromo"), optional=True)
     if r!=r.to_integral_value():
         raise ValueError("Noninteger reference retail price")
+    return r
+
+def calculate_wholesale(row, pricing):
+    w=money(row.get("wholesale"))
+    wp=money(row.get("wholesalePromo"), optional=True)
+    r=reference_retail(row)
     if wp is not None and wp>w:
         raise ValueError("Wholesale promotion exceeds regular wholesale")
-    if rp is not None and rp>r:
-        raise ValueError("Retail promotion exceeds regular retail")
     step=pricing["stepRub"]
     opt=round_price((wp if wp is not None else w)*pricing["wholesalePromoFactor" if wp is not None else "wholesaleRegularFactor"],
                     ROUND_MODES[pricing["wholesaleRound"]],step)
+    if not 0<opt<r:
+        raise ValueError("Calculated wholesale price not strictly between zero and ordinary retail")
+    return {"price":opt,"referenceRetail":int(r),
+            "basis":"wholesalePromo" if wp is not None else "wholesale"}
+
+def calculate_designer(row, pricing):
+    r=reference_retail(row)
+    rp=money(row.get("retailPromo"), optional=True)
+    if rp is not None and rp>r:
+        raise ValueError("Retail promotion exceeds regular retail")
+    step=pricing["stepRub"]
     designer=round_price((rp if rp is not None else r)*pricing["designerPromoFactor" if rp is not None else "designerRegularFactor"],
                          ROUND_MODES[pricing["designerRound"]],step)
-    if not 0<opt<r or not 0<designer<r:
-        raise ValueError("Calculated price not strictly between zero and ordinary retail")
-    return {"wholesaleSite":{"price":opt,"referenceRetail":int(r),
-                "basis":"wholesalePromo" if wp is not None else "wholesale"},
-            "designerSite":{"price":designer,"referenceRetail":int(r),
-                "basis":"retailPromo" if rp is not None else "retail",
-                "discountNumerator":int(r)-designer,"discountDenominator":int(r)}}
+    if not 0<designer<r:
+        raise ValueError("Calculated designer price not strictly between zero and ordinary retail")
+    return {"price":designer,"referenceRetail":int(r),
+            "basis":"retailPromo" if rp is not None else "retail",
+            "discountNumerator":int(r)-designer,"discountDenominator":int(r)}
+
+def calculate(row, pricing):
+    return {"wholesaleSite":calculate_wholesale(row,pricing),
+            "designerSite":calculate_designer(row,pricing)}
 
 def xlsx_rows(path):
     """Read worksheet by header names, not column position; reject ambiguity."""
@@ -197,9 +212,9 @@ def plan(rows, records, rules, pricing):
     unbound_names=defaultdict(list)
     by_photo=defaultdict(list)
     aliases=rules["aliases"]
-    excluded=set(map(str,rules["excludedArticles"]))|set(pricing["extraExcludedArticles"])
+    wholesale_excluded=set(map(str,rules["excludedArticles"]))|set(pricing["wholesaleExcludedArticles"])
+    designer_excluded=set(pricing["designerExcludedArticles"])
     for v in records:
-        sid=str(v["sourceId"])
         if v.get("article"):
             by_article[str(v["article"])].append(v)
         if v.get("photoBankCode"):
@@ -217,50 +232,79 @@ def plan(rows, records, rules, pricing):
         except ValueError:
             a=None
         parsed.append((a,row))
-    report={"updates":[],"newCandidates":[],"review":[],"excluded":[]}
+    report={k:[] for k in ("updates","designerUpdates","newCandidates","review",
+                            "designerReview","excluded","designerExcluded")}
     def add(kind,row,a,reason,**extra):
         report[kind].append({"row":row.get("row"),"article":a,"reason":reason,**extra})
     for a,row in parsed:
-        if a in excluded:
-            add("excluded",row,a,"Archived or excluded supplier article")
+        wx,dx=a in wholesale_excluded,a in designer_excluded
+        if wx:
+            add("excluded",row,a,"Wholesale archived or excluded; do not activate")
+        if dx:
+            add("designerExcluded",row,a,"Designer excluded; do not activate")
+        if wx and dx:
             continue
         if not a or counts[a]!=1 or row.get("inputError") or not norm(row.get("name")) or not norm(row.get("specs")):
-            add("review",row,a,"Invalid, incomplete, duplicate, or formula-based input")
+            if not wx:
+                add("review",row,a,"Invalid, incomplete, duplicate, or formula-based input")
+            if not dx:
+                add("designerReview",row,a,"Invalid or ambiguous input; preserve prior designer state")
             continue
-        try:
-            prices=calculate(row,pricing)
-        except ValueError as exc:
-            add("review",row,a,str(exc))
+        prices,errors={},{}
+        for site,fn,excluded in (("wholesaleSite",calculate_wholesale,wx),("designerSite",calculate_designer,dx)):
+            if excluded:
+                continue
+            try:
+                prices[site]=fn(row,pricing)
+            except ValueError as exc:
+                errors[site]=str(exc)
+        if wx:
+            if not dx:
+                add("designerReview",row,a,"Wholesale exclusion is NOT a designer exclusion; verify independent designer membership, retain prior card and price",
+                    proposedPrice=prices.get("designerSite"),priceError=errors.get("designerSite"))
             continue
         matching=by_article[a]
         identity={str(v["sourceId"]):v for v in by_identity[norm(row["name"]),norm(row["specs"])]}
+        def identity_review(reason,**extra):
+            add("review",row,a,reason,**extra)
+            if not dx:
+                add("designerReview",row,a,reason+"; preserve prior designer state",**extra)
         if matching:
             if len(matching)!=1 or str(matching[0]["sourceId"]) not in identity:
-                add("review",row,a,"Article/identity mismatch or duplicate")
+                identity_review("Article/identity mismatch or duplicate")
                 continue
             v=matching[0]
             sid=str(v["sourceId"])
             if sid in aliases or v.get("mediaReviewHold"):
-                add("review",row,a,"Existing hidden or alias variant; do not activate")
+                identity_review("Existing hidden or alias variant; do not activate")
                 continue
-            patch={"sourceId":v["sourceId"],"article":a,
-                   "wholesalePrice":prices["wholesaleSite"]["price"],
-                   "retailPrice":prices["wholesaleSite"]["referenceRetail"]}
-            if norm(row.get("availability")):
-                patch["availability"]=row["availability"]
-            add("updates",row,a,"Exact article and full name/specification match",
-                patch=patch,designer=prices["designerSite"],priceBasis=prices["wholesaleSite"]["basis"])
+            w=prices.get("wholesaleSite")
+            if w:
+                patch={"sourceId":v["sourceId"],"article":a,
+                       "wholesalePrice":w["price"],"retailPrice":w["referenceRetail"]}
+                if norm(row.get("availability")):
+                    patch["availability"]=row["availability"]
+                add("updates",row,a,"Exact article and full name/specification match",
+                    patch=patch,priceBasis=w["basis"])
+            else:
+                add("review",row,a,errors["wholesaleSite"])
+            if not dx:
+                if "designerSite" in prices:
+                    add("designerUpdates",row,a,"Exact shared identity; designer mapping must be verified before handoff",
+                        sourceId=v["sourceId"],designer=prices["designerSite"])
+                else:
+                    add("designerReview",row,a,errors["designerSite"]+"; retain prior price")
             continue
         # A photobank code is evidence for investigation only, not an article.
         conflicts={str(v["sourceId"]):v for v in [
             *identity.values(),*unbound_names[norm(row["name"])],*by_photo[a]]}
         if conflicts:
-            add("review",row,a,"Possible existing variant; never create a duplicate",
-                possibleSourceIds=sorted(conflicts))
+            identity_review("Possible existing variant; never create a duplicate",
+                            possibleSourceIds=sorted(conflicts))
             continue
         add("newCandidates",row,a,"Unmatched article: provisional, not approved for creation",
             name=row["name"],specs=row["specs"],photoBank=row.get("photoBank"),
-            prices=prices,availability=row.get("availability"),
+            prices=prices,priceErrors=errors,availability=row.get("availability"),
             requiredSteps=["check-exact-identity-and-all-unbound-variants",
                 "check-packaging-dimensions-material-colour-construction",
                 "check-existing-model-or-new-group",
@@ -271,16 +315,15 @@ def plan(rows, records, rules, pricing):
     seen={a for a,_ in parsed if a}
     report["notInPriceList"]=[{"sourceId":v["sourceId"],"article":v["article"]}
         for v in records if v.get("article") and str(v["article"]) not in seen]
-    # No absence-derived deletes, no guessed IDs, and no price or media writes.
     return report
 
 def test_rules():
     # Arbitrary test-only factors, never production pricing.
-    return validate_rules({"schemaVersion":1,"version":"TEST ONLY",
+    return validate_rules({"schemaVersion":2,"version":"TEST ONLY",
         "wholesaleRegularFactor":"1.07","wholesalePromoFactor":"1.08",
         "designerRegularFactor":"0.83","designerPromoFactor":"0.92",
         "wholesaleRound":"ceil","designerRound":"half_up","stepRub":10,
-        "extraExcludedArticles":["987654321"]})
+        "wholesaleExcludedArticles":["987654321"],"designerExcludedArticles":["987654320"]})
 
 def self_test():
     pricing=test_rules()
@@ -309,10 +352,20 @@ def self_test():
                  dict(r,article="555",name="lamp",specs="metal"),
                  dict(r,article="987654321"),dict(r,article="20642")],records,rules,pricing)
     assert len(report["updates"])==1 and len(report["review"])==1
+    assert len(report["designerUpdates"])==1 and len(report["designerReview"])==3
     assert len(report["newCandidates"])==1 and len(report["excluded"])==2
     assert report["notInPriceList"]==[{"sourceId":3,"article":"777"}]
     assert not plan([r,r],records,rules,pricing)["updates"]
     assert not plan([dict(r,specs="green")],records,rules,pricing)["updates"]
+    split=plan([dict(r,retailPromo="-1")],records,rules,pricing)
+    assert len(split["updates"])==1 and not split["designerUpdates"] and len(split["designerReview"])==1
+    split=plan([dict(r,wholesale="0")],records,rules,pricing)
+    assert not split["updates"] and len(split["designerUpdates"])==1
+    split=plan([dict(r,article="987654321",retail="0")],records,rules,pricing)
+    assert len(split["excluded"])==1 and len(split["designerReview"])==1 and not split["designerExcluded"]
+    split=plan([dict(r,article="987654320",name="other",specs="unique")],records,rules,pricing)
+    assert len(split["designerExcluded"])==1 and len(split["newCandidates"])==1
+    assert "designerSite" not in split["newCandidates"][0]["prices"]
     # Synthetic real XLSX container, reordered columns, zero promo and blank promo.
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"test.xlsx"

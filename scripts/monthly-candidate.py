@@ -32,7 +32,7 @@ def json_sha(doc):
     return hashlib.sha256(json.dumps(doc,ensure_ascii=False,sort_keys=True,
         separators=(",",":"),allow_nan=False).encode()).hexdigest()
 
-def compile_candidate(docs, legacy, updates):
+def compile_candidate(docs, legacy, updates, designer_updates):
     before=deepcopy(docs)
     original_legacy=deepcopy(legacy)
     bundle=CAN["pack"](deepcopy(docs))
@@ -102,14 +102,25 @@ def compile_candidate(docs, legacy, updates):
             if old.get("article") and str(old["article"])!=p["article"]:
                 raise ValueError("Legacy article conflict")
             old.update(values)
+    designer_seen=set()
+    for entry in designer_updates:
+        sid=str(entry["sourceId"])
+        if sid in designer_seen or sid not in variant_map:
+            raise ValueError("Duplicate or unknown designer ID")
+        designer_seen.add(sid)
+        full=variant_map[sid]["full"]
+        if full.get("article")!=entry["article"] or full.get("mediaReviewHold") or sid in policy["aliases"]:
+            raise ValueError("Stale designer shared identity")
         d=entry["designer"]
         if set(d)!={"price","referenceRetail","basis","discountNumerator","discountDenominator"}:
             raise ValueError("Invalid designer calculation")
         if any(type(d[k]) is not int for k in ("price","referenceRetail","discountNumerator","discountDenominator")):
             raise ValueError("Invalid designer price type")
-        if not (0<d["price"]<d["referenceRetail"]==p["retailPrice"]==d["discountDenominator"]
+        if not (0<d["price"]<d["referenceRetail"]==d["discountDenominator"]
                 and d["referenceRetail"]-d["price"]==d["discountNumerator"]):
             raise ValueError("Inconsistent designer price")
+        if sid in seen and d["referenceRetail"]!=full["retailPrice"]:
+            raise ValueError("Channel reference price disagreement")
         designer[DESIGN["public_id"]("variant",sid)]={k:d[k] for k in
             ("price","referenceRetail","discountNumerator","discountDenominator")}
     compiled=CAN["compile_bundle"](bundle)
@@ -159,10 +170,10 @@ def make_candidate(rows, pricing):
         else:
             valid.append(entry)
     report["updates"]=valid
-    bundle,compiled,designer,stats=compile_candidate(docs,legacy,valid)
+    bundle,compiled,designer,stats=compile_candidate(docs,legacy,valid,report["designerUpdates"])
     # Repeat the same monthly update; no accumulated markup or changes.
     _,again,again_designer,again_stats=compile_candidate(
-        {k:v for k,v in compiled.items() if k!="catalog.json"},compiled["catalog.json"],valid)
+        {k:v for k,v in compiled.items() if k!="catalog.json"},compiled["catalog.json"],valid,report["designerUpdates"])
     if again!=compiled or again_designer!=designer or again_stats["changedStorefrontVariants"]:
         raise ValueError("Monthly import is not idempotent")
     check_candidate(compiled)
@@ -185,6 +196,11 @@ def self_test():
     assert stats["matched"]==1 and stats["protectedChanges"]==0 and len(designer)==1
     assert len(report["newCandidates"])==1 and len(report["excluded"])==1
     assert report["notInPriceList"]
+    # One invalid channel must not prevent the independently valid one.
+    _,_,delta,split,split_stats,_=make_candidate([dict(row,wholesale="0")],pricing)
+    assert not split["updates"] and len(delta)==1 and split_stats["protectedChanges"]==0
+    _,_,delta,split,split_stats,_=make_candidate([dict(row,retailPromo="-1")],pricing)
+    assert len(split["updates"])==1 and not delta and split_stats["protectedChanges"]==0
     print("PASS: actual catalog; canonical price compile, repeat import, hidden exclusions, new-item queue and candidate media gate")
 
 def main():
