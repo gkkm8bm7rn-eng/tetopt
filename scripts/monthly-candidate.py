@@ -26,6 +26,7 @@ CAN=module("canonical-catalog.py")
 INTAKE=module("monthly-price-intake.py")
 GUARD=module("check-catalog-transition.py")
 DESIGN=module("export-designer-catalog.py")
+MEDIA=module("stage-supplier-media.py")
 PRICE_FIELDS={"wholesalePrice","retailPrice","availability"}
 
 def json_sha(doc):
@@ -246,6 +247,11 @@ def main():
             write("canonical.json",bundle)
             for path,doc in compiled.items():
                 write("storefront/"+path,doc)
+            write("new-media-queue.json",{"schemaVersion":1,"kind":"provisional-media-tasks",
+                "tasks":[{"article":v["article"],"name":v["name"],"specs":v["specs"],
+                          "sources":MEDIA["urls"](v["article"]),
+                          "status":"identity-review-before-staging",
+                          "requiredSteps":v["requiredSteps"]} for v in report["newCandidates"]]})
             write("designer-price-delta.json",{"schemaVersion":1,"kind":"designer-price-delta",
                 "completeCatalog":False,"prices":designer})
             write("private-review.json",{"schemaVersion":1,"baseCommit":base,
