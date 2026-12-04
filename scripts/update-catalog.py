@@ -2,6 +2,7 @@
 """Import explicit supplier patches in an isolated checkout. Input format in README."""
 import argparse
 import json
+import runpy
 from catalog_policy import ROOT, POLICY, load, install, writer_lock
 
 COMMERCIAL = {'wholesalePrice', 'retailPrice', 'availability', 'isNew'}
@@ -81,6 +82,19 @@ def run(rows, apply):
                 docs[legacy_path] = legacy
             summary['updated'].append(sid)
     if apply and docs:
+        guard = runpy.run_path(str(ROOT/"scripts/check-catalog-transition.py"))
+        paths = [p.relative_to(ROOT).as_posix() for p in shards]
+        def original(path):
+            return load(ROOT/path)
+        def candidate(path):
+            p = ROOT/path
+            return docs[p] if p in docs else original(path)
+        # Import runs mutate in-memory documents, not original files. No
+        # supplier update can alter protected structure, even outside CI.
+        before = guard["snapshot"](original, paths)[0]
+        after = guard["snapshot"](candidate, paths)[0]
+        if guard["differences"](before, after):
+            raise ValueError("Commercial import attempted a protected structural change")
         install(docs)
     print(json.dumps(summary,ensure_ascii=False))
 

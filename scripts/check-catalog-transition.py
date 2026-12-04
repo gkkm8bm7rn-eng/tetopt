@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fail closed on unapproved changes to the complete published catalog.
 Commercial updates are allowed; structural/media decisions require a separate
-reviewed migration. This first protection stage has no override switch.
+reviewed migration with exact before/after hashes; no generic bypass.
 """
 import argparse
 import hashlib
@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COMMERCIAL = {"wholesalePrice", "retailPrice", "availability", "isNew"}
 LOGISTICS = {"unitsPerPackage", "packageWeightKg", "packageVolumeM3"}
 ABSENT = object()
+PLAN_DIR = 'audits/structural-transitions'
 
 def digest(value):
     if value is ABSENT:
@@ -79,6 +80,33 @@ def differences(before, after):
             for k in sorted(before.keys() | after.keys())
             if digest(before.get(k, ABSENT)) != digest(after.get(k, ABSENT))]
 
+def validate_plan(plan, base, changes):
+    """Match the entire candidate, not merely the set of affected IDs."""
+    if not isinstance(plan, dict) or set(plan) != {"schemaVersion", "baseCommit",
+            "reason", "ownerDecisionRef", "changes"}:
+        raise ValueError("Invalid structural decision schema")
+    if type(plan["schemaVersion"]) is not int or plan["schemaVersion"] != 1 or plan["baseCommit"] != base:
+        raise ValueError("Structural decision belongs to another base")
+    for key in ("reason", "ownerDecisionRef"):
+        if not isinstance(plan[key], str) or not plan[key].strip():
+            raise ValueError("Missing structural decision " + key)
+    if not changes or plan["changes"] != changes:
+        raise ValueError("Structural decision does not exactly match candidate")
+
+def plan_files(base):
+    old = subprocess.check_output(["git","ls-tree","-r","--name-only",base,"--",PLAN_DIR],
+                                  cwd=ROOT,text=True).splitlines()
+    old = set(old)
+    folder = ROOT / PLAN_DIR
+    new = {p.relative_to(ROOT).as_posix() for p in folder.rglob("*") if p.is_file()}
+    if not old <= new:
+        raise ValueError("Historical structural decision removed")
+    for path in old:
+        original = subprocess.check_output(["git","show",base+":"+path],cwd=ROOT)
+        if original != (ROOT/path).read_bytes():
+            raise ValueError("Historical structural decision edited: "+path)
+    return new-old
+
 def self_test():
     from copy import deepcopy
     paths = ["data/details/001.json"]
@@ -111,12 +139,33 @@ def self_test():
         candidate = deepcopy(docs)
         mutate(candidate)
         assert differences(a, snapshot(candidate.__getitem__, paths)[0]), name
-    print("PASS: commercial changes allowed; " + str(len(cases)) + " protected mutations rejected")
+    candidate = deepcopy(docs)
+    cases["group-order"](candidate)
+    changes = differences(a, snapshot(candidate.__getitem__, paths)[0])
+    base = "a"*40
+    plan = {"schemaVersion":1,"baseCommit":base,"reason":"test reason",
+            "ownerDecisionRef":"TEST ONLY", "changes":changes}
+    validate_plan(plan, base, changes)
+    bad = [dict(plan, baseCommit="b"*40), dict(plan, reason=""),
+           dict(plan, ownerDecisionRef=""), dict(plan, changes=[]),
+           dict(plan, changes=changes+[{"key":"extra","before":None,"after":"x"}]),
+           dict(plan, changes=[dict(c, after="wrong") for c in changes])]
+    for invalid in bad:
+        try:
+            validate_plan(invalid, base, changes)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Invalid structural decision accepted")
+    print("PASS: commercial changes allowed; " + str(len(cases)) +
+          " protected mutations detected; exact plan accepted and " +
+          str(len(bad)) + " invalid plans rejected")
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base", nargs="?")
     parser.add_argument("--self-test", action="store_true")
+    parser.add_argument("--propose", action="store_true", help="Print unsigned exact decision draft; never writes or approves it")
     args = parser.parse_args()
     if args.self_test:
         self_test()
@@ -134,13 +183,24 @@ def main():
     new, new_commercial = snapshot(current,new_paths)
     changes = differences(old,new)
     commercial = differences(old_commercial,new_commercial)
+    if args.propose:
+        print(json.dumps({"schemaVersion":1,"baseCommit":base,"reason":"",
+                          "ownerDecisionRef":"","changes":changes},ensure_ascii=False,indent=2))
+        return
+    added = plan_files(base)
     print(json.dumps({"base":base,"protectedRecords":len(old),
                       "protectedChanges":len(changes),"commercialRecordsChanged":len(commercial)},
                      ensure_ascii=False))
     if changes:
-        for change in changes[:30]:
-            print(json.dumps(change,ensure_ascii=False))
-        raise SystemExit("Protected catalog changed: separate reviewed migration required")
+        expected = PLAN_DIR + "/" + base + ".json"
+        if added != {expected}:
+            for change in changes[:30]:
+                print(json.dumps(change,ensure_ascii=False))
+            raise SystemExit("Protected catalog changed: exact reviewed decision required")
+        validate_plan(current(expected), base, changes)
+        print("Exact structural decision matched. Owner authorization must be verified by reviewer.")
+    elif added:
+        raise SystemExit("Unexpected structural decision without protected changes")
 
 if __name__ == "__main__":
     main()
