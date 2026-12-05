@@ -72,7 +72,10 @@ def main():
     if dest.exists() or dest==root or root in dest.parents or dest==ROOT or ROOT in dest.parents: p.error('new external output required')
     hidden=load(a.hidden_ids);assert isinstance(hidden,list) and all(type(i) is int for i in hidden) and len(hidden)==len(set(hidden))
     _,_,rows=INTAKE['xlsx_rows'](a.xlsx);rules=INTAKE['private_rules'](a.rules);index=load(root/'data/catalog-index.json');shards={x.relative_to(root/'data').as_posix():load(x) for x in (root/'data/details').glob('*.json')}
+    from archive_guard import apply_archive_guards
+    rules,archive_matches=apply_archive_guards(rules,rows,designer_root=root)
     out,docs,report=prepare(index,shards,rows,rules,set(map(str,hidden)))
+    report['archiveGuard']=archive_matches['designer']
     assert prepare(out,docs,rows,rules,set(map(str,hidden)))[:2]==(out,docs),'Repeated designer import changed values'
     dest.mkdir(mode=0o700,parents=True)
     for k,v in {'data/catalog-index.json':out,**{'data/'+k:v for k,v in docs.items()},'private-designer-review.json':report}.items():
