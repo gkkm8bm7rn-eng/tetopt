@@ -1,0 +1,102 @@
+name: Verify actual wholesale price correction on public site
+on:
+  push:
+    branches: ['release/live-check-myt-prices-20261206']
+    paths: ['.github/workflows/verify-live-myt-price-correction.yml']
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Verify public catalog bytes and all 16 corrected prices in browser
+        run: |
+          python - <<'PY'
+          import json,hashlib,time,urllib.request
+          from playwright.sync_api import sync_playwright
+          epoch='20261205-97b87afe8996c0bb-myt-prices-v1'
+          base='https://gkkm8bm7rn-eng.github.io/tetopt/'
+          raw='https://raw.githubusercontent.com/gkkm8bm7rn-eng/tetopt/b59078d81ee7732337237719adbac0fe24ebd16b/'
+          forma='https://gkkm8bm7rn-eng.github.io/forma-designer-private/'
+          forma_raw='https://raw.githubusercontent.com/gkkm8bm7rn-eng/forma-designer-private/14ae397f65e70d53e42dd12bd7ddc357bdba94ac/'
+          prices={'24396':28800,'21856':58080,'24418':13460,'20269':5600,'20298':4000,'14093':11700,'25763':48900,'11491':7840,'20405':7000,'20431':10100,'20396':11000,'20410':3600,'12246':6200,'12972':42600,'19224':38900,'19213':71400}
+          paths=['index.html','app.js','sw.js','data/current-public-release.json',f'data/releases/{epoch}/catalog-index.json',f'data/releases/{epoch}/category-assignments.json']
+          def read(url):
+              request=urllib.request.Request(url,headers={'User-Agent':'TETOpt-price-check','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(request,timeout=25) as response:
+                  assert response.status==200,(url,response.status)
+                  return response.read()
+          expected={p:read(raw+p) for p in paths}
+          data=json.loads(expected[f'data/releases/{epoch}/catalog-index.json'])
+          targets={}
+          for m in data['products']:
+              for v in m['variants']:
+                  a=str(v.get('article'))
+                  if a in prices:
+                      assert a not in targets and v['wholesalePrice']==prices[a],a
+                      targets[a]=(m['id'],m['detailShard'],v['sourceId'],None,prices[a],v['primaryImage'])
+          assert set(targets)==set(prices) and len(data['products'])==663 and sum(len(m['variants']) for m in data['products'])==1535
+          for p in sorted({f'data/releases/{epoch}/'+t[1] for t in targets.values()}):
+              expected[p]=read(raw+p)
+          deadline=time.monotonic()+540
+          while True:
+              try:
+                  for p,body in expected.items():
+                      actual=read(base+p+'?check='+str(int(time.time())))
+                      assert hashlib.sha256(actual).digest()==hashlib.sha256(body).digest(),p
+                  break
+              except Exception as e:
+                  print('Awaiting Pages deployment:',str(e),flush=True)
+                  if time.monotonic()>=deadline:raise
+                  time.sleep(12)
+          for p in ['data/current-public-release.json','data/releases/20261205-97b87afe8996c0bb/catalog-index.json','app.js','sw.js']:
+              assert read(forma+p+'?check='+str(int(time.time())))==read(forma_raw+p),p
+          print('Public TETOpt runtime and corrected catalog bytes match published commit; FORMA unchanged',flush=True)
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (390,1440):
+                  context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
+                  errors=[]
+                  page=context.new_page()
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base,wait_until='domcontentloaded')
+                  page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                  assert page.evaluate('state.filtered.length')==663
+                  assert page.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
+                  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                  for article,(mid,shard,sid,before,after,img) in targets.items():
+                      detail=context.new_page()
+                      detail.on('pageerror',lambda e:errors.append(str(e)))
+                      try:
+                          detail.goto(base+f'#product={mid}&variant={sid}',wait_until='domcontentloaded')
+                          detail.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&typeof state!=="undefined"&&String(state.products.find(p=>p.id===mid)?._selected)===String(sid)''',arg=[mid,sid],timeout=30000)
+                          detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=img,timeout=30000)
+                          actual=detail.locator('#productDetail .detail-price').inner_text()
+                          assert int(''.join(c for c in actual if c.isdigit()))==after,(article,actual,after)
+                          assert detail.evaluate('''([mid,sid])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).wholesalePrice''',[mid,sid])==after
+                          # No order submitted: test only local cart and its calculated price.
+                          value=detail.evaluate('''([mid,sid])=>{state.cart={};addToCart(mid,sid);const r=cartRows();return r.length===1&&r[0].qty===1?r[0].variant.wholesalePrice:null}''',[mid,sid])
+                          assert value==after,(article,'cart',value,after)
+                          detail.evaluate("state.cart={};storage.write('forma:cart',state.cart)")
+                          print(width,article,after,'PASS detail, primary photo, catalog and cart',flush=True)
+                      finally:detail.close()
+                  assert not errors,errors
+                  context.set_offline(True)
+                  offline=context.new_page()
+                  offline.on('pageerror',lambda e:errors.append(str(e)))
+                  offline.goto(base,wait_until='domcontentloaded')
+                  offline.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                  assert offline.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
+                  for article,(mid,shard,sid,before,after,img) in targets.items():
+                      assert offline.evaluate('''([mid,sid])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).wholesalePrice''',[mid,sid])==after
+                  assert not errors,errors
+                  context.close()
+                  print(width,'PASS offline all corrected prices',flush=True)
+              browser.close()
+          print('LIVE PASS: all 16 exact wholesale prices, 32 browser checks, cart and offline; FORMA unchanged',flush=True)
+          PY
