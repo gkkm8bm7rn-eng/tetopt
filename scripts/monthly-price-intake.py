@@ -14,6 +14,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 from catalog_policy import ROOT, POLICY, load, validate
+from archive_guard import apply_archive_guards
 from name_grouping import annotate_candidates, guard_candidate_construction, self_test as test_grouping
 from grouping_review import registry, reviewed_decision, group_review
 
@@ -483,7 +484,9 @@ def main():
     validate()
     pricing=private_rules(args.rules)
     sheet,header,rows=xlsx_rows(args.xlsx)
+    pricing,archive_matches=apply_archive_guards(pricing,rows,wholesale_root=ROOT)
     result=plan(rows,catalog_records(),load(POLICY),pricing)
+    result["archiveGuard"]=archive_matches["wholesale"]
     doc={"schemaVersion":1,"ruleVersion":pricing["version"],
          "rulesSha256":hashlib.sha256(args.rules.read_bytes()).hexdigest(),
          "sourceSha256":hashlib.sha256(args.xlsx.read_bytes()).hexdigest(),
