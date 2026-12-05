@@ -2,7 +2,7 @@ name: Verify public release inbox
 on:
   push:
     branches: ['release/verified-common-2026-12-05']
-    paths: ['release-inbox/release-part-*.zip']
+    paths: ['release-inbox/release-part-06.zip']
   workflow_dispatch:
 permissions:
   contents: write
