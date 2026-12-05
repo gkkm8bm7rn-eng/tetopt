@@ -1,0 +1,14 @@
+# Stage 17 — three held Mytishchi identity/scope reviews resolved (2026-12-05)
+
+The original 05.12.2026 supplemental workbook and the exact-article staged galleries were rechecked. Supplier indexed pages for Leaf7 (20269) and Maple3 (20298) display precisely the spreadsheet dimensions; the conflicting old dimensions occur only in the URL slugs. TetChair indexed product description for Eugendorf (12972) confirms five-part construction under one article, 90x90x45 cm, and one shipping package. The exact archived photos show the five-part assembly. Keep it as one purchasable product and use the complete assembly as cover.
+
+Evidence (search-index text, live product-page opening unavailable):
+- https://secretdemaison.ru/products/dekor-secret-de-maison-leaf7--mod-9816--alyuminievyiy-splav-21x15x36-sm-latun-zoloto_brass-gold.html
+- https://secretdemaison.ru/products/podnos-secret-de-maison-maple3--mod-9587--alyuminievyiy-splav-42x24x65-sm-zoloto_gold.html
+- https://tetchair.ru/products/stolik-kofeynyy-secret-de-maison-eugendorf-mod-1466-metall-palissandr-90h90h45sm-hela-natural-nyy-vintazh-antichnaya-med-.html
+
+Integrated three independent product models and 11 previously staged image files in local candidate v5. Identical visible assortment on both channels: 663 models, 1535 executions, 96 new executions, 531 new media files. 16 of 22 Mytishchi positions integrated. Six supplied Avito links remain inaccessible and exact photobank archive retrieval previously returned unsupported non-ZIP bodies, not proof of absent original images. Searches for the six exact supplier articles found no indexed official product pages. Do not substitute unrelated retailer photos. Remaining combined queue 11: six Mytishchi and five monthly positions. Existing 61 legacy reference-retail discrepancies identical to v4; no new discrepancies, not silently changed.
+
+Repeated actual workbook import: 1293 price updates per channel, zero changed storefront variants, no supplemental conflicts. Independent XLSX/openpyxl and exact Fraction arithmetic checked all 16 supplemental price pairs and reference retail values. All 531 new image bytes checked against SHA-256 and decoded. Shared visible identity, model membership, categories, gallery paths, new flags and prior records/ledger preservation passed. Actual frontend code tests passed for 96 new execution IDs per channel, layout, arrivals and shared links; actual full browser test remains unperformed. Old original image inventory verification is pinned Git metadata only.
+
+Private archive TETOpt_FORMA_common_candidate_v5_2026-12-05.zip: 115326811 bytes, SHA-256 c5f0eec55d87cf49bddd44e6b28c7980f53d303201d1bb7c051494039104076b. ZIP CRC and all 531 media hashes independently checked. Contains private supplier source records: not a public release. No changes to production main branches.
