@@ -33,11 +33,14 @@ def main():
         assert r["galleryPaths"]==v["images"] and all(blob(ROOT/p)==b for p,b in zip(r["galleryPaths"],r["galleryBlobs"])),sid
     for a,b in [(353,354),(375,373),(393,391)]:
         assert rows[a]["galleryBlobs"]==rows[b]["galleryBlobs"],(a,b)
+    category_codes=load(ROOT/"data/category-assignments.json")["assignments"]
     for a,b in ALIASES.items():
         assert not full[a].get("article") and str(a) not in rules["aliases"]
         assert str(b) not in rules["aliases"] and not full[b].get("mediaReviewHold")
         assert full[a]["name"]==full[b]["name"]
-        assert full[a]["category"]==full[b]["category"]
+        # Historical legacy labels differ ("Стулья" vs "Кресла и стулья");
+        # authoritative category assignments must match.
+        assert category_codes[str(a)]==category_codes[str(b)], (a,b)
     for a,b in [(352,1800),(353,1801),(361,1803),(286,1779),(287,1780)]:
         assert full[a]["specs"]==full[b]["specs"]
     assert "HLR56" in full[355]["specs"] and "HLR56" in full[1802]["specs"]
