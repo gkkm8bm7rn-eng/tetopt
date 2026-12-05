@@ -12,6 +12,7 @@ from catalog_policy import ROOT, POLICY, AUDIT, load
 W=runpy.run_path(str(ROOT/"scripts/monthly-candidate.py"))
 D=runpy.run_path(str(ROOT/"scripts/designer-monthly-candidate.py"))
 SHARED=runpy.run_path(str(ROOT/"scripts/project-shared-designer-catalog.py"))
+SUPPLEMENT=runpy.run_path(str(ROOT/"scripts/supplemental-price-guard.py"))
 I=W["INTAKE"]
 KNOWN_TITLES={"model-142","model-150","model-153","model-112"}
 KNOWN_BINDINGS={1779:"25895",1780:"25967",1872:"25656",1875:"25909",1876:"26038",1877:"26039"}
@@ -105,15 +106,24 @@ def main():
     p.add_argument("--designer-root",type=Path,required=True);p.add_argument("--output",type=Path,required=True)
     p.add_argument("--repair-known-december-designer",action="store_true")
     p.add_argument("--snapshot-audit",action="store_true")
+    p.add_argument("--supplement-registry",type=Path,help="Private approved supplemental price source registry")
     a=p.parse_args();designer_root=a.designer_root.resolve();out=a.output.resolve()
     if out.exists() or any(out==q or q in out.parents for q in (ROOT,designer_root)):p.error("Use a new private output outside both source directories")
-    for f in (a.xlsx.resolve(),a.rules.resolve()):
+    for f in (a.xlsx.resolve(),a.rules.resolve(),*( [a.supplement_registry.resolve()] if a.supplement_registry else [] )):
         if any(f==q or q in f.parents for q in (ROOT,designer_root)):p.error("Private workbook and rules must remain outside source directories")
     os.umask(0o077)
     source_hash,rules_hash=sha(a.xlsx),sha(a.rules)
     pricing=I["private_rules"](a.rules);sheet,header,rows=I["xlsx_rows"](a.xlsx)
     docs=W["CAN"]["source_documents"]();legacy=load(ROOT/"catalog.json");records=I["catalog_records"]()
     wholesale_policy=load(POLICY)
+    required_supplements={str(v["article"]) for v in records if v.get("commercialSource")=="supplemental"}
+    if required_supplements and not a.supplement_registry:raise ValueError("Private supplemental registry required for active supplemental items")
+    supplement_hash=None;supplement_review={"overlaid":[],"conflicts":[],"pending":[]}
+    if a.supplement_registry:
+        supplement_hash=sha(a.supplement_registry)
+        reg=load(a.supplement_registry)
+        if not required_supplements<=set(reg["records"]):raise ValueError("Missing active supplemental source")
+        rows,supplement_review=SUPPLEMENT["overlay"](rows,reg,records,wholesale_policy["aliases"])
     from archive_guard import apply_archive_guards
     pricing,archive_matches=apply_archive_guards(pricing,rows,wholesale_root=ROOT)
     # The master decides assortment. Separate price validity is not a visibility rule.
@@ -121,6 +131,7 @@ def main():
     pricing["designerExcludedArticles"]=sorted(set(pricing["wholesaleExcludedArticles"])|set(wholesale_policy["excludedArticles"]))
     report=I["plan"](rows,records,wholesale_policy,pricing)
     report["archiveGuard"]=archive_matches["wholesale"]
+    report["supplementalSourceReview"]=supplement_review
     # Use the same legacy-conflict rule as the standalone monthly candidate.
     old={str(v["sourceId"]):v for m in legacy["products"] for v in m["variants"]}
     kept=[]
@@ -151,7 +162,7 @@ def main():
     shared_ids={str(v["sourceId"]) for m in shared_docs["data/catalog-index.json"]["products"] for v in m["variants"]}
     dr["visibleAppliedCount"]=sum(str(x["sourceId"]) in shared_ids for x in dr["applied"])
     dr["outsideSharedCatalogAppliedCount"]=len(dr["applied"])-dr["visibleAppliedCount"]
-    if sha(a.xlsx)!=source_hash or sha(a.rules)!=rules_hash:raise ValueError("Private inputs changed")
+    if sha(a.xlsx)!=source_hash or sha(a.rules)!=rules_hash or (a.supplement_registry and sha(a.supplement_registry)!=supplement_hash):raise ValueError("Private inputs changed")
     if W["CAN"]["source_documents"]()!=docs or load(ROOT/"catalog.json")!=legacy:raise ValueError("Wholesale source changed during build")
     # Keep an external review package; no frontend, no upload, no publication.
     out.parent.mkdir(parents=True,exist_ok=True)
@@ -160,7 +171,7 @@ def main():
         for k,v in compiled.items():write(package/"wholesale"/k,v)
         write(package/"canonical-wholesale.json",bundle)
         for k,v in shared_docs.items():write(package/"designer"/k,v)
-        write(package/"private-review.json",{"schemaVersion":1,"kind":"two-catalog-review-only","sheet":sheet,"header":header,"rows":len(rows),"sourceSha256":source_hash,"rulesSha256":rules_hash,"mediaVerification":level,"galleryReferences":gallery_count,"wholesaleStats":stats,"wholesaleReview":report,"designerRepair":repair,"designerReview":dr,"sharedCatalog":shared_report,"publicationReady":False})
+        write(package/"private-review.json",{"schemaVersion":1,"kind":"two-catalog-review-only","sheet":sheet,"header":header,"rows":len(rows),"sourceSha256":source_hash,"rulesSha256":rules_hash,"mediaVerification":level,"galleryReferences":gallery_count,"wholesaleStats":stats,"wholesaleReview":report,"designerRepair":repair,"designerReview":dr,"sharedCatalog":shared_report,"supplementRegistrySha256":supplement_hash,"publicationReady":False})
         if out.exists():raise ValueError("Output already exists")
         package.rename(out)
     print(json.dumps({"wholesale":stats["matched"],"designer":len(dr["applied"]),"newCandidates":len(report["newCandidates"]),"titleSync":len(repair["titleSync"]),"articleBindings":len(repair["articleBindings"]),"galleryReferences":gallery_count,"mediaVerification":level,"publicationReady":False}))
