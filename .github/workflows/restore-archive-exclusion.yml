@@ -1,0 +1,31 @@
+name: Archived wholesale SKU guard validation
+on:
+  push:
+    branches: ['audit/grid-cleanup-2026-12-05']
+    paths: ['.github/workflows/restore-archive-exclusion.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          python3 scripts/restore-archive-exclusion-2026-12-05.py
+          python3 scripts/check-review-history.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python3 scripts/check-catalog-transition.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python3 scripts/audit-catalog-media.py --gate --release
+          python3 scripts/monthly-price-intake.py --self-test
+          python3 scripts/monthly-candidate.py --self-test
+          node scripts/check-cache-lifecycle.cjs
+          node scripts/check-card-layout.cjs
+          git diff --exit-code -- assets data/catalog-index.json data/details merchandising.json
+      - name: Save validated exclusion to working branch only
+        run: |
+          git config user.name "catalog validation"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog-policy.json audits/structural-transitions/1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0.json index.html storefront.css sw.js
+          git commit -m "Keep previously archived SKU 15068 excluded from future imports"
+          git push origin HEAD:refs/heads/audit/grid-cleanup-2026-12-05
