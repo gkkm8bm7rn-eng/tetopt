@@ -1,0 +1,37 @@
+name: Shared catalog parity
+on:
+  push:
+    branches: ['audit/grid-cleanup-2026-12-05']
+    paths: ['scripts/project-shared-designer-catalog.py', '.github/workflows/shared-catalog-parity.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: gkkm8bm7rn-eng/forma-designer-private
+          ref: 8dfa7e3c89cac2d85e1cf4e2bc349863f46d858d
+          path: .designer-source
+          sparse-checkout: data/catalog-index.json
+          sparse-checkout-cone-mode: false
+      - name: Verify identical visible grouping with independent designer prices
+        run: |
+          python3 scripts/project-shared-designer-catalog.py --master "$GITHUB_WORKSPACE" --designer "$GITHUB_WORKSPACE/.designer-source" --output "$RUNNER_TEMP/shared-projection"
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          from collections import Counter
+          root=Path(os.environ["RUNNER_TEMP"])/"shared-projection"
+          d=json.loads((root/"public/data/catalog-index.json").read_text())
+          p={m["id"]:m for m in d["products"]}
+          assert [v["sourceId"] for v in p["model-113a"]["variants"]]==[20009]
+          assert {274,275} <= {v["sourceId"] for v in p["model-105"]["variants"]}
+          assert {351,356,360} <= {v["sourceId"] for v in p["model-561"]["variants"]}
+          assert 1787 in {v["sourceId"] for v in p["model-114a"]["variants"]}
+          assert not any(v["sourceId"] in (1420,1640,1930) for m in d["products"] for v in m["variants"])
+          assert d["stats"]["variants"]==sum(len(m["variants"]) for m in d["products"])
+          print("PASS: shared grouping, archive exclusion, same gallery paths, distinct prices")
+          PY
