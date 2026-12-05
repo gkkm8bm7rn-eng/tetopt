@@ -13,7 +13,8 @@ from catalog_policy import ROOT, AUDIT, load, save
 def check(directory):
     for name in ('scripts','data','audits'):
         shutil.copytree(ROOT/name,directory/name,ignore=shutil.ignore_patterns('__pycache__'))
-    shutil.copy2(ROOT/'catalog.json',directory/'catalog.json')
+    for name in ('catalog.json','merchandising.json'):
+        shutil.copy2(ROOT/name,directory/name)
     (directory/'assets').symlink_to(ROOT/'assets',target_is_directory=True)
     index_path=directory/'data/catalog-index.json'
     audit_path=directory/AUDIT.relative_to(ROOT)

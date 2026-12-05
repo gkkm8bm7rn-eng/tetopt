@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "scope": "TETOpt wholesale; no SKU or media approval",
+  "decisions": {
+    "14101": {
+      "modelId": "model-158",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "1026189e08fc7216200c111d9214701bb2c87f7c23b67a103dc5184df62fa4b9",
+      "modelIdentitySha256": "540faadbb6c0079f8220df3316f46d2a238bc8cc3c7d2a6b5ad3b5c0450cd4a8",
+      "possibleSourceIds": [
+        "646",
+        "648",
+        "650"
+      ]
+    },
+    "14331": {
+      "modelId": "model-137",
+      "decision": "existing-execution-review",
+      "rowIdentitySha256": "25575737b73be8b2cfaa774fe647794e086ddfdb9bdfb478757f39a1c70c707e",
+      "modelIdentitySha256": "53bd0133fbfcf5648d9de0e5db4c72756b93d08446f271a109baabb9465ffc76",
+      "possibleSourceIds": [
+        "471"
+      ]
+    },
+    "17276": {
+      "modelId": "model-131",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "2fd16e9a86fa2a09d207a67ffd45e951db4f180798ed26b95294683e5715f810",
+      "modelIdentitySha256": "a82696d02982b9f0553a0cd2e616e0105e23ab9b826838a2fa7abcc9959bd964",
+      "possibleSourceIds": [
+        "453",
+        "454",
+        "455"
+      ]
+    },
+    "17278": {
+      "modelId": "model-123",
+      "decision": "existing-execution-review",
+      "rowIdentitySha256": "82f77dde7c755fcdfe7498abc0d29ba2338aa419439f7cd23071b5a0f8d71422",
+      "modelIdentitySha256": "3d95d7a181a5b4f0224a58ee400566ea9fd671749ab8b7d147c4a8f27e99788d",
+      "possibleSourceIds": [
+        "347"
+      ]
+    },
+    "19116": {
+      "modelId": "model-123",
+      "decision": "existing-execution-review",
+      "rowIdentitySha256": "82f77dde7c755fcdfe7498abc0d29ba2338aa419439f7cd23071b5a0f8d71422",
+      "modelIdentitySha256": "3d95d7a181a5b4f0224a58ee400566ea9fd671749ab8b7d147c4a8f27e99788d",
+      "possibleSourceIds": [
+        "347"
+      ]
+    },
+    "19139": {
+      "modelId": "model-226",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "ee34431645da9bbfefe5f4e0e0fb36800da621d49468a8a8fc7a1244e3fc0bd3",
+      "modelIdentitySha256": "4a8c4a90d9f4adf23492994425aa96d891a03bbed1d42ee03e27c9f641ffe33b",
+      "possibleSourceIds": [
+        "1035"
+      ]
+    },
+    "19318": {
+      "modelId": "model-159",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "d88e20b844e44563b38f9d970b47ae31b59203d37b78c134208779713dd6ce32",
+      "modelIdentitySha256": "415b0a2d2aee14cb6bdde8022a6d5aa1b0e4862bd9ce230864e3b349b7475903",
+      "possibleSourceIds": [
+        "655"
+      ]
+    },
+    "19942": {
+      "modelId": "model-131",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "fa313a72f759f0c9e4e758161762fc6f6069456372679988e75d18bfe8dbea4e",
+      "modelIdentitySha256": "a82696d02982b9f0553a0cd2e616e0105e23ab9b826838a2fa7abcc9959bd964",
+      "possibleSourceIds": [
+        "453",
+        "454",
+        "455"
+      ]
+    },
+    "20420": {
+      "modelId": "model-128",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "110eb89be2ddb7cc3e74d02dc5fba69a5be4028d65b3053b8cb056162e0ffb86",
+      "modelIdentitySha256": "031885bb48fa73f6a02109297bff4dfad16853c388a513f145cac62fae46216a",
+      "possibleSourceIds": [
+        "415"
+      ]
+    },
+    "20438": {
+      "modelId": "model-159",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "d1491117b1b6ff53856847f71e11f4a3d004ee63f9e6699958601b83af6a5556",
+      "modelIdentitySha256": "415b0a2d2aee14cb6bdde8022a6d5aa1b0e4862bd9ce230864e3b349b7475903",
+      "possibleSourceIds": [
+        "655"
+      ]
+    },
+    "21124": {
+      "modelId": "model-91",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "36679872afbaeed1b92f65ffeab988665d53da201bdf43a8f40bea0606c28a49",
+      "modelIdentitySha256": "7553f37e9be83c83df2e82fcd6c4c4ae6878d4fc6c40ec93f628a355942ba0d8",
+      "possibleSourceIds": [
+        "244",
+        "245"
+      ]
+    },
+    "21653": {
+      "modelId": "model-145",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "2b0c50528ce37fbeff1f936ab3db46bb5321a9cea7dad36968b199a3734d30a1",
+      "modelIdentitySha256": "326c7fbb0b394de1a913aaa50933464b174569826d6434197a334aa7c38cefc1",
+      "possibleSourceIds": [
+        "541"
+      ]
+    },
+    "21654": {
+      "modelId": "model-145",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "31717ce282b387fa903213da58e445eae839c232ffefad2a439be8ac4671fc24",
+      "modelIdentitySha256": "326c7fbb0b394de1a913aaa50933464b174569826d6434197a334aa7c38cefc1",
+      "possibleSourceIds": [
+        "541"
+      ]
+    },
+    "21655": {
+      "modelId": "model-145",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "0aeda8de22d76cc9bae25843b9374492aa3901952823ede43ada016ded0974a7",
+      "modelIdentitySha256": "326c7fbb0b394de1a913aaa50933464b174569826d6434197a334aa7c38cefc1",
+      "possibleSourceIds": [
+        "541"
+      ]
+    },
+    "24611": {
+      "modelId": "model-151",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "22943237688d15279bb18b2419700b93c6017cdd7ef3b8611036f7f2992b5de4",
+      "modelIdentitySha256": "613ce7b27f87c5d2dd40c2c0373d2f10e552dd024261c4731106bfbcfb419f32",
+      "possibleSourceIds": [
+        "594",
+        "602"
+      ]
+    },
+    "24613": {
+      "modelId": "model-145",
+      "decision": "color-finish-candidate",
+      "rowIdentitySha256": "69108dc8ddd4cc115872a0acbf04478bbe3a3f41a32ad5d69426511950cc91d9",
+      "modelIdentitySha256": "326c7fbb0b394de1a913aaa50933464b174569826d6434197a334aa7c38cefc1",
+      "possibleSourceIds": [
+        "541"
+      ]
+    },
+    "25487": {
+      "modelId": "model-143",
+      "decision": "packaging-execution-review",
+      "rowIdentitySha256": "9470a0074a54b4044792109ef9352a2baa546ded933e741ea5791d40bd9a7e3f",
+      "modelIdentitySha256": "cb5b33362921db40d9afa4b41d450535b4888797b4e593c0a97654b64b80e0bd",
+      "possibleSourceIds": [
+        "511"
+      ]
+    },
+    "25816": {
+      "modelId": "model-242",
+      "decision": "existing-execution-review",
+      "rowIdentitySha256": "0c4343ab449fdd711931f2faa12d6af9b8aaee48a9d7b51e277ddb2a426a63e0",
+      "modelIdentitySha256": "09f216ab4d09639fea27d06bdc4b2e5c43ac8983d17d00fec7208c89713f71ec",
+      "possibleSourceIds": [
+        "1102"
+      ]
+    },
+    "25895": {
+      "modelId": "model-112",
+      "decision": "existing-execution-review",
+      "rowIdentitySha256": "45225ee4d824e4e23f3ce1f873f17752dd70c95093a3f4cd891c020746aed47c",
+      "modelIdentitySha256": "70755fd613bb6637686b1450af896b5f2092cd94dc1e7932b333734e7d15f23e",
+      "possibleSourceIds": [
+        "1779",
+        "286"
+      ]
+    },
+    "25967": {
+      "modelId": "model-112",
+      "decision": "existing-execution-review",
+      "rowIdentitySha256": "7ecddd624dbd06a4f3d272fb5241278f6828059d483e8e8ebc845e1d3a5b1a65",
+      "modelIdentitySha256": "70755fd613bb6637686b1450af896b5f2092cd94dc1e7932b333734e7d15f23e",
+      "possibleSourceIds": [
+        "1780",
+        "287"
+      ]
+    }
+  }
+}

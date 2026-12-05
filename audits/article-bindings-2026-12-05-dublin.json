@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "1ab6e993b19a5754835273ccd7420d723184eff1",
+  "checkedOn": "2026-12-05",
+  "method": "Exact December Excel article/name/specs and existing exact photobank code; duplicate primary photographs visually compared.",
+  "sources": {
+    "d": {
+      "file": "Прайс_01.12.2026_ручная_проверка.xlsx",
+      "sha256": "9842daedecaf089361b2e49b134d80cd0a479f3388c8b5b086b7cc495c6d5ffc",
+      "sheet": "Worksheet",
+      "date": "2026-12-01",
+      "articleColumn": "B",
+      "nameColumn": "C",
+      "specsColumn": "D"
+    }
+  },
+  "bindings": [
+    {
+      "sourceId": "1779",
+      "article": "25895",
+      "modelId": "model-112",
+      "shard": "details/005.json",
+      "oldIdentity": "127a76bbab28b56341096faee9573c6709a2bbafa797ddb560af00c2e1082958",
+      "newIdentity": "4d773810e20aaa6bf66199cee4927723fb7388848174b2b9601311bb3fc8a76b",
+      "source": "d",
+      "sourceRow": 244,
+      "normalizedNameSpecsSha256": "e7c9a2b2d29610a9c243fa51375e43686f115a616f9740ed89c4b756b81600b1",
+      "sourceHashPrefix": "e7c9a2b2d29610a9",
+      "mediaRevision": "63155fc7673e5eacd467"
+    },
+    {
+      "sourceId": "1780",
+      "article": "25967",
+      "modelId": "model-112",
+      "shard": "details/005.json",
+      "oldIdentity": "bbc663ba8d592729d188f99174ca91737586073d6c23107304fd97d40a05bf07",
+      "newIdentity": "519fc4a790d98175c18be6c123beb302b94a3e134dc56442b8b527e31413beeb",
+      "source": "d",
+      "sourceRow": 245,
+      "normalizedNameSpecsSha256": "36474b458851b18f1512ede320c93798fb016f00ffe15c41851037619bb452c1",
+      "sourceHashPrefix": "36474b458851b18f",
+      "mediaRevision": "422a977fb5ff33914c7e"
+    }
+  ],
+  "unresolvedConflicts": []
+}
