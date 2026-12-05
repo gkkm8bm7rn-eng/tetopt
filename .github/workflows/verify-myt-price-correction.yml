@@ -1,0 +1,199 @@
+name: Correct exact published wholesale prices
+on:
+  push:
+    branches: ['release/prepare-myt-prices-20261206']
+    paths: ['.github/workflows/verify-myt-price-correction.yml']
+permissions:
+  contents: write
+concurrency:
+  group: verify-myt-price-correction
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a4adf744c3594d871e62b5136b7e7927f6ed25d7
+          fetch-depth: 0
+      - name: Apply exact source prices to immutable snapshot
+        run: |
+          python - <<'PY'
+          import pathlib, json, hashlib, re, shutil, copy
+          from urllib.parse import urlsplit
+          root=pathlib.Path('.')
+          old='20261205-97b87afe8996c0bb'
+          epoch='20261205-97b87afe8996c0bb-myt-prices-v1'
+          old_shell='20261205-common-0778c05694ad1287'
+          shell='20261205-common-0778c05694ad1287-myt-prices-v1'
+          rows=[["24418",20160,15480,13460],["21856",20159,66800,58080],["25763",20157,56240,48900],["24396",20158,33120,28800],["11491",20164,9020,7840],["12246",20169,7130,6200],["14093",20163,13460,11700],["19213",20172,82110,71400],["19224",20171,44740,38900],["20396",20167,12650,11000],["20405",20165,8050,7000],["20410",20168,4140,3600],["20431",20166,11620,10100],["20269",20161,6440,5600],["20298",20162,4600,4000],["12972",20170,48990,42600]]
+          prices={str(a):(sid,before,after) for a,sid,before,after in rows}
+          assert len(prices)==16
+          deferred={'25761','25765','25768','25792','25796','25799'}
+          old_dir=root/'data/releases'/old
+          new_dir=root/'data/releases'/epoch
+          assert not new_dir.exists()
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          def load(p):return json.loads(p.read_bytes())
+          def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+          sw=(root/'sw.js').read_text(encoding='utf-8')
+          match=re.search(r'const RESOURCES=(\[.*?\]);',sw,re.S)
+          assert match and sw.count(old_shell)>=1
+          resources=json.loads(match.group(1))
+          for r in resources:assert sha(root/urlsplit(r['url']).path)==r['sha256'],r['url']
+          snapshot={p.relative_to(old_dir):sha(p) for p in old_dir.rglob('*') if p.is_file()}
+          shutil.copytree(old_dir,new_dir)
+          index=load(old_dir/'catalog-index.json')
+          assert len(index['products'])==663 and sum(len(m['variants']) for m in index['products'])==1535
+          assert not any(str(v.get('article')) in deferred for m in index['products'] for v in m['variants'])
+          targets={}
+          for m in index['products']:
+              for v in m['variants']:
+                  a=str(v.get('article'))
+                  if a in prices:
+                      sid,before,after=prices[a]
+                      assert a not in targets and v['sourceId']==sid and v['wholesalePrice']==before and 'mytishchi-20261205' in v['primaryImage'],(a,v)
+                      targets[a]=(m['id'],m['detailShard'],sid,before,after,v['primaryImage'])
+          assert set(targets)==set(prices)
+          def patch(data,models):
+              changed=set()
+              for m in models:
+                  for v in m['variants']:
+                      a=str(v.get('article'))
+                      if a not in targets:continue
+                      mid,shard,sid,before,after,img=targets[a]
+                      assert m['id']==mid and v['sourceId']==sid and v['wholesalePrice']==before and v['primaryImage']==img and a not in changed,(a,v)
+                      v['wholesalePrice']=after
+                      changed.add(a)
+              return changed
+          fixed=copy.deepcopy(index)
+          assert patch(fixed,fixed['products'])==set(prices)
+          write(new_dir/'catalog-index.json',fixed)
+          # A reverse-only comparison proves no other catalog fields were changed.
+          reverse=copy.deepcopy(fixed)
+          for m in reverse['products']:
+              for v in m['variants']:
+                  a=str(v.get('article'))
+                  if a in prices:v['wholesalePrice']=prices[a][1]
+          assert reverse==index
+          detail_hits=set()
+          for shard in sorted((old_dir/'details').glob('*.json')):
+              original=load(shard)
+              updated=copy.deepcopy(original)
+              hits=patch(updated,updated['products'].values())
+              assert not(detail_hits & hits)
+              for a in hits:assert targets[a][1]=='details/'+shard.name
+              detail_hits.update(hits)
+              if hits:
+                  target=new_dir/'details'/shard.name
+                  write(target,updated)
+                  restored=copy.deepcopy(updated)
+                  for m in restored['products'].values():
+                      for v in m['variants']:
+                          a=str(v.get('article'))
+                          if a in hits:v['wholesalePrice']=prices[a][1]
+                  assert restored==original
+          assert detail_hits==set(prices),detail_hits
+          assert set(snapshot)=={p.relative_to(new_dir) for p in new_dir.rglob('*') if p.is_file()}
+          assert all(sha(old_dir/p)==h for p,h in snapshot.items())
+          changed={p.as_posix() for p,h in snapshot.items() if sha(new_dir/p)!=h}
+          assert changed=={'catalog-index.json',*(v[1] for v in targets.values())},changed
+          for path,src,dst in [('index.html',old_shell,shell),('app.js',old,epoch)]:
+              p=root/path
+              b=p.read_text(encoding='utf-8')
+              assert src in b
+              p.write_text(b.replace(src,dst),encoding='utf-8')
+          # New shell and immutable data path; leave previous version files untouched.
+          new_resources=copy.deepcopy(resources)
+          for r in new_resources:
+              r['url']=r['url'].replace(old_shell,shell).replace(old+'/',epoch+'/')
+              r['sha256']=sha(root/urlsplit(r['url']).path)
+          new_sw=sw[:match.start(1)]+json.dumps(new_resources,ensure_ascii=False,indent=2)+sw[match.end(1):]
+          new_sw=new_sw.replace('const SHELL_VERSION="'+old_shell+'"','const SHELL_VERSION="'+shell+'"')
+          assert 'const SHELL_VERSION="'+shell+'"' in new_sw
+          (root/'sw.js').write_text(new_sw,encoding='utf-8')
+          marker=load(root/'data/current-public-release.json')
+          assert marker['epoch']==old and marker['counts']=={'models':663,'variants':1535,'newExecutions':96,'newMedia':531,'visibleMedia':7205}
+          marker['commonEpoch']=old
+          marker['epoch']=epoch
+          marker['wholesalePriceRevision']='20261206-01'
+          (root/'data/current-public-release.json').write_text(json.dumps(marker,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          pathlib.Path('/tmp/myt-price-test.json').write_text(json.dumps(targets),encoding='utf-8')
+          for a,(mid,shard,sid,before,after,img) in sorted(targets.items()):print(a,sid,before,'->',after,flush=True)
+          print('Verified exactly 16 wholesale prices in index and details; all other fields identical; 6 deferred absent; all previous files unchanged',flush=True)
+          PY
+          node --check app.js
+          node --check sw.js
+          git diff --check
+      - name: Install browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Verify all 16 prices in both viewports and offline
+        run: |
+          python - <<'PY'
+          import pathlib,json,threading,functools,urllib.parse
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=pathlib.Path('.').resolve()
+          targets=json.loads(pathlib.Path('/tmp/myt-price-test.json').read_text())
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}/'
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (390,1440):
+                  context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
+                  errors=[]
+                  page=context.new_page()
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base,wait_until='domcontentloaded')
+                  page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                  assert page.evaluate('state.filtered.length')==663
+                  assert page.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
+                  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                  for article,(mid,shard,sid,before,after,img) in targets.items():
+                      detail=context.new_page()
+                      detail.on('pageerror',lambda e:errors.append(str(e)))
+                      try:
+                          detail.goto(base+f'#product={mid}&variant={sid}',wait_until='domcontentloaded')
+                          detail.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&typeof state!=="undefined"&&String(state.products.find(p=>p.id===mid)?._selected)===String(sid)''',arg=[mid,sid],timeout=30000)
+                          detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=img,timeout=30000)
+                          actual=detail.locator('#productDetail .detail-price').inner_text()
+                          assert int(''.join(c for c in actual if c.isdigit()))==after,(article,actual,after)
+                          assert detail.evaluate('''([mid,sid])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).wholesalePrice''',[mid,sid])==after
+                          # No order submitted: test only local cart and its calculated price.
+                          value=detail.evaluate('''([mid,sid])=>{state.cart={};addToCart(mid,sid);const r=cartRows();return r.length===1&&r[0].qty===1?r[0].variant.wholesalePrice:null}''',[mid,sid])
+                          assert value==after,(article,'cart',value,after)
+                          detail.evaluate("state.cart={};storage.write('forma:cart',state.cart)")
+                          print(width,article,after,'PASS detail, primary photo, catalog and cart',flush=True)
+                      finally:detail.close()
+                  assert not errors,errors
+                  context.set_offline(True)
+                  offline=context.new_page()
+                  offline.on('pageerror',lambda e:errors.append(str(e)))
+                  offline.goto(base,wait_until='domcontentloaded')
+                  offline.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                  assert offline.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
+                  for article,(mid,shard,sid,before,after,img) in targets.items():
+                      assert offline.evaluate('''([mid,sid])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).wholesalePrice''',[mid,sid])==after
+                  assert not errors,errors
+                  context.close()
+                  print(width,'PASS offline all corrected prices',flush=True)
+              browser.close()
+          server.shutdown()
+          PY
+      - name: Stage corrected site without changing production
+        run: |
+          git config user.name "release-verification"
+          git config user.email "release-verification@users.noreply.github.com"
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = a4adf744c3594d871e62b5136b7e7927f6ed25d7
+          git add -- index.html app.js sw.js data/current-public-release.json data/releases/20261205-97b87afe8996c0bb-myt-prices-v1
+          git diff --cached --name-only
+          git commit -m "Correct 16 published wholesale prices to verified values"
+          git push origin HEAD:refs/heads/release/staged-myt-prices-20261206
+          git rev-parse HEAD
