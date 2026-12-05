@@ -8,7 +8,7 @@ permissions:
 jobs:
   intake:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Generate ephemeral intake certificate
@@ -26,7 +26,7 @@ jobs:
           set -euo pipefail
           umask 077
           d="$RUNNER_TEMP/sealed"
-          for i in $(seq 1 36); do
+          for i in $(seq 1 60); do
             git fetch --quiet --depth=1 origin refs/heads/audit/sealed-supplier-media-2026-12-05
             if git show "FETCH_HEAD:audits/sealed-media-requests/${GITHUB_RUN_ID}.b64" > "$d/request.b64" 2>/dev/null; then
               base64 -d "$d/request.b64" > "$d/request.cms"
@@ -41,7 +41,7 @@ jobs:
           set -euo pipefail
           umask 077
           python3 - <<'PY'
-          import json,os,sys,runpy,re
+          import json,os,sys,runpy,re,subprocess
           from concurrent.futures import ThreadPoolExecutor
           from pathlib import Path
           sys.path.insert(0,"scripts")
@@ -49,24 +49,38 @@ jobs:
           request=json.loads((root/"request.json").read_text())
           assert set(request)=={"runId","articles","recipientCertificate"} and str(request["runId"])==os.environ["GITHUB_RUN_ID"]
           articles=request["articles"]
-          assert isinstance(articles,list) and 1<=len(articles)<=24 and len(set(articles))==len(articles)
+          assert isinstance(articles,list) and 1<=len(articles)<=66 and len(set(articles))==len(articles)
           assert all(isinstance(a,str) and re.fullmatch(r"[1-9][0-9]{0,11}",a) for a in articles)
           cert=request["recipientCertificate"]
           assert isinstance(cert,str) and cert.startswith("-----BEGIN CERTIFICATE-----") and len(cert)<5000
           (root/"recipient.pem").write_text(cert)
           module=runpy.run_path("scripts/stage-supplier-media.py")
-          target=root/"result"
-          target.mkdir()
-          def stage(a):
-              return module["stage"](a,target/a)
-          with ThreadPoolExecutor(max_workers=4) as pool:
-              results=list(pool.map(stage,articles))
-          print(json.dumps({"requested":len(articles),"staged":sum(bool(r["images"]) for r in results),"images":sum(len(r["images"]) for r in results)}))
+          for i in range(0,len(articles),22):
+              part=i//22+1
+              target=root/f"result-{part}"
+              target.mkdir()
+              def stage(a):
+                  return module["stage"](a,target/a)
+              with ThreadPoolExecutor(max_workers=4) as pool:
+                  results=list(pool.map(stage,articles[i:i+22]))
+              print(json.dumps({"part":part,"requested":len(results),"staged":sum(bool(r["images"]) for r in results),"images":sum(len(r["images"]) for r in results)}))
+              tar=root/f"photos-{part}.tar.gz"
+              subprocess.run(["tar","-czf",str(tar),"-C",str(target),"."],check=True)
+              subprocess.run(["openssl","cms","-encrypt","-binary","-aes-256-gcm","-outform","DER","-in",str(tar),"-out",str(root/f"photos-{part}.cms"),str(root/"recipient.pem")],check=True)
+              tar.unlink()
           PY
-          tar -czf "$RUNNER_TEMP/sealed/photos.tar.gz" -C "$RUNNER_TEMP/sealed/result" .
-          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/sealed/photos.tar.gz" -out "$RUNNER_TEMP/sealed/photos.cms" "$RUNNER_TEMP/sealed/recipient.pem"
       - uses: actions/upload-artifact@v4
         with:
-          name: encrypted-supplier-media
-          path: ${{ runner.temp }}/sealed/photos.cms
+          name: encrypted-supplier-media-1
+          path: ${{ runner.temp }}/sealed/photos-1.cms
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: encrypted-supplier-media-2
+          path: ${{ runner.temp }}/sealed/photos-2.cms
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: encrypted-supplier-media-3
+          path: ${{ runner.temp }}/sealed/photos-3.cms
           retention-days: 1
