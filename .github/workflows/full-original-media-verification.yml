@@ -1,0 +1,56 @@
+name: Full original media release verification
+on:
+  push:
+    branches: ['audit/grid-cleanup-2026-12-05']
+    paths: ['.github/workflows/full-original-media-verification.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3d7ac7de47e81a27a46560a2ed17f95523aee196
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: gkkm8bm7rn-eng/forma-designer-private
+          ref: 85b87b18569c2fdb03d575faf254364c3648b1d2
+          path: .designer-source
+      - name: Verify actual old media bytes, exact galleries and source review
+        run: |
+          python scripts/audit-catalog-media.py --gate --release
+          python scripts/check-review-history.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python scripts/check-catalog-transition.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python - <<'PY'
+          import hashlib,json,pathlib
+          p=pathlib.Path('.')
+          w=json.loads((p/'data/catalog-index.json').read_text())
+          rules=json.loads((p/'data/catalog-policy.json').read_text())
+          ledger=json.loads((p/'audits/full-catalog-media-2026-12-02.json').read_text())
+          seen={}
+          for row in ledger['rows']:
+              for name,expected in zip(row['galleryPaths'],row['galleryBlobs']):
+                  if name in seen:
+                      assert seen[name]==expected
+                      continue
+                  b=(p/name).read_bytes()
+                  actual=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+                  assert actual==expected, 'Master image bytes mismatch: '+name
+                  seen[name]=actual
+          required=set()
+          for m in w['products']:
+              d=json.loads((p/'data'/m['detailShard']).read_text())['products'][m['id']]
+              for v in d['variants']:
+                  if str(v['sourceId']) in rules['aliases'] or v.get('mediaReviewHold'): continue
+                  required.update(v['images'])
+          missing=0;different=0;equal=0
+          for name in sorted(required):
+              f=p/'.designer-source'/name
+              if not f.is_file():missing+=1
+              elif hashlib.sha256(f.read_bytes()).digest()!=hashlib.sha256((p/name).read_bytes()).digest():different+=1
+              else:equal+=1
+          print(json.dumps({'verifiedMasterGalleryFiles':len(seen),'requiredVisibleOldFiles':len(required),'designerAlreadyEqual':equal,'designerMissing':missing,'designerDifferent':different}))
+          PY
