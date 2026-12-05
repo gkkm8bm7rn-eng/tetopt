@@ -158,7 +158,10 @@ def check_candidate(documents):
 def make_candidate(rows, pricing):
     docs=CAN["source_documents"]()
     legacy=load(ROOT/"catalog.json")
+    from archive_guard import apply_archive_guards
+    pricing,archive_matches=apply_archive_guards(pricing,rows,wholesale_root=ROOT)
     report=INTAKE["plan"](rows,INTAKE["catalog_records"](),load(POLICY),pricing)
+    report["archiveGuard"]=archive_matches["wholesale"]
     # A legacy conflict is isolated in review rather than blocking other valid rows.
     old={str(v["sourceId"]):v for m in legacy["products"] for v in m["variants"]}
     valid=[]
