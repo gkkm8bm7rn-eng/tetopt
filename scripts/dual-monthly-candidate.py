@@ -23,6 +23,15 @@ def write(path,doc):
 def read_designer(root):
     index=load(root/"data/catalog-index.json")
     shards={p.relative_to(root/"data").as_posix():load(p) for p in (root/"data/details").glob("*.json")}
+    routing=root/"data/catalog-routing.json"
+    if routing.is_file():
+        route=load(routing)
+        if route.get("schemaVersion")!=1 or not isinstance(route.get("aliases"),dict):
+            raise ValueError("Invalid shared catalog routing")
+        ids={str(v["sourceId"]) for m in index["products"] for v in m["variants"]}
+        if not set(map(str,route["aliases"].values()))<=ids or set(route["aliases"])&ids:
+            raise ValueError("Invalid shared catalog aliases")
+        return index,shards,set()
     app=(root/"app.js").read_text(encoding="utf-8")
     match=re.search(r"const DECEMBER_VARIANT_ALIASES=new Map\((.*?)\);",app)
     if not match or "const UNPUBLISHED_SOURCE_IDS=new Set(DECEMBER_VARIANT_ALIASES.keys());" not in app:
@@ -139,6 +148,9 @@ def main():
     shared_docs,shared_report=SHARED["projection"](compiled["data/catalog-index.json"],
         {k.removeprefix("data/"):v for k,v in compiled.items() if k.startswith("data/details/")},
         compiled["data/catalog-policy.json"],compiled["data/category-assignments.json"],fi)
+    shared_ids={str(v["sourceId"]) for m in shared_docs["data/catalog-index.json"]["products"] for v in m["variants"]}
+    dr["visibleAppliedCount"]=sum(str(x["sourceId"]) in shared_ids for x in dr["applied"])
+    dr["outsideSharedCatalogAppliedCount"]=len(dr["applied"])-dr["visibleAppliedCount"]
     if sha(a.xlsx)!=source_hash or sha(a.rules)!=rules_hash:raise ValueError("Private inputs changed")
     if W["CAN"]["source_documents"]()!=docs or load(ROOT/"catalog.json")!=legacy:raise ValueError("Wholesale source changed during build")
     # Keep an external review package; no frontend, no upload, no publication.
