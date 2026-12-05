@@ -82,6 +82,7 @@ def main():
         assert name_specs_digest(v["name"],v["specs"])==digest
         before=r["identitySha256"]
         v["article"]=short["article"]=art
+        v["supplierName"]=short["supplierName"]=v["name"]  # Exact title from the confirmed worksheet row
         r["article"]=art;r["identitySha256"]=identity(m,v,short.get("label"))
         bindings.append({"sourceId":str(sid),"article":art,"modelId":m["id"],"shard":m["detailShard"],
             "oldIdentity":before,"newIdentity":r["identitySha256"],"source":"d","sourceRow":line,
@@ -92,7 +93,9 @@ def main():
         "sheet":"Worksheet","date":"2026-12-01","articleColumn":"B","nameColumn":"C","specsColumn":"D"}},"bindings":bindings,"unresolvedConflicts":[]}
     for sid,v in full.items():
         expected=deepcopy(prior_full[sid])
-        if sid in BINDINGS:expected["article"]=BINDINGS[sid][0]
+        if sid in BINDINGS:
+            expected["article"]=BINDINGS[sid][0]
+            expected["supplierName"]=expected["name"]
         assert v==expected, sid
     assert [m["id"] for m in index["products"]]==[m["id"] for m in old["products"]]
     recount(index,ledger,rules)
