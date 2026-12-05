@@ -1,0 +1,36 @@
+name: Fluffy exact split isolated validation
+on:
+  push:
+    branches: ['audit/grid-cleanup-2026-12-05']
+    paths: ['.github/workflows/fluffy-split.yml']
+permissions:
+  contents: write
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply exact one-SKU migration and validate
+        run: |
+          python3 scripts/split-fluffy-2026-12-05.py
+          python3 scripts/check-review-history.py 801436b5b7739a9016195681acb3ce9946e9b233
+          python3 scripts/check-review-history.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python3 scripts/check-catalog-transition.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python3 scripts/audit-catalog-media.py --gate --release
+          python3 scripts/check-update-cycle.py
+          python3 scripts/monthly-price-intake.py --self-test
+          python3 scripts/monthly-candidate.py --self-test
+          python3 scripts/canonical-catalog.py --verify
+          python3 scripts/export-designer-catalog.py --verify
+          node scripts/check-cache-lifecycle.cjs
+          node scripts/check-card-layout.cjs
+          git diff --exit-code -- assets merchandising.json
+      - name: Commit only validated changes to isolated branch
+        run: |
+          git config user.name "catalog validation"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog-index.json data/details/003.json data/catalog-policy.json audits/full-catalog-media-2026-12-02.json audits/structural-transitions/1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0.json index.html storefront.css sw.js
+          git commit -m "Split only Fluffy 25973 into its protected four-leg card"
+          git push origin HEAD:refs/heads/audit/grid-cleanup-2026-12-05
