@@ -49,13 +49,15 @@ def name_index(records, rules):
             if not key:
                 continue
             entry = result[key].setdefault(mid, {"modelId": mid, "modelName": model_name,
-                "matchedTitles": set(), "matchKinds": set(), "sourceIds": set(), "visibleMatch": False})
+                "matchedTitles": set(), "matchKinds": set(), "sourceIds": set(), "articles": set(), "visibleMatch": False})
             entry["matchedTitles"].add(name)
             entry["matchKinds"].add(kind)
             entry["sourceIds"].add(str(v["sourceId"]))
+            if v.get("article"):
+                entry["articles"].add(str(v["article"]))
             entry["visibleMatch"] |= not hidden
     def clean(e):
-        return {**e, **{k: sorted(e[k]) for k in ("matchedTitles", "matchKinds", "sourceIds")}}
+        return {**e, **{k: sorted(e[k]) for k in ("matchedTitles", "matchKinds", "sourceIds", "articles")}}
     return {k: [clean(v) for _,v in sorted(ms.items())] for k,ms in result.items()}
 
 # Reviewed distinct constructions are not merged merely because supplier
@@ -77,9 +79,19 @@ def audit_groupings(index):
         status = "review-required"
         if mids in REVIEWED_SEPARATE:
             status = "keep-separate-constructions"
-        elif mids == frozenset(("model-500", "model-501")):
-            status = "supplier-dimensions-conflict"
-        result.append({"groupingKey": key, "status": status, "models": candidates})
+        elif {c["modelId"]: (c["sourceIds"], c["articles"]) for c in candidates} == {
+                "model-500": (["1682"], ["12919"]),
+                "model-501": (["1683"], ["19218"])}:
+            # Owner confirmed 2026-12-05: both sizes exist in stock, from
+            # different supplier shipments. Not a duplicate or a data error.
+            status = "keep-separate-confirmed-dimensions"
+        record = {"groupingKey": key, "status": status, "models": candidates}
+        if status == "keep-separate-confirmed-dimensions":
+            record["ownerDecision"] = {
+                "date": "2026-12-05",
+                "reason": "Different shipment dimensions; both products exist. Keep separate; no further duplicate review.",
+                "dimensionsCm": {"12919": [110, 41, 211], "19218": [120, 45, 210]}}
+        result.append(record)
     return result
 
 def annotate_candidates(candidates, records, rules):
@@ -134,7 +146,18 @@ def self_test():
     records += [{"sourceId":275,"modelId":"other","modelName":"Стул Макси/Maxi поворотный",
                  "supplierName":names[2],"article":"10473"}]
     assert annotate_candidates(new, records, {}) and new[0]["groupingStatus"] == "manual-model-choice"
-    print("PASS: title-only grouping, color vocabulary, construction/material retention, existing/new/ambiguous groups")
+    # Owner-confirmed Black Label distinction is exact, not a blanket title exemption.
+    title = "Шкаф книжный Black Label (мод. DA-2289)"
+    black = [{"sourceId":1682,"modelId":"model-500","modelName":title,"article":"12919"},
+             {"sourceId":1683,"modelId":"model-501","modelName":title,"article":"19218"}]
+    audit = audit_groupings(name_index(black, {}))
+    assert len(audit) == 1 and audit[0]["status"] == "keep-separate-confirmed-dimensions"
+    assert audit[0]["ownerDecision"]["dimensionsCm"]["12919"] == [110,41,211]
+    changed = [dict(black[0]), dict(black[1],article="99999")]
+    assert audit_groupings(name_index(changed, {}))[0]["status"] == "review-required"
+    assert audit_groupings(name_index(black + [
+        dict(black[0],sourceId=9999,article="99998")], {}))[0]["status"] == "review-required"
+    print("PASS: title-only grouping, color vocabulary, construction/material retention, existing/new/ambiguous groups, owner-confirmed Black Label separation")
 
 if __name__ == "__main__":
     self_test()
