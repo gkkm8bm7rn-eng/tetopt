@@ -96,30 +96,49 @@ jobs:
                   data=json.loads((root/site/'data/releases'/epoch/'catalog-index.json').read_text())
                   for width in (390,1440):
                       context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
-                      page=context.new_page();errors=[]
-                      page.on('pageerror',lambda e:errors.append(str(e)))
+                      errors=[]
                       base=f'http://127.0.0.1:{server.server_port}/{site}/'
+                      def new_page():
+                          p=context.new_page()
+                          p.on('pageerror',lambda e:errors.append(str(e)))
+                          return p
+                      page=new_page()
                       page.goto(base,wait_until='domcontentloaded')
                       page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
                       assert page.evaluate('state.filtered.length')==663
+                      assert page.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
                       assert page.evaluate('state.filtered.every((p,i,a)=>i===0||arrivalPriority(a[i-1]).tier>=arrivalPriority(p).tier)')
-                      page.evaluate("navigator.serviceWorker.ready")
                       page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                      print(site,width,'catalog and service worker PASS',flush=True)
                       for article in ('25052','10467','24396','21856','20269','12972'):
                           model,variant=next((m,v) for m in data['products'] for v in m['variants'] if str(v.get('article'))==article)
                           mid,sid=model['id'],variant['sourceId']
-                          page.goto(base+f'#product={mid}&variant={sid}')
-                          page.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog').open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&state.products.find(p=>p.id===mid)?._selected===sid''',arg=[mid,sid],timeout=15000)
-                          page.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&im.src.includes(p)}''',arg=variant['primaryImage'],timeout=15000)
-                          actual=page.locator('#productDetail .detail-price').inner_text()
-                          price=variant['wholesalePrice' if site=='tetopt' else 'designerPrice']
-                          assert int(''.join(c for c in actual if c.isdigit()))==price,(article,actual,price)
+                          print(site,width,'testing direct product link',article,mid,sid,flush=True)
+                          detail=new_page()
+                          try:
+                              # Fresh document navigation is essential: a hash-only change on an
+                              # already loaded catalog does not execute its direct-link initializer.
+                              detail.goto(base+f'#product={mid}&variant={sid}',wait_until='domcontentloaded')
+                              detail.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&typeof state!=="undefined"&&String(state.products.find(p=>p.id===mid)?._selected)===String(sid)''',arg=[mid,sid],timeout=30000)
+                              detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=variant['primaryImage'],timeout=30000)
+                              actual=detail.locator('#productDetail .detail-price').inner_text()
+                              price=variant['wholesalePrice' if site=='tetopt' else 'designerPrice']
+                              assert int(''.join(c for c in actual if c.isdigit()))==price,(article,actual,price)
+                          except Exception:
+                              print('DIAGNOSTIC',site,width,article,detail.evaluate('''([mid,sid])=>({url:location.href,dialogOpen:document.querySelector('#productDialog')?.open,detailId:document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId,selected:typeof state==="undefined"?null:state.products.find(p=>p.id===mid)?._selected,expected:sid,detailText:document.querySelector('#productDetail')?.innerText.slice(0,200),image:document.querySelector('#galleryMain')?.getAttribute('src'),imageWidth:document.querySelector('#galleryMain')?.naturalWidth})''', [mid,sid]), 'page errors:',errors,flush=True)
+                              raise
+                          finally:
+                              detail.close()
+                          print(site,width,article,'PASS: direct link, exact variant, primary image, price',flush=True)
                       assert not errors,errors
                       context.set_offline(True)
-                      page.goto(base,wait_until='domcontentloaded')
-                      page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                      offline=new_page()
+                      offline.goto(base,wait_until='domcontentloaded')
+                      offline.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                      assert offline.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
+                      assert not errors,errors
                       context.close()
-                      print(site,width,'PASS: catalog, six exact items, images, prices, offline restart')
+                      print(site,width,'PASS: catalog, six exact items, images, prices, offline restart',flush=True)
               browser.close()
           server.shutdown()
           PY
