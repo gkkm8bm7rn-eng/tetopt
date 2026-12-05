@@ -75,6 +75,20 @@ def norm(value):
     # dimension symbols. A changed identity is a review, not a fuzzy match.
     return " ".join(str(value or "").casefold().replace("ё","е").split())
 
+# Explicit piece-count packaging rows are never catalog SKUs. Inspect only
+# title/spec text, not ordinary logistics columns; real sets remain products.
+_PACK_COUNT = r"\d+\s*(?:шт\.?|штук(?:а|и)?|ед\.?|единиц(?:а|ы)?)"
+_PACK_UNIT = r"упак(?:овк(?:е|ах|у|и|а|ок)|\.?)"
+_PACK_PATTERN = re.compile(
+    r"(?<!\w)" + _PACK_COUNT + r"\s*(?:в|на|/)\s*(?:\d+(?:\s*[-–]\s*(?:х|хъ))?\s*)?(?:одной\s+)?" + _PACK_UNIT + r"(?!\w)"
+    r"|(?<!\w)" + _PACK_UNIT + r"\s*[:=–-]?\s*(?:по\s*)?" + _PACK_COUNT + r"(?!\w)"
+    r"|(?<!\w)(?:в|на)\s+(?:одной\s+)?" + _PACK_UNIT + r"\s*[:=–-]?\s*(?:по\s*)?" + _PACK_COUNT + r"(?!\w)"
+)
+
+def packaging_row(row):
+    return any(_PACK_PATTERN.search(norm(row.get(k))) for k in ("name", "specs"))
+
+
 def article(value):
     if not isinstance(value, str) or not re.fullmatch(r"[0-9]+(?:\.0+)?",value.strip()):
         raise ValueError("Invalid explicit supplier article")
@@ -231,7 +245,8 @@ def plan(rows, records, rules, pricing):
     for row in rows:
         try:
             a=article(row.get("article"))
-            counts[a]+=1
+            if not packaging_row(row):
+                counts[a]+=1
         except ValueError:
             a=None
         parsed.append((a,row))
@@ -240,6 +255,13 @@ def plan(rows, records, rules, pricing):
     def add(kind,row,a,reason,**extra):
         report[kind].append({"row":row.get("row"),"article":a,"reason":reason,**extra})
     for a,row in parsed:
+        # Owner rule (2026-12-05): ignore packaging articles entirely, even
+        # if the plain counterpart is absent or the price/identity is invalid.
+        if packaging_row(row):
+            reason="Packaging-only row; ignore entirely, use non-packaging article only"
+            add("excluded",row,a,reason,exclusionType="packaging")
+            add("designerExcluded",row,a,reason,exclusionType="packaging")
+            continue
         wx,dx=a in wholesale_excluded,a in designer_excluded
         if wx:
             add("excluded",row,a,"Wholesale archived or excluded; do not activate")
@@ -398,6 +420,20 @@ def self_test():
                  dict(r,article="555",name="lamp",specs="metal"),
                  dict(r,article="987654321"),dict(r,article="20642")],records,rules,pricing)
     assert len(report["updates"])==1 and len(report["review"])==1
+    # Packaging-only lines must not enter price, identity, grouping or photo queues.
+    for title in ("Стул Асти (4шт.в 2-х упаковках)", "Кресло Urban S (2 шт. в 1 упаковке)",
+                  "Стул (1 штука в упаковке)", "Стул (2 штуки в упаковке)",
+                  "Стул (упаковка: 2 шт.)", "Стул (в упаковке 2 шт.)"):
+        assert packaging_row({"name":title}), title
+        q=plan([dict(r,article="987",name=title,wholesale="invalid")],records,rules,pricing)
+        assert len(q["excluded"])==len(q["designerExcluded"])==1
+        assert q["excluded"][0]["exclusionType"]=="packaging"
+        assert not any(q[k] for k in ("updates","designerUpdates","newCandidates","review","designerReview"))
+    for title in ("Корзина (набор из 2 штук)", "Шкафы (набор 3 шт.)", "Стол + 2 стула", "Стул"):
+        assert not packaging_row({"name":title}), title
+    assert packaging_row({"name":"Стул","specs":"2 шт. в упаковке"})
+    q=plan([r,dict(r,name="chair (2 шт. в упаковке)")],records,rules,pricing)
+    assert len(q["updates"])==len(q["designerUpdates"])==1 and len(q["excluded"])==1
     assert len(report["designerUpdates"])==1 and len(report["designerReview"])==3
     assert len(report["newCandidates"])==1 and len(report["excluded"])==2
     assert report["notInPriceList"]==[{"sourceId":3,"article":"777"}]
