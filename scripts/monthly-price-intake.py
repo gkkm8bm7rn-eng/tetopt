@@ -14,6 +14,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 from catalog_policy import ROOT, POLICY, load, validate
+from name_grouping import annotate_candidates, self_test as test_grouping
 
 RULE_KEYS = {"schemaVersion","version","wholesaleRegularFactor","wholesalePromoFactor",
              "designerRegularFactor","designerPromoFactor","wholesaleRound","designerRound",
@@ -312,6 +313,7 @@ def plan(rows, records, rules, pricing):
                 "review-all-frames-and-full-three-quarter-cover",
                 "select-category-and-gallery-by-complexity",
                 "approve-structural-transition-and-media","validate-before-publication"])
+    report["existingGroupingReview"]=annotate_candidates(report["newCandidates"],records,rules)
     seen={a for a,_ in parsed if a}
     report["notInPriceList"]=[{"sourceId":v["sourceId"],"article":v["article"]}
         for v in records if v.get("article") and str(v["article"]) not in seen]
@@ -326,6 +328,7 @@ def test_rules():
         "wholesaleExcludedArticles":["987654321"],"designerExcludedArticles":["987654320"]})
 
 def self_test():
+    test_grouping()
     pricing=test_rules()
     r={"article":"123","row":2,"name":"chair","specs":"red","wholesale":"1000",
        "wholesalePromo":"","retail":"2000","retailPromo":"0"}

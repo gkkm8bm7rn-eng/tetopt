@@ -1,0 +1,3 @@
+# Stage 9 — title-first grouping, 2026-12-05
+
+Owner rule: compare actual product titles, not appended descriptions. Strip only recognized color words; preserve construction, material, base, size and mechanisms in titles. Price or packaging prose does not create a separate model by itself. Existing model/supplier-name disagreement remains review-only. Incoming candidates receive existing model suggestions or proposed new groups by title. No creation, reassignment, photo approval, price-rule disclosure or live deployment occurs. Existing catalog groups are audited in the private report; the four reviewed construction clusters are retained and the DA-2289 dimensional conflict held. Maxi consolidation is separately protected by the structural decision and media gate.

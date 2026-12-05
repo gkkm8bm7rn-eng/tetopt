@@ -251,6 +251,10 @@ def main():
                 "tasks":[{"article":v["article"],"name":v["name"],"specs":v["specs"],
                           "sources":MEDIA["urls"](v["article"]),
                           "status":"identity-review-before-staging",
+                          "groupingKey":v["groupingKey"],
+                          "groupingStatus":v["groupingStatus"],
+                          "modelGroupingCandidates":v["modelGroupingCandidates"],
+                          "proposedGroupArticles":v["proposedGroupArticles"],
                           "requiredSteps":v["requiredSteps"]} for v in report["newCandidates"]]})
             write("designer-price-delta.json",{"schemaVersion":1,"kind":"designer-price-delta",
                 "completeCatalog":False,"prices":designer})
