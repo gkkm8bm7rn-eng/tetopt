@@ -1,0 +1,29 @@
+name: Private-test public catalog snapshot
+on:
+  push:
+    branches: ['audit/monthly-e2e-snapshot-2026-12-05']
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9683422f8f2e108abf2a8bb7e518dcfc1585d3bc
+      - name: Verify unchanged public catalog and asset bytes
+        run: |
+          python3 scripts/audit-catalog-media.py --gate --release
+          python3 scripts/canonical-catalog.py --verify
+      - name: Package exact public source, no private input
+        run: |
+          mkdir -p "$RUNNER_TEMP/tetopt-snapshot"
+          git archive HEAD scripts data audits catalog.json merchandising.json | tar -xf - -C "$RUNNER_TEMP/tetopt-snapshot"
+          git ls-tree -r HEAD assets > "$RUNNER_TEMP/tetopt-snapshot/asset-git-tree.tsv"
+          git rev-parse HEAD > "$RUNNER_TEMP/tetopt-snapshot/source-commit.txt"
+          git ls-tree -r HEAD scripts data audits catalog.json merchandising.json > "$RUNNER_TEMP/tetopt-snapshot/source-git-tree.tsv"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-catalog-e2e-snapshot
+          path: ${{ runner.temp }}/tetopt-snapshot/
+          retention-days: 1
