@@ -11,6 +11,7 @@ from collections import defaultdict
 from catalog_policy import ROOT, POLICY, AUDIT, load
 W=runpy.run_path(str(ROOT/"scripts/monthly-candidate.py"))
 D=runpy.run_path(str(ROOT/"scripts/designer-monthly-candidate.py"))
+SHARED=runpy.run_path(str(ROOT/"scripts/project-shared-designer-catalog.py"))
 I=W["INTAKE"]
 KNOWN_TITLES={"model-142","model-150","model-153","model-112"}
 KNOWN_BINDINGS={1779:"25895",1780:"25967",1872:"25656",1875:"25909",1876:"26038",1877:"26039"}
@@ -105,7 +106,10 @@ def main():
     docs=W["CAN"]["source_documents"]();legacy=load(ROOT/"catalog.json");records=I["catalog_records"]()
     wholesale_policy=load(POLICY)
     from archive_guard import apply_archive_guards
-    pricing,archive_matches=apply_archive_guards(pricing,rows,ROOT,designer_root)
+    pricing,archive_matches=apply_archive_guards(pricing,rows,wholesale_root=ROOT)
+    # The master decides assortment. Separate price validity is not a visibility rule.
+    legacy_designer_price_exclusions=list(pricing["designerExcludedArticles"])
+    pricing["designerExcludedArticles"]=sorted(set(pricing["wholesaleExcludedArticles"])|set(wholesale_policy["excludedArticles"]))
     report=I["plan"](rows,records,wholesale_policy,pricing)
     report["archiveGuard"]=archive_matches["wholesale"]
     # Use the same legacy-conflict rule as the standalone monthly candidate.
@@ -128,8 +132,13 @@ def main():
     repair={"titleSync":[],"articleBindings":[]}
     if a.repair_known_december_designer:di,ds,repair=repair_december(di,ds,rows,records)
     fi,fd,dr=D["prepare"](di,ds,rows,pricing,hidden)
-    dr["archiveGuard"]=archive_matches["designer"]
+    dr["archiveGuard"]=archive_matches["wholesale"]
+    dr["formerDesignerPriceExclusionCount"]=len(legacy_designer_price_exclusions)
     if D["prepare"](fi,fd,rows,pricing,hidden)[:2]!=(fi,fd):raise ValueError("Non-idempotent designer candidate")
+    # Price results are applied to the master structure, never the old designer layout.
+    shared_docs,shared_report=SHARED["projection"](compiled["data/catalog-index.json"],
+        {k.removeprefix("data/"):v for k,v in compiled.items() if k.startswith("data/details/")},
+        compiled["data/catalog-policy.json"],compiled["data/category-assignments.json"],fi)
     if sha(a.xlsx)!=source_hash or sha(a.rules)!=rules_hash:raise ValueError("Private inputs changed")
     if W["CAN"]["source_documents"]()!=docs or load(ROOT/"catalog.json")!=legacy:raise ValueError("Wholesale source changed during build")
     # Keep an external review package; no frontend, no upload, no publication.
@@ -138,9 +147,8 @@ def main():
         package=Path(tmp)/"candidate";package.mkdir(mode=0o700)
         for k,v in compiled.items():write(package/"wholesale"/k,v)
         write(package/"canonical-wholesale.json",bundle)
-        write(package/"designer/data/catalog-index.json",fi)
-        for k,v in fd.items():write(package/"designer/data"/k,v)
-        write(package/"private-review.json",{"schemaVersion":1,"kind":"two-catalog-review-only","sheet":sheet,"header":header,"rows":len(rows),"sourceSha256":source_hash,"rulesSha256":rules_hash,"mediaVerification":level,"galleryReferences":gallery_count,"wholesaleStats":stats,"wholesaleReview":report,"designerRepair":repair,"designerReview":dr,"publicationReady":False})
+        for k,v in shared_docs.items():write(package/"designer"/k,v)
+        write(package/"private-review.json",{"schemaVersion":1,"kind":"two-catalog-review-only","sheet":sheet,"header":header,"rows":len(rows),"sourceSha256":source_hash,"rulesSha256":rules_hash,"mediaVerification":level,"galleryReferences":gallery_count,"wholesaleStats":stats,"wholesaleReview":report,"designerRepair":repair,"designerReview":dr,"sharedCatalog":shared_report,"publicationReady":False})
         if out.exists():raise ValueError("Output already exists")
         package.rename(out)
     print(json.dumps({"wholesale":stats["matched"],"designer":len(dr["applied"]),"newCandidates":len(report["newCandidates"]),"titleSync":len(repair["titleSync"]),"articleBindings":len(repair["articleBindings"]),"galleryReferences":gallery_count,"mediaVerification":level,"publicationReady":False}))
