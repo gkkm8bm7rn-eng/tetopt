@@ -1,0 +1,137 @@
+name: Verify public release inbox
+on:
+  push:
+    branches: ['release/verified-common-2026-12-05']
+    paths: ['release-inbox/release-part-*.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: verified-common-release
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require the complete transfer and verify every file
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          root=pathlib.Path('release-inbox')
+          parts=[root/f'release-part-{i:02d}.zip' for i in range(1,7)]
+          assert all(p.is_file() for p in parts), 'Upload all six numbered ZIPs together'
+          dest=pathlib.Path('payload')
+          seen={}
+          for part in parts:
+              with zipfile.ZipFile(part) as z:
+                  assert z.testzip() is None
+                  for info in z.infolist():
+                      n=info.filename;p=pathlib.PurePosixPath(n)
+                      assert not p.is_absolute() and '..' not in p.parts and n not in seen and not info.is_dir()
+                      b=z.read(info)
+                      seen[n]=hashlib.sha256(b).hexdigest()
+                      f=dest/n;f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(b)
+          assert seen.pop('transfer-checksums.json')=='94d4bfed220d79fdc39d1f4654a2e7aab1f60756652e549228cdd5c6d78ffc9f'
+          assert seen==json.loads((dest/'transfer-checksums.json').read_text())
+          print('Verified',len(seen),'exact public files')
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a2a71457492317d567dee664e7e26f0038db8e7
+          path: candidate/tetopt
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: gkkm8bm7rn-eng/forma-designer-private
+          ref: 85b87b18569c2fdb03d575faf254364c3648b1d2
+          path: candidate/forma-designer-private
+      - name: Apply exact public overlays and verify original and new gallery bytes
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib,shutil
+          p=pathlib.Path('payload');c=pathlib.Path('candidate')
+          m=json.loads((p/'release-manifest.json').read_text())
+          assert m['counts']=={'models':663,'variants':1535,'newExecutions':96,'newMedia':531,'visibleMedia':7205}
+          for site in ('tetopt','forma-designer-private'):
+              shutil.copytree(p/site,c/site,dirs_exist_ok=True)
+              for n,h in m['mediaGitBlobs'].items():
+                  source=(p/'shared-media'/n) if n in m['newMediaSha256'] else (c/'tetopt'/n)
+                  b=source.read_bytes()
+                  assert hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()==h,n
+                  if n in m['newMediaSha256']:assert hashlib.sha256(b).hexdigest()==m['newMediaSha256'][n],n
+                  target=c/site/n
+                  if target!=source:
+                      if target.exists(): assert target.read_bytes()==b, str(target)
+                      else:target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
+              marker={'epoch':m['epoch'],'counts':m['counts'],'sourceArchiveRequiredForNextImport':True}
+              (c/site/'data/current-public-release.json').write_text(json.dumps(marker,indent=2)+'\n')
+          for n in ('release-manifest.json','check-shared-runtime.cjs'):
+              shutil.copy2(p/n,c/n)
+          print('Both stores: 7205 exact visible gallery files')
+          PY
+          node candidate/check-shared-runtime.cjs
+          node --check candidate/tetopt/app.js
+          node --check candidate/forma-designer-private/app.js
+      - name: Install browser for full storefront smoke test
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Check both storefronts in Chromium
+        run: |
+          python - <<'PY'
+          import pathlib,json,threading,functools
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=pathlib.Path('candidate').resolve()
+          epoch=json.loads((root/'release-manifest.json').read_text())['epoch']
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for site in ('tetopt','forma-designer-private'):
+                  data=json.loads((root/site/'data/releases'/epoch/'catalog-index.json').read_text())
+                  for width in (390,1440):
+                      context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
+                      page=context.new_page();errors=[]
+                      page.on('pageerror',lambda e:errors.append(str(e)))
+                      base=f'http://127.0.0.1:{server.server_port}/{site}/'
+                      page.goto(base,wait_until='domcontentloaded')
+                      page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                      assert page.evaluate('state.filtered.length')==663
+                      assert page.evaluate('state.filtered.every((p,i,a)=>i===0||arrivalPriority(a[i-1]).tier>=arrivalPriority(p).tier)')
+                      page.evaluate("navigator.serviceWorker.ready")
+                      page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                      for article in ('25052','10467','24396','21856','20269','12972'):
+                          model,variant=next((m,v) for m in data['products'] for v in m['variants'] if str(v.get('article'))==article)
+                          mid,sid=model['id'],variant['sourceId']
+                          page.goto(base+f'#product={mid}&variant={sid}')
+                          page.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog').open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&state.products.find(p=>p.id===mid)?._selected===sid''',[mid,sid],timeout=15000)
+                          page.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&im.src.includes(p)}''',variant['primaryImage'],timeout=15000)
+                          actual=page.locator('#productDetail .detail-price').inner_text()
+                          price=variant['wholesalePrice' if site=='tetopt' else 'designerPrice']
+                          assert int(''.join(c for c in actual if c.isdigit()))==price,(article,actual,price)
+                      assert not errors,errors
+                      context.set_offline(True)
+                      page.goto(base,wait_until='domcontentloaded')
+                      page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                      context.close()
+                      print(site,width,'PASS: catalog, six exact items, images, prices, offline restart')
+              browser.close()
+          server.shutdown()
+          PY
+      - name: Stage tested wholesale candidate without touching production
+        run: |
+          cd candidate/tetopt
+          git config user.name "release-verification"
+          git config user.email "release-verification@users.noreply.github.com"
+          git add -- index.html storefront.css media-policy.js variants.js app.js search-fallback.js cart-feedback.js sw.js data/releases/20261205-97b87afe8996c0bb data/current-public-release.json assets/products
+          git commit -m "Verified public common release 2026-12-05"
+          git push origin HEAD:refs/heads/release/staged-common-2026-12-05
+      - name: Record verified candidate metadata
+        run: |
+          git -C candidate/tetopt rev-parse HEAD
+          echo 'Both storefronts tested. Production main branches intentionally untouched.'
