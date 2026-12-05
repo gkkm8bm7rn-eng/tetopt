@@ -1,0 +1,36 @@
+name: Grid cleanup isolated validation
+on:
+  push:
+    branches: ['audit/grid-cleanup-2026-12-05']
+    paths: ['.github/workflows/grid-cleanup.yml', 'scripts/cleanup-grid-2026-12-05.py']
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply exact migration and verify full catalog
+        run: |
+          python3 scripts/cleanup-grid-2026-12-05.py
+          python3 scripts/check-review-history.py 1ab6e993b19a5754835273ccd7420d723184eff1
+          python3 scripts/check-review-history.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python3 scripts/check-catalog-transition.py 1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0
+          python3 scripts/audit-catalog-media.py --gate --release
+          python3 scripts/check-update-cycle.py
+          python3 scripts/monthly-price-intake.py --self-test
+          python3 scripts/monthly-candidate.py --self-test
+          python3 scripts/canonical-catalog.py --verify
+          python3 scripts/export-designer-catalog.py --verify
+          node scripts/check-cache-lifecycle.cjs
+          node scripts/check-card-layout.cjs
+          git diff --exit-code -- assets
+      - name: Commit only validated public catalog changes to this isolated branch
+        run: |
+          git config user.name "catalog validation"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog-index.json data/details/002.json data/details/005.json data/details/015.json data/catalog-policy.json audits/full-catalog-media-2026-12-02.json audits/article-bindings-2026-12-05-dublin.json audits/structural-transitions/1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0.json index.html storefront.css sw.js
+          git commit -m "Apply verified Breeze and Dublin catalog grid cleanup"
+          git push origin HEAD:refs/heads/audit/grid-cleanup-2026-12-05
