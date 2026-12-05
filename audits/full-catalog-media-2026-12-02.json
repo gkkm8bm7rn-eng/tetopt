@@ -14807,8 +14807,8 @@
     },
     {
       "sourceId": "351",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, 44х53х87см, коричневый (HLR11)/орех",
       "shard": "details/002.json",
@@ -14841,12 +14841,39 @@
         "assets/products/351/03.webp",
         "assets/products/351/01.webp"
       ],
-      "identitySha256": "5ab266a3148fd80f4613f1c16250c86ed46323b1117647945c9f424a847a5108"
+      "identitySha256": "0cdf9a3968f32d86e60adff1bfdb30ec70bf01d3f1a398c5de392becb7884b80",
+      "reviewHistory": [
+        {
+          "expectedRevision": "4602798c2e9d81d80adc",
+          "expectedIdentity": "0cdf9a3968f32d86e60adff1bfdb30ec70bf01d3f1a398c5de392becb7884b80",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/351/00-main.webp",
+              "gitBlobSha": "596fba89c86d56ded45a470718c83bf8dcbb45f3"
+            },
+            {
+              "path": "assets/products/351/02.webp",
+              "gitBlobSha": "81bbc68edf7d24b89e49b19ae0a7f13da0cf4ef0"
+            },
+            {
+              "path": "assets/products/351/03.webp",
+              "gitBlobSha": "9713d857b9593e9dea05e6d4ec761fd5d3eae446"
+            },
+            {
+              "path": "assets/products/351/01.webp",
+              "gitBlobSha": "bae872a1bf381de0d50e87c8c094644ef63fd3af"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "352",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, 44х53х87см, коралловый (HLR44)/белый",
       "shard": "details/002.json",
@@ -14879,12 +14906,39 @@
         "assets/products/352/01.webp",
         "assets/products/352/03.webp"
       ],
-      "identitySha256": "63fac513989bbba6268837b1ee5acb19cc54f2e6ae59d2909902e859065f0c98"
+      "identitySha256": "8ed6fa16233e5700b4ac4500aaafce9bfc53dc2dfe87f2642390c98870c01185",
+      "reviewHistory": [
+        {
+          "expectedRevision": "d5fbc00cd09c99f72811",
+          "expectedIdentity": "8ed6fa16233e5700b4ac4500aaafce9bfc53dc2dfe87f2642390c98870c01185",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/352/00-main.webp",
+              "gitBlobSha": "cc93fb499e438a875ccc84a08b0c81c0e7c941e0"
+            },
+            {
+              "path": "assets/products/352/02.webp",
+              "gitBlobSha": "80d63050fe247f3fe9ebc47811f5f5ba39b7af77"
+            },
+            {
+              "path": "assets/products/352/01.webp",
+              "gitBlobSha": "68fc3227f16594c453dde7e1a143815befb36d07"
+            },
+            {
+              "path": "assets/products/352/03.webp",
+              "gitBlobSha": "12fa552ca67889d248d18fd558d3babca66d97af"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "353",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, 44х53х87см, бирюзовый (HLR60)/черный",
       "shard": "details/002.json",
@@ -14917,12 +14971,39 @@
         "assets/products/353/03.webp",
         "assets/products/353/01.webp"
       ],
-      "identitySha256": "4dbc644bafed174b62a22e7573cbdc6f016dc90306cf547db21a2fc69548f670"
+      "identitySha256": "235043dfc05f2da1c1c694033fe0b170c0fcf3ced00fc6e8294ec2841f23e337",
+      "reviewHistory": [
+        {
+          "expectedRevision": "f391dc17f684e00bb1ad",
+          "expectedIdentity": "235043dfc05f2da1c1c694033fe0b170c0fcf3ced00fc6e8294ec2841f23e337",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/353/00-main.webp",
+              "gitBlobSha": "36fb5def7569e4700a50bbd23e642c37c5fffec7"
+            },
+            {
+              "path": "assets/products/353/02.webp",
+              "gitBlobSha": "cf8531219a9766fbb66462d71e239491d8f3fe9f"
+            },
+            {
+              "path": "assets/products/353/03.webp",
+              "gitBlobSha": "26af65364fe4e044e63387d526ba166d76017918"
+            },
+            {
+              "path": "assets/products/353/01.webp",
+              "gitBlobSha": "45a7eda2562ef73d788a8814ec0c019c3b7f1209"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "354",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, Torquoise (бирюзовый ) HLR60 / черный, 44 х 53 х 87 см",
       "shard": "details/002.json",
@@ -14955,12 +15036,39 @@
         "assets/products/354/03.webp",
         "assets/products/354/01.webp"
       ],
-      "identitySha256": "0401ea6d7beeffb892744aec38aa1d866422ffecf6b26732d132d522374d8ae4"
+      "identitySha256": "88cd7dc278abebf0a0507e59531bec6f6059859c0ccd93b7681d477e6006a7d1",
+      "reviewHistory": [
+        {
+          "expectedRevision": "c7bf55b4b5a7185ad445",
+          "expectedIdentity": "88cd7dc278abebf0a0507e59531bec6f6059859c0ccd93b7681d477e6006a7d1",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/354/00-main.webp",
+              "gitBlobSha": "36fb5def7569e4700a50bbd23e642c37c5fffec7"
+            },
+            {
+              "path": "assets/products/354/02.webp",
+              "gitBlobSha": "cf8531219a9766fbb66462d71e239491d8f3fe9f"
+            },
+            {
+              "path": "assets/products/354/03.webp",
+              "gitBlobSha": "26af65364fe4e044e63387d526ba166d76017918"
+            },
+            {
+              "path": "assets/products/354/01.webp",
+              "gitBlobSha": "45a7eda2562ef73d788a8814ec0c019c3b7f1209"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "361",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, 44х53х87см, темно-бирюзовый (HLR62)/черный",
       "shard": "details/002.json",
@@ -15003,12 +15111,39 @@
         "assets/products/362/03.webp": "byte-identical to retained own frame",
         "assets/products/362/01.webp": "byte-identical to retained own frame"
       },
-      "identitySha256": "ba0017ecd1ed1b77455be74e76de5fac2bff2409be99ebb2c02fea81847bd842"
+      "identitySha256": "d6b34e259d866a4d1a26b68ae692bf63e6ad9e491f4371e8ed0ec15e41b19689",
+      "reviewHistory": [
+        {
+          "expectedRevision": "db14820ffce7ed903c47",
+          "expectedIdentity": "d6b34e259d866a4d1a26b68ae692bf63e6ad9e491f4371e8ed0ec15e41b19689",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/361/00-main.webp",
+              "gitBlobSha": "03f978e923396be19aae1db3b6198e51ba0d27e8"
+            },
+            {
+              "path": "assets/products/361/02.webp",
+              "gitBlobSha": "8eca14757d5e73decf104dab1389febb52b6c06f"
+            },
+            {
+              "path": "assets/products/361/03.webp",
+              "gitBlobSha": "80977ec4c27ede684fab927bcd86e9203f41ff00"
+            },
+            {
+              "path": "assets/products/361/01.webp",
+              "gitBlobSha": "f8432de9c4a46abb2bfa019515b97ee0b034d16a"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "355",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, Emerald (изумрудный) HLR56 / черный, 44 х 53 х 87 см",
       "shard": "details/002.json",
@@ -15041,12 +15176,39 @@
         "assets/products/355/01.webp",
         "assets/products/355/03.webp"
       ],
-      "identitySha256": "c257d461f829aa2cd4fb67e21bdae32273eedaaaaeedbe730343c1aa84ad0984"
+      "identitySha256": "e67787e1f56732bd57a42e97f94dac08ae4a1a594775bf54a4f0c043ccd5d78f",
+      "reviewHistory": [
+        {
+          "expectedRevision": "c949b54ef9bee97fc1f0",
+          "expectedIdentity": "e67787e1f56732bd57a42e97f94dac08ae4a1a594775bf54a4f0c043ccd5d78f",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/355/00-main.webp",
+              "gitBlobSha": "7e41b35e1831cfc0f06e9cad2bde7ffa19281b5e"
+            },
+            {
+              "path": "assets/products/355/02.webp",
+              "gitBlobSha": "91e97204b14a7aafa53f75cd69d827a60f3d70c9"
+            },
+            {
+              "path": "assets/products/355/01.webp",
+              "gitBlobSha": "bc3aa7fec99ceb4759424f260f2509fccd1a3e2d"
+            },
+            {
+              "path": "assets/products/355/03.webp",
+              "gitBlobSha": "233a25c3d4cdee1faad3166985721864d34e33ea"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "356",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, 44х53х87см, светло-лавандовый (HLR26)/белый",
       "shard": "details/002.json",
@@ -15079,12 +15241,39 @@
         "assets/products/356/02.webp",
         "assets/products/356/03.webp"
       ],
-      "identitySha256": "160d2d13cea1c7fc638f325f8c9f3773f141d2ae45c7c1e65e279feaaa93c78e"
+      "identitySha256": "c33fac921b01e7382b5b151850a8c64602650fe8512c9432dcba40dcdd133705",
+      "reviewHistory": [
+        {
+          "expectedRevision": "e615fad2965d01ca70fa",
+          "expectedIdentity": "c33fac921b01e7382b5b151850a8c64602650fe8512c9432dcba40dcdd133705",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/356/00-main.webp",
+              "gitBlobSha": "19101d087d6411d15801d59f4fa7539945c91d94"
+            },
+            {
+              "path": "assets/products/356/01.webp",
+              "gitBlobSha": "e6f41ddbdd614ed058f0268dc084b86a24ca3ad7"
+            },
+            {
+              "path": "assets/products/356/02.webp",
+              "gitBlobSha": "ad2f191ee1f2fc99a2e271cd943a5659e5c7e475"
+            },
+            {
+              "path": "assets/products/356/03.webp",
+              "gitBlobSha": "c8959d2bf0d5e47370906ddf34a1a98b34154fea"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "360",
-      "productId": "model-126",
-      "name": "Стул Бриз/Breeze (мод.JSC-58)",
+      "productId": "model-561",
+      "name": "Стул Бриз/Breeze (мод.4724)",
       "article": null,
       "specs": "велюр/металл, 44х53х87см, аквамарин (HLR16)/натуральный",
       "shard": "details/002.json",
@@ -15127,7 +15316,34 @@
         "assets/products/363/02.webp": "byte-identical to retained own frame",
         "assets/products/363/03.webp": "byte-identical to retained own frame"
       },
-      "identitySha256": "3d965b17bf798434d2b6caed1fa4fba0e58e120112237c680ae7d07539e3e64d"
+      "identitySha256": "98d059d7cb7e663eed25356db5619c2df0ff7cf6028bea7f7b4b326fe4df6859",
+      "reviewHistory": [
+        {
+          "expectedRevision": "e92cc9a86149b8767809",
+          "expectedIdentity": "98d059d7cb7e663eed25356db5619c2df0ff7cf6028bea7f7b4b326fe4df6859",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Current cover re-inspected; exact 4724 title, 44×53×87 cm; previous approved gallery paths and hashes retained without modification.",
+          "reason": "Move wrongly grouped 4724 execution out of JSC-58.",
+          "frames": [
+            {
+              "path": "assets/products/360/00-main.webp",
+              "gitBlobSha": "a8539e78ec611880cce85187aad0ff2513880316"
+            },
+            {
+              "path": "assets/products/360/01.webp",
+              "gitBlobSha": "4dcba849586774a21ad7b3ba33ef4ab60806cfc7"
+            },
+            {
+              "path": "assets/products/360/02.webp",
+              "gitBlobSha": "a972eb6073ab0d2a0539ead7d4fa9d826cf149be"
+            },
+            {
+              "path": "assets/products/360/03.webp",
+              "gitBlobSha": "c0780b20dc8c078f8700f2a355b58d2cff188f03"
+            }
+          ]
+        }
+      ]
     },
     {
       "sourceId": "364",
@@ -36110,7 +36326,7 @@
       "sourceId": "1779",
       "productId": "model-112",
       "name": "Кресло Дублин/Dublin — поворотная опора",
-      "article": null,
+      "article": "25895",
       "specs": "опора 360, букле, бежевый",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1779/oct-00-main.webp",
@@ -36147,17 +36363,48 @@
         "assets/products/1779/oct-03.webp",
         "assets/products/1779/oct-05.webp"
       ],
-      "identitySha256": "127a76bbab28b56341096faee9573c6709a2bbafa797ddb560af00c2e1082958",
+      "identitySha256": "4d773810e20aaa6bf66199cee4927723fb7388848174b2b9601311bb3fc8a76b",
       "rejectedBlobs": [
         "0b3836e12bdb3ce0506f82c08bfd91f17f294b14",
         "81595aebba113d4b52e8f05d1aff447a5f3b9e86"
+      ],
+      "reviewHistory": [
+        {
+          "expectedRevision": "63155fc7673e5eacd467",
+          "expectedIdentity": "4d773810e20aaa6bf66199cee4927723fb7388848174b2b9601311bb3fc8a76b",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Exact December workbook title/specification and existing supplier photobank code; current cover re-inspected against old same-color record; approved gallery unchanged.",
+          "reason": "Bind supplier article to existing swivel Dublin execution; preserve older duplicate as alias.",
+          "frames": [
+            {
+              "path": "assets/products/1779/oct-00-main.webp",
+              "gitBlobSha": "810523bab411a40a5727a698c8a4333882d43ce7"
+            },
+            {
+              "path": "assets/products/1779/oct-01.webp",
+              "gitBlobSha": "6c99039799c85dd1bef6725944e74738fb5aa4f6"
+            },
+            {
+              "path": "assets/products/1779/oct-02.webp",
+              "gitBlobSha": "a2165bac3e68c8a0d47103a4f366773b3d247667"
+            },
+            {
+              "path": "assets/products/1779/oct-03.webp",
+              "gitBlobSha": "f5444d4e493d4a08897f880d650c51b39b00308c"
+            },
+            {
+              "path": "assets/products/1779/oct-05.webp",
+              "gitBlobSha": "de7eebe8b2e1e1639afadc62e6b412acfa35fcce"
+            }
+          ]
+        }
       ]
     },
     {
       "sourceId": "1780",
       "productId": "model-112",
       "name": "Кресло Дублин/Dublin — поворотная опора",
-      "article": null,
+      "article": "25967",
       "specs": "опора 360, букле, серый",
       "shard": "details/005.json",
       "previousPrimary": "assets/products/1780/oct-00-main.webp",
@@ -36212,7 +36459,7 @@
         "reason": "exact-variant-and-composition",
         "visualReview": "Проверено по изображению целого товара и каждому изменённому кадру."
       },
-      "identitySha256": "bbc663ba8d592729d188f99174ca91737586073d6c23107304fd97d40a05bf07",
+      "identitySha256": "519fc4a790d98175c18be6c123beb302b94a3e134dc56442b8b527e31413beeb",
       "reviewHistory": [
         {
           "reviewer": "Ревизия рабочей ветки 2026-12-02",
@@ -36220,6 +36467,35 @@
           "evidence": "Осмотр сопоставленных кадров и проверка источников. См. итоговый отчёт и reviewChange.",
           "expectedRevision": "704a1d41900f9e0be61f",
           "expectedIdentity": "bbc663ba8d592729d188f99174ca91737586073d6c23107304fd97d40a05bf07",
+          "frames": [
+            {
+              "path": "assets/products/1780/oct-00-main.webp",
+              "gitBlobSha": "c2f2f9f4faa9905004f306b7cd35681b9b76ae1b"
+            },
+            {
+              "path": "assets/products/1780/oct-01.webp",
+              "gitBlobSha": "b737b84e78b788efa21051e0578c5949daa38db4"
+            },
+            {
+              "path": "assets/products/1780/oct-02.webp",
+              "gitBlobSha": "119e39cdcd4363bf118637b48a15e0c9d1013804"
+            },
+            {
+              "path": "assets/products/1780/oct-03.webp",
+              "gitBlobSha": "467ddfe533a3c7d56989bbc18f015caf067fdf9f"
+            },
+            {
+              "path": "assets/products/1780/oct-04.webp",
+              "gitBlobSha": "fe604ea30f761bd8178a07e8357ed4a552acc69c"
+            }
+          ]
+        },
+        {
+          "expectedRevision": "422a977fb5ff33914c7e",
+          "expectedIdentity": "519fc4a790d98175c18be6c123beb302b94a3e134dc56442b8b527e31413beeb",
+          "reviewer": "ChatGPT — cover and identity re-review 2026-12-05",
+          "evidence": "Exact December workbook title/specification and existing supplier photobank code; current cover re-inspected against old same-color record; approved gallery unchanged.",
+          "reason": "Bind supplier article to existing swivel Dublin execution; preserve older duplicate as alias.",
           "frames": [
             {
               "path": "assets/products/1780/oct-00-main.webp",
@@ -68528,5 +68804,5 @@
     }
   ],
   "currentGalleryReferences": 6751,
-  "visibleVariants": 1448
+  "visibleVariants": 1439
 }
