@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from catalog_policy import ROOT, POLICY, load, validate
 from name_grouping import annotate_candidates, self_test as test_grouping
+from grouping_review import registry, reviewed_decision, group_review
 
 RULE_KEYS = {"schemaVersion","version","wholesaleRegularFactor","wholesalePromoFactor",
              "designerRegularFactor","designerPromoFactor","wholesaleRound","designerRound",
@@ -224,6 +225,7 @@ def plan(rows, records, rules, pricing):
             by_identity[norm(name),norm(v.get("specs"))].append(v)
             if not v.get("article"):
                 unbound_names[norm(name)].append(v)
+    grouping_decisions=registry()
     parsed=[]
     counts=Counter()
     for row in rows:
@@ -299,13 +301,32 @@ def plan(rows, records, rules, pricing):
         # A photobank code is evidence for investigation only, not an article.
         conflicts={str(v["sourceId"]):v for v in [
             *identity.values(),*unbound_names[norm(row["name"])],*by_photo[a]]}
-        if conflicts:
-            identity_review("Possible existing variant; never create a duplicate",
-                            possibleSourceIds=sorted(conflicts))
+        decision = reviewed_decision(a,row,records,rules,grouping_decisions)
+        if decision and set(v.get("modelId") for v in conflicts.values()) - {decision["modelId"]}:
+            decision = None
+        grouping = group_review(row,conflicts)
+        if decision:
+            grouping = {"groupingStatus":"existing-model-candidate",
+                        "confirmedModelId":decision["modelId"],
+                        "reviewedGroupingDecision":decision["decision"],
+                        "skuReviewStatus":"identity-review-only"}
+        if decision and decision["decision"] != "color-finish-candidate":
+            identity_review("Model determined; verify existing SKU/packaging, not a grouping question",
+                            possibleSourceIds=decision["possibleSourceIds"], **grouping)
             continue
-        add("newCandidates",row,a,"Unmatched article: provisional, not approved for creation",
+        # A reviewed different color/finish may enter the provisional media queue.
+        # Never override a current exact identity or photobank conflict, even
+        # with a historical grouping decision.
+        reviewed_color = bool(decision and decision["decision"] == "color-finish-candidate"
+                              and not identity and not by_photo[a]
+                              and set(v.get("modelId") for v in conflicts.values()) <= {decision["modelId"]})
+        if conflicts and not reviewed_color:
+            identity_review("Possible existing variant; never create a duplicate",
+                            possibleSourceIds=sorted(conflicts), **grouping)
+            continue
+        add("newCandidates",row,a,"Reviewed color/finish: existing model, provisional SKU" if reviewed_color else "Unmatched article: provisional, not approved for creation",
             name=row["name"],specs=row["specs"],photoBank=row.get("photoBank"),
-            prices=prices,priceErrors=errors,availability=row.get("availability"),
+            prices=prices,priceErrors=errors,availability=row.get("availability"), **grouping,
             requiredSteps=["check-exact-identity-and-all-unbound-variants",
                 "check-packaging-dimensions-material-colour-construction",
                 "check-existing-model-or-new-group",
@@ -314,6 +335,17 @@ def plan(rows, records, rules, pricing):
                 "select-category-and-gallery-by-complexity",
                 "approve-structural-transition-and-media","validate-before-publication"])
     report["existingGroupingReview"]=annotate_candidates(report["newCandidates"],records,rules)
+    for item in report["newCandidates"]:
+        if item.get("confirmedModelId") and item.get("reviewedGroupingDecision") == "color-finish-candidate":
+            target = [x for x in item["modelGroupingCandidates"] if x["modelId"] == item["confirmedModelId"]]
+            if len(target) != 1:
+                raise ValueError("Reviewed group missing from current name index")
+            if len(item["modelGroupingCandidates"]) == 1:
+                item["groupingStatus"] = "existing-model-candidate"
+                item["modelGroupingCandidates"] = target
+            else:
+                item["groupingStatus"] = "manual-model-choice"
+                item.pop("confirmedModelId", None)
     seen={a for a,_ in parsed if a}
     report["notInPriceList"]=[{"sourceId":v["sourceId"],"article":v["article"]}
         for v in records if v.get("article") and str(v["article"]) not in seen]
@@ -329,6 +361,17 @@ def test_rules():
 
 def self_test():
     test_grouping()
+    from grouping_review import digest, signature, norm as grouping_norm
+    vr={"sourceId":1,"modelId":"m","modelName":"Стул Test","name":"Стул Test","specs":"серый"}
+    test_row={"name":"Стул Test","specs":"бежевый"}
+    reviewed={"modelId":"m","decision":"color-finish-candidate",
+              "rowIdentitySha256":digest([grouping_norm(test_row["name"]),grouping_norm(test_row["specs"])]),
+              "modelIdentitySha256":digest([signature(vr)]),"possibleSourceIds":["1"]}
+    assert reviewed_decision("999",test_row,[vr],{}, {"999":reviewed}) == reviewed
+    assert reviewed_decision("999",dict(test_row,specs="поворотный"),[vr],{}, {"999":reviewed}) is None
+    assert reviewed_decision("999",test_row,[dict(vr,specs="черный")],{}, {"999":reviewed}) is None
+    assert group_review(test_row,{"1":vr})["confirmedModelId"] == "m"
+    assert not group_review(dict(test_row,name="Стул Test поворотный"),{"1":vr})
     pricing=test_rules()
     r={"article":"123","row":2,"name":"chair","specs":"red","wholesale":"1000",
        "wholesalePromo":"","retail":"2000","retailPromo":"0"}
