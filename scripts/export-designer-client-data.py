@@ -76,7 +76,7 @@ def project(index,details,categories,designer_tree,wholesale_tree):
         if "images" in v:
             result["images"]=[media(x) for x in v["images"]]
         return result
-    expected={}; products=[]; full_docs={k:{"schemaVersion":v["schemaVersion"],"products":{}} for k,v in details.items()}
+    expected={}; products=[]; full_docs={k:{**pick(v,{"schemaVersion"}),"products":{}} for k,v in details.items()}
     seen=set()
     for model in index["products"]:
         mid=model["id"]; shard=model["detailShard"]
@@ -131,6 +131,9 @@ def self_test():
     assert p["designerPrice"]==80 and p["retailPrice"]==100 and p["designerDiscountPercent"]==20
     assert "wholesalePrice" not in p and "photoBankSource" not in p and r["actualDiscountCorrected"]==[1]
     assert v["wholesalePrice"]==40 and v["designerDiscountPercent"]==15
+    ds["details/001.json"].pop("schemaVersion")
+    docs,_=project(i,ds,{},{"assets/products/1/00.webp":"0"*40},{})
+    assert "schemaVersion" not in docs["data/details/001.json"]
     v["designerPrice"]=100
     docs,r=project(i,ds,{},{"assets/products/1/00.webp":"0"*40},{})
     assert docs["data/catalog-index.json"]["products"][0]["variants"][0]["designerDiscountPercent"]==0
