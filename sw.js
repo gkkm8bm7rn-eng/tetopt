@@ -1,34 +1,34 @@
 /* Generated with build-release.py. Cache ownership is the full registration
    scope, never a shared origin-wide prefix. */
-const SHELL_VERSION="2026-12-05-maxi-3ea830285e";
+const SHELL_VERSION="2026-12-05-grid-66bcb9b1a4";
 const RESOURCES=[
   {
-    "url": "index.html?release=2026-12-05-maxi-3ea830285e",
+    "url": "index.html?release=2026-12-05-grid-66bcb9b1a4",
     "key": "index.html",
-    "sha256": "1acf7e00ff985edcd84342519b90e3be7d35821fcd78b076d72d092c77f314d0"
+    "sha256": "0482bdc376fd28b460b81f28124ee89120d39c817dad1d8c59a233453feab030"
   },
   {
-    "url": "storefront.css?v=2026-12-05-maxi-3ea830285e",
+    "url": "storefront.css?v=2026-12-05-grid-66bcb9b1a4",
     "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
   },
   {
-    "url": "media-policy.js?v=2026-12-05-maxi-3ea830285e",
+    "url": "media-policy.js?v=2026-12-05-grid-66bcb9b1a4",
     "sha256": "2011a7c048ea170fb4820f27695d238911097e90188fefa5d85b290d64bc3d65"
   },
   {
-    "url": "variants.js?v=2026-12-05-maxi-3ea830285e",
+    "url": "variants.js?v=2026-12-05-grid-66bcb9b1a4",
     "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
   },
   {
-    "url": "app.js?v=2026-12-05-maxi-3ea830285e",
+    "url": "app.js?v=2026-12-05-grid-66bcb9b1a4",
     "sha256": "acbcb08ef7e89c1da266b29fdc7eea4563c50f280d6e2bc56b3f9f99de49f82c"
   },
   {
-    "url": "search-fallback.js?v=2026-12-05-maxi-3ea830285e",
+    "url": "search-fallback.js?v=2026-12-05-grid-66bcb9b1a4",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=2026-12-05-maxi-3ea830285e",
+    "url": "cart-feedback.js?v=2026-12-05-grid-66bcb9b1a4",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   }
 ];
