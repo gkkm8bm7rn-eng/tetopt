@@ -1,5 +1,5 @@
 {
-  "epoch": "20261205-97b87afe8996c0bb",
+  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1",
   "counts": {
     "models": 663,
     "variants": 1535,
@@ -7,5 +7,7 @@
     "newMedia": 531,
     "visibleMedia": 7205
   },
-  "sourceArchiveRequiredForNextImport": true
+  "sourceArchiveRequiredForNextImport": true,
+  "commonEpoch": "20261205-97b87afe8996c0bb",
+  "wholesalePriceRevision": "20261206-01"
 }
