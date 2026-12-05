@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: df712fbca185212af38aeb7045dc3f070b9f2e46
+          ref: e792894fad3342649d944ffcba11f87af2d16302
       - name: Package exact source data without private supplier workbook
         run: |
           mkdir -p "$RUNNER_TEMP/snapshot"
