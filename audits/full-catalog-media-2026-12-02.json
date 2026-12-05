@@ -1,7 +1,7 @@
 {
   "baseCommit": "08db26910427ca130f3cc773f60a0d8079353f94",
   "scope": "all active catalog variants, including non-furniture",
-  "models": 610,
+  "models": 611,
   "variants": 1461,
   "galleryReferences": 7450,
   "approvedCovers": 1458,
@@ -1395,8 +1395,8 @@
     },
     {
       "sourceId": "20009",
-      "productId": "model-113",
-      "name": "Кресло Флаффи/Fluffy",
+      "productId": "model-113a",
+      "name": "Кресло Флаффи/Fluffy — опора Д40, четыре ножки",
       "article": "25973",
       "specs": "опора Д40, вельвет, серый",
       "shard": "details/003.json",
@@ -1435,7 +1435,43 @@
         "assets/products/20009/december-20261201-04.webp",
         "assets/products/20009/december-20261201-05.webp"
       ],
-      "identitySha256": "a0b4e591e569d8571b23bd91efec293aed0b84f1e087259e4455317fdb6fccfd"
+      "identitySha256": "c287dc6a68986f7cf67db5e9546c97bce767fdb1986d8b7b04de8bb35cf3d7b7",
+      "reviewHistory": [
+        {
+          "reviewer": "ChatGPT, owner-directed grouping 2026-12-05",
+          "reason": "Separate only non-swivel D40 four-leg variant 25973; retain all eight swivel variants together.",
+          "evidence": "Owner supplied live product screenshot showing four legs and exact SKU; explicit grouping decision 2026-12-05. Existing approved gallery retained byte-for-byte; all six hashes checked. No new visual approval.",
+          "expectedRevision": "6d7892c793732408c502",
+          "expectedIdentity": "c287dc6a68986f7cf67db5e9546c97bce767fdb1986d8b7b04de8bb35cf3d7b7",
+          "frames": [
+            {
+              "path": "assets/products/20009/december-20261201-00.webp",
+              "gitBlobSha": "2d61cf101f96e3c100955245ec5ee38bc1d27633"
+            },
+            {
+              "path": "assets/products/20009/december-20261201-01.webp",
+              "gitBlobSha": "c9d1d59a3174709b7eaf22c86ba306a84cc3e843"
+            },
+            {
+              "path": "assets/products/20009/december-20261201-02.webp",
+              "gitBlobSha": "0ae407e62ff04f0f765593556f3e0fba49e7bf11"
+            },
+            {
+              "path": "assets/products/20009/december-20261201-03.webp",
+              "gitBlobSha": "5d49682a3230f63dc56ee623202e775947078692"
+            },
+            {
+              "path": "assets/products/20009/december-20261201-04.webp",
+              "gitBlobSha": "435f497aabe4125ff458764ae47152292dc58aa1"
+            },
+            {
+              "path": "assets/products/20009/december-20261201-05.webp",
+              "gitBlobSha": "7de621ec7481dff7ac5617fec3caf17582126c07"
+            }
+          ],
+          "ownerDecision": true
+        }
+      ]
     },
     {
       "sourceId": "838",

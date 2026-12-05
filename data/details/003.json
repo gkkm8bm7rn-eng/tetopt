@@ -3125,7 +3125,7 @@
       "name": "Кресло Флаффи/Fluffy",
       "category": "Кресла и стулья",
       "collection": "Modern РФ/Модерн РФ (обеденная группа)",
-      "variantCount": 9,
+      "variantCount": 8,
       "variants": [
         {
           "sourceId": 288,
@@ -3382,43 +3382,6 @@
           },
           "galleryVisuallyReviewed": true,
           "mediaRevision": "3de594c68575a9cf5de5"
-        },
-        {
-          "sourceId": 20009,
-          "name": "Кресло Флаффи/Fluffy",
-          "category": "Кресла",
-          "collection": "Modern РФ/Модерн РФ (обеденная группа)",
-          "article": "25973",
-          "supplierName": "Кресло Флаффи/Fluffy",
-          "specs": "опора Д40, вельвет, серый",
-          "retailPrice": 12240,
-          "wholesalePrice": 10060,
-          "primaryImage": "assets/products/20009/december-20261201-00.webp",
-          "isNew": true,
-          "availability": "Более 10",
-          "images": [
-            "assets/products/20009/december-20261201-00.webp",
-            "assets/products/20009/december-20261201-01.webp",
-            "assets/products/20009/december-20261201-02.webp",
-            "assets/products/20009/december-20261201-03.webp",
-            "assets/products/20009/december-20261201-04.webp",
-            "assets/products/20009/december-20261201-05.webp"
-          ],
-          "primaryImageVerified": true,
-          "primaryImageSourceId": 20009,
-          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
-          "primaryImageStatus": "visual-audit-2026-12-02",
-          "photoBankCode": 25973,
-          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25973",
-          "photoBankEnrichedAt": "2026-11-29",
-          "localImageCount": 6,
-          "primaryImageAudit": {
-            "view": "front-three-quarter",
-            "gitBlobSha": "2d61cf101f96e3c100955245ec5ee38bc1d27633",
-            "wholeProduct": true
-          },
-          "galleryVisuallyReviewed": true,
-          "mediaRevision": "6d7892c793732408c502"
         }
       ]
     },
@@ -5435,6 +5398,52 @@
           "supplierName": "Кресло СН833",
           "galleryVisuallyReviewed": true,
           "mediaRevision": "15b4048f7ffb243f3193"
+        }
+      ]
+    },
+    "model-113a": {
+      "id": "model-113a",
+      "name": "Кресло Флаффи/Fluffy — опора Д40, четыре ножки",
+      "category": "Кресла и стулья",
+      "collection": "Modern РФ/Модерн РФ (обеденная группа)",
+      "variantCount": 1,
+      "variants": [
+        {
+          "sourceId": 20009,
+          "name": "Кресло Флаффи/Fluffy",
+          "category": "Кресла",
+          "collection": "Modern РФ/Модерн РФ (обеденная группа)",
+          "article": "25973",
+          "supplierName": "Кресло Флаффи/Fluffy",
+          "specs": "опора Д40, вельвет, серый",
+          "retailPrice": 12240,
+          "wholesalePrice": 10060,
+          "primaryImage": "assets/products/20009/december-20261201-00.webp",
+          "isNew": true,
+          "availability": "Более 10",
+          "images": [
+            "assets/products/20009/december-20261201-00.webp",
+            "assets/products/20009/december-20261201-01.webp",
+            "assets/products/20009/december-20261201-02.webp",
+            "assets/products/20009/december-20261201-03.webp",
+            "assets/products/20009/december-20261201-04.webp",
+            "assets/products/20009/december-20261201-05.webp"
+          ],
+          "primaryImageVerified": true,
+          "primaryImageSourceId": 20009,
+          "primaryImageManifest": "audits/full-catalog-media-2026-12-02.json",
+          "primaryImageStatus": "visual-audit-2026-12-02",
+          "photoBankCode": 25973,
+          "photoBankSource": "https://price.tetchair.ru/download_photo/?id=25973",
+          "photoBankEnrichedAt": "2026-11-29",
+          "localImageCount": 6,
+          "primaryImageAudit": {
+            "view": "front-three-quarter",
+            "gitBlobSha": "2d61cf101f96e3c100955245ec5ee38bc1d27633",
+            "wholeProduct": true
+          },
+          "galleryVisuallyReviewed": true,
+          "mediaRevision": "6d7892c793732408c502"
         }
       ]
     }

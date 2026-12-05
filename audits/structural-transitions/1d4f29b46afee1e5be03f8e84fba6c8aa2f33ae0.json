@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "baseCommit": "1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0",
-  "reason": "Owner-approved color-only consolidation of upholstered Maxi; preserve hard-seat model, SKU identities, media bytes, ordering and prices. Re-reviewed all 12 current gallery images.; Breeze exact title regroup, seven confirmed duplicate Breeze aliases, two Dublin duplicates and two verified Dublin article bindings; no prices or assets changed.",
-  "ownerDecisionRef": "ChatGPT conversation, 2026-12-05: consolidate beige, sea-wave and orange Maxi; keep hard seat separate; apply to TETOpt catalog.; 2026-12-05 owner directed cleanup of existing grid and duplicate records before adding new items.",
+  "reason": "Owner-approved color-only consolidation of upholstered Maxi; preserve hard-seat model, SKU identities, media bytes, ordering and prices. Re-reviewed all 12 current gallery images.; Breeze exact title regroup, seven confirmed duplicate Breeze aliases, two Dublin duplicates and two verified Dublin article bindings; no prices or assets changed.; split only Fluffy 25973 non-swivel D40, preserve swivel group and all SKU data.",
+  "ownerDecisionRef": "ChatGPT conversation, 2026-12-05: consolidate beige, sea-wave and orange Maxi; keep hard seat separate; apply to TETOpt catalog.; 2026-12-05 owner directed cleanup of existing grid and duplicate records before adding new items.; 2026-12-05 owner screenshot and explicit instruction to separate only 25973, retain other Fluffy groups.",
   "changes": [
     {
       "key": "data/catalog-policy.json",
       "before": "f97944d245553317f79184bc85faa936c52c83597c053aa07d2cc5ef2a115180",
-      "after": "0a002529bf09877018ebcc1e91413b0181b5c3bfa4fbecbbc65527f8c7283208"
+      "after": "0e322c55e88779599fc33371b60559dfb96c016c65ece072514e636e97bca6b1"
     },
     {
       "key": "data/details/002.json/metadata",
@@ -63,6 +63,36 @@
       "key": "data/details/002.json/model/model-126/variant/361",
       "before": "c8d8476e766849d041b11e50d748ed3e6ff549593eb62805c9952e0e56e42bd7",
       "after": null
+    },
+    {
+      "key": "data/details/003.json/model/model-113",
+      "before": "eeb966fcf7f5197353113e9e0b832841516545f7a876f3bf1531cc844a6af18c",
+      "after": "37715d5bd4066a5d8e531f57995bc31c80ce9cbbd5da29d078518097d8656470"
+    },
+    {
+      "key": "data/details/003.json/model/model-113/variant-order",
+      "before": "7d0a203d05e1b04e4c5e22ac2f4594f704873d0c9586ddf7bcfca35ac2d17d6d",
+      "after": "0576f8bb7a75f3ad44085a3a8239cae5e71e6de47f4edc1af6967d27183f3310"
+    },
+    {
+      "key": "data/details/003.json/model/model-113/variant/20009",
+      "before": "c3f3680e87fc4850775450ec9e22c3b74c5e32d760506a99141d364301ffda2f",
+      "after": null
+    },
+    {
+      "key": "data/details/003.json/model/model-113a",
+      "before": null,
+      "after": "ebe3508bdebf1b6a925dbed2162d00b2515ad07d6d44043cb3e53574af220a4f"
+    },
+    {
+      "key": "data/details/003.json/model/model-113a/variant-order",
+      "before": null,
+      "after": "2ca0638a831e9d4dbe8f7b82980ea90969a37719879f1b51e859dfe6c03ab2e6"
+    },
+    {
+      "key": "data/details/003.json/model/model-113a/variant/20009",
+      "before": null,
+      "after": "c3f3680e87fc4850775450ec9e22c3b74c5e32d760506a99141d364301ffda2f"
     },
     {
       "key": "data/details/005.json/model/model-112/variant/1779",
@@ -187,12 +217,12 @@
     {
       "key": "index/metadata",
       "before": "c869cb538d67c2376207ee99ff6d40f04196530dd2a6481af5fa48388098652e",
-      "after": "4a5eb6c3b8549ad11d977106cae3234c4acd412ddc4afe4f4c5250f50832747c"
+      "after": "f0fb428232ebf7ac4e5954de8cb12cadd0745d3b0dc983e1477ba23c6c016869"
     },
     {
       "key": "index/model-order",
       "before": "cbac346f11ef106bd519816361621fa155a6ba6ebb7d25d78ed965f3e3cfcc77",
-      "after": "f2194e332961e66c8c3935bfc54b387a8428e9beb0550cd6168cf7152233e4ba"
+      "after": "2090cede17b47bc72f1a6196224ecca7f3b61039cbc03c222cd9312f6f654360"
     },
     {
       "key": "index/model/model-105",
@@ -258,6 +288,36 @@
       "key": "index/model/model-112/variant/1780",
       "before": "90a319b913d1d42f693449b96a2077253aecd1185b206339b3a684c7009f1f71",
       "after": "6592effbce9de4bfd52088ed78e308e60145f3978e9f622337e04eb0a0d486fa"
+    },
+    {
+      "key": "index/model/model-113",
+      "before": "d01e0bf5d7ae89d84436b135d32e39aa95e75902cac095c566eaa2e967e613c9",
+      "after": "249b4799ddafbbf02b714e3545365b6f20270c4515021cad2040c96c4306d307"
+    },
+    {
+      "key": "index/model/model-113/variant-order",
+      "before": "7d0a203d05e1b04e4c5e22ac2f4594f704873d0c9586ddf7bcfca35ac2d17d6d",
+      "after": "0576f8bb7a75f3ad44085a3a8239cae5e71e6de47f4edc1af6967d27183f3310"
+    },
+    {
+      "key": "index/model/model-113/variant/20009",
+      "before": "f2a668018c29dc7fd17b4e8b555d4cc223208b527eb47e845ad43493cef4111c",
+      "after": null
+    },
+    {
+      "key": "index/model/model-113a",
+      "before": null,
+      "after": "2c4bc5d9dd6860e4ff0e3906796396d6c48dddef84623dbbf134277665b57fa8"
+    },
+    {
+      "key": "index/model/model-113a/variant-order",
+      "before": null,
+      "after": "2ca0638a831e9d4dbe8f7b82980ea90969a37719879f1b51e859dfe6c03ab2e6"
+    },
+    {
+      "key": "index/model/model-113a/variant/20009",
+      "before": null,
+      "after": "f2a668018c29dc7fd17b4e8b555d4cc223208b527eb47e845ad43493cef4111c"
     },
     {
       "key": "index/model/model-121",

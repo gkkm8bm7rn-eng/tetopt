@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
   "stats": {
-    "models": 610,
+    "models": 611,
     "variants": 1461,
     "pageSize": 24,
     "dualAxisVariants": 72
@@ -281,7 +281,7 @@
       "name": "Кресло Флаффи/Fluffy",
       "category": "Кресла и стулья",
       "collection": "Modern РФ/Модерн РФ (обеденная группа)",
-      "variantCount": 9,
+      "variantCount": 8,
       "detailShard": "details/003.json",
       "variants": [
         {
@@ -395,7 +395,18 @@
           "article": "25971",
           "supplierName": "Кресло Флаффи/Fluffy",
           "mediaRevision": "3de594c68575a9cf5de5"
-        },
+        }
+      ],
+      "detailMediaRevision": "d0e0aaa3c73a09b877a5"
+    },
+    {
+      "id": "model-113a",
+      "name": "Кресло Флаффи/Fluffy — опора Д40, четыре ножки",
+      "category": "Кресла и стулья",
+      "collection": "Modern РФ/Модерн РФ (обеденная группа)",
+      "variantCount": 1,
+      "detailShard": "details/003.json",
+      "variants": [
         {
           "sourceId": 20009,
           "article": "25973",
