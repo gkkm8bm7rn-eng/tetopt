@@ -64,3 +64,23 @@ for (const count of [1, 2, 5, 6, 9, 10, 11, 12, 20]) {
   }
 }
 console.log('PASS: stable card layout, full variant access and release CSS');
+
+ // Guard the real default storefront ordering, including new variants in old models.
+const app=read('app.js');
+const arrivalStart=app.indexOf('const OCTOBER_ADDITIONAL_NEW_IDS=');
+const arrivalEnd=app.indexOf('function productCategoryButton(',arrivalStart);
+assert(arrivalStart>=0 && arrivalEnd>arrivalStart,'New-arrival ordering implementation present');
+const order=new Function('categoryCodes',app.slice(arrivalStart,arrivalEnd)+'\nreturn {arrivalPriority,featuredCompare,diversifyFeatured};')(p=>[p.category||'1']);
+const index=JSON.parse(read('data/catalog-index.json'));
+const policy=JSON.parse(read('data/catalog-policy.json'));
+const products=index.products.map((p,i)=>({...p,_index:i,variants:p.variants.filter(v=>!v.mediaReviewHold&&!Object.hasOwn(policy.aliases,String(v.sourceId)))})).filter(p=>p.variants.length);
+const ranked=order.diversifyFeatured([...products].sort(order.featuredCompare));
+assert.equal(ranked.length,products.length);
+assert.equal(new Set(ranked.map(p=>p.id)).size,products.length);
+for(let i=1;i<ranked.length;i++)assert(order.arrivalPriority(ranked[i-1]).tier>=order.arrivalPriority(ranked[i]).tier,'New arrivals must stay above older assortment');
+const old={id:'old',_index:0,variants:[{sourceId:1}]};
+const mixed={id:'mixed',_index:1,variants:[{sourceId:2},{sourceId:50000,isNew:true}]};
+const fresh={id:'fresh',_index:2,variants:[{sourceId:50001,isNew:true}]};
+assert.deepEqual([old,mixed,fresh].sort(order.featuredCompare).map(p=>p.id),['fresh','mixed','old']);
+assert.equal(order.arrivalPriority({variants:[{sourceId:60000,isNew:true,date:'2000-01-01'}]}).tier,2,'New flag must not expire by date');
+console.log('PASS: new-arrival priority, mixed cards, category diversification and persistent new flags');
