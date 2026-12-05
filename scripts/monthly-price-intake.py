@@ -14,7 +14,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 from catalog_policy import ROOT, POLICY, load, validate
-from name_grouping import annotate_candidates, self_test as test_grouping
+from name_grouping import annotate_candidates, guard_candidate_construction, self_test as test_grouping
 from grouping_review import registry, reviewed_decision, group_review
 
 RULE_KEYS = {"schemaVersion","version","wholesaleRegularFactor","wholesalePromoFactor",
@@ -368,6 +368,7 @@ def plan(rows, records, rules, pricing):
             else:
                 item["groupingStatus"] = "manual-model-choice"
                 item.pop("confirmedModelId", None)
+    guard_candidate_construction(report['newCandidates'],records,rules)
     seen={a for a,_ in parsed if a}
     report["notInPriceList"]=[{"sourceId":v["sourceId"],"article":v["article"]}
         for v in records if v.get("article") and str(v["article"]) not in seen]
