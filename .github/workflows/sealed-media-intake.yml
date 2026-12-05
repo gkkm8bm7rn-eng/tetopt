@@ -1,4 +1,4 @@
-name: Sealed supplier media intake
+name: Sealed supplier media control
 on:
   push:
     branches: ['audit/sealed-supplier-media-2026-12-05']
@@ -69,7 +69,7 @@ jobs:
                       try:page["stage_page"](a,pages[a],target/a/"provided-page")
                       except Exception:pass
                   return result
-              with ThreadPoolExecutor(max_workers=4) as pool:
+              with ThreadPoolExecutor(max_workers=1) as pool:
                   results=list(pool.map(stage,articles[i:i+22]))
               print(json.dumps({"part":part,"requested":len(results),"staged":sum(bool(r["images"]) for r in results),"images":sum(len(r["images"]) for r in results)}))
               tar=root/f"photos-{part}.tar.gz"
@@ -79,6 +79,6 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: encrypted-mytishchi-media-1
+          name: encrypted-control-media-1
           path: ${{ runner.temp }}/sealed/photos-1.cms
           retention-days: 1
