@@ -8,7 +8,7 @@ permissions:
 jobs:
   intake:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - name: Generate ephemeral intake certificate
@@ -21,12 +21,12 @@ jobs:
           name: intake-certificate
           path: ${{ runner.temp }}/sealed/cert.pem
           retention-days: 1
-      - name: Read authenticated encrypted request from audit branch
+      - name: Read encrypted request from audit branch
         run: |
           set -euo pipefail
           umask 077
           d="$RUNNER_TEMP/sealed"
-          for i in $(seq 1 60); do
+          for i in $(seq 1 180); do
             git fetch --quiet --depth=1 origin refs/heads/audit/sealed-supplier-media-2026-12-05
             if git show "FETCH_HEAD:audits/sealed-media-requests/${GITHUB_RUN_ID}.b64" > "$d/request.b64" 2>/dev/null; then
               base64 -d "$d/request.b64" > "$d/request.cms"
