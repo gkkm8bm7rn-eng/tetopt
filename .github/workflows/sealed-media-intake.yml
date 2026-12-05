@@ -47,7 +47,7 @@ jobs:
           sys.path.insert(0,"scripts")
           root=Path(os.environ["RUNNER_TEMP"])/"sealed"
           request=json.loads((root/"request.json").read_text())
-          assert set(request)=={"runId","articles","recipientCertificate"} and str(request["runId"])==os.environ["GITHUB_RUN_ID"]
+          assert set(request)=={"runId","articles","recipientCertificate","pages"} and str(request["runId"])==os.environ["GITHUB_RUN_ID"]
           articles=request["articles"]
           assert isinstance(articles,list) and 1<=len(articles)<=66 and len(set(articles))==len(articles)
           assert all(isinstance(a,str) and re.fullmatch(r"[1-9][0-9]{0,11}",a) for a in articles)
@@ -55,12 +55,20 @@ jobs:
           assert isinstance(cert,str) and cert.startswith("-----BEGIN CERTIFICATE-----") and len(cert)<5000
           (root/"recipient.pem").write_text(cert)
           module=runpy.run_path("scripts/stage-supplier-media.py")
+          page=runpy.run_path("scripts/stage-public-product-page.py")
+          pages=request["pages"]
+          assert set(pages)<=set(articles)
+          for u in pages.values():page["allowed"](u)
           for i in range(0,len(articles),22):
               part=i//22+1
               target=root/f"result-{part}"
               target.mkdir()
               def stage(a):
-                  return module["stage"](a,target/a)
+                  result=module["stage"](a,target/a)
+                  if a in pages:
+                      try:page["stage_page"](a,pages[a],target/a/"provided-page")
+                      except Exception:pass
+                  return result
               with ThreadPoolExecutor(max_workers=4) as pool:
                   results=list(pool.map(stage,articles[i:i+22]))
               print(json.dumps({"part":part,"requested":len(results),"staged":sum(bool(r["images"]) for r in results),"images":sum(len(r["images"]) for r in results)}))
@@ -71,16 +79,6 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: encrypted-supplier-media-1
+          name: encrypted-mytishchi-media-1
           path: ${{ runner.temp }}/sealed/photos-1.cms
-          retention-days: 1
-      - uses: actions/upload-artifact@v4
-        with:
-          name: encrypted-supplier-media-2
-          path: ${{ runner.temp }}/sealed/photos-2.cms
-          retention-days: 1
-      - uses: actions/upload-artifact@v4
-        with:
-          name: encrypted-supplier-media-3
-          path: ${{ runner.temp }}/sealed/photos-3.cms
           retention-days: 1
