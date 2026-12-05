@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "baseCommit": "1d4f29b46afee1e5be03f8e84fba6c8aa2f33ae0",
-  "reason": "Owner-approved color-only consolidation of upholstered Maxi; preserve hard-seat model, SKU identities, media bytes, ordering and prices. Re-reviewed all 12 current gallery images.; Breeze exact title regroup, seven confirmed duplicate Breeze aliases, two Dublin duplicates and two verified Dublin article bindings; no prices or assets changed.; split only Fluffy 25973 non-swivel D40, preserve swivel group and all SKU data.",
-  "ownerDecisionRef": "ChatGPT conversation, 2026-12-05: consolidate beige, sea-wave and orange Maxi; keep hard seat separate; apply to TETOpt catalog.; 2026-12-05 owner directed cleanup of existing grid and duplicate records before adding new items.; 2026-12-05 owner screenshot and explicit instruction to separate only 25973, retain other Fluffy groups.",
+  "reason": "Owner-approved color-only consolidation of upholstered Maxi; preserve hard-seat model, SKU identities, media bytes, ordering and prices. Re-reviewed all 12 current gallery images.; Breeze exact title regroup, seven confirmed duplicate Breeze aliases, two Dublin duplicates and two verified Dublin article bindings; no prices or assets changed.; split only Fluffy 25973 non-swivel D40, preserve swivel group and all SKU data.; preserve previously archived wholesale article 15068 as an import exclusion; no active SKU or photo change.",
+  "ownerDecisionRef": "ChatGPT conversation, 2026-12-05: consolidate beige, sea-wave and orange Maxi; keep hard seat separate; apply to TETOpt catalog.; 2026-12-05 owner directed cleanup of existing grid and duplicate records before adding new items.; 2026-12-05 owner screenshot and explicit instruction to separate only 25973, retain other Fluffy groups.; 2026-11-28 owner archive decision for 15068, reconfirmed in December import audit.",
   "changes": [
     {
       "key": "data/catalog-policy.json",
       "before": "f97944d245553317f79184bc85faa936c52c83597c053aa07d2cc5ef2a115180",
-      "after": "0e322c55e88779599fc33371b60559dfb96c016c65ece072514e636e97bca6b1"
+      "after": "5758fe6ed22a176ed8de9b3393fb1aba2db4a20358db01f9677f081ca512815c"
     },
     {
       "key": "data/details/002.json/metadata",
