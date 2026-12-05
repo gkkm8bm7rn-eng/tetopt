@@ -31,7 +31,9 @@
     1786
   ],
   "movedLinks": {
-    "model-114b/1787": "model-114a"
+    "model-114b/1787": "model-114a",
+    "model-106/274": "model-105",
+    "model-107/275": "model-105"
   },
   "protectedGroups": {
     "model-114a": [
@@ -55,6 +57,11 @@
       1875,
       1876,
       1877
+    ],
+    "model-105": [
+      273,
+      274,
+      275
     ]
   },
   "archivedVariants": {

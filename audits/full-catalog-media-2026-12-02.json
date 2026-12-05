@@ -1,7 +1,7 @@
 {
   "baseCommit": "08db26910427ca130f3cc773f60a0d8079353f94",
   "scope": "all active catalog variants, including non-furniture",
-  "models": 612,
+  "models": 610,
   "variants": 1461,
   "galleryReferences": 7450,
   "approvedCovers": 1458,
@@ -44423,7 +44423,7 @@
     {
       "sourceId": "273",
       "productId": "model-105",
-      "name": "Стул Макси/Maxi (мягкое сиденье Бежевый)",
+      "name": "Стул Макси/Maxi (мягкое сиденье)",
       "article": "13134",
       "specs": "каркас бук, сиденье ткань, натуральный бук ",
       "shard": "details/007.json",
@@ -44456,12 +44456,40 @@
         "assets/products/273/01.webp",
         "assets/products/273/03.webp"
       ],
-      "identitySha256": "ca803e526eac48a544c680e78efc47b061814857282c58d3a84cedb456cf1f34"
+      "identitySha256": "584f749134c03ec3dd79086ad7871329d0e2b331697f3ff0eaea05502729b5c3",
+      "reviewHistory": [
+        {
+          "expectedRevision": "a8ef8294ca01b5a91008",
+          "expectedIdentity": "584f749134c03ec3dd79086ad7871329d0e2b331697f3ff0eaea05502729b5c3",
+          "reviewer": "ChatGPT — visual re-review, 2026-12-05",
+          "evidence": "All four existing images for this exact source ID re-inspected; matching upholstered Maxi construction and named color; no gallery changes.",
+          "reason": "Owner confirmed color-only model consolidation on 2026-12-05; preserve exact article, gallery and price.",
+          "frames": [
+            {
+              "path": "assets/products/273/00-main.webp",
+              "gitBlobSha": "a223d2ab8079daa208d253d993c1eb4d2efd5225"
+            },
+            {
+              "path": "assets/products/273/02.webp",
+              "gitBlobSha": "708fac02dc8ff92f4db85019fde81d49b35e5b44"
+            },
+            {
+              "path": "assets/products/273/01.webp",
+              "gitBlobSha": "736f83505f8f57b6baee23affc492473109dd59a"
+            },
+            {
+              "path": "assets/products/273/03.webp",
+              "gitBlobSha": "2edb30696f55b5569c87b24a2cff731897935ce7"
+            }
+          ],
+          "ownerDecision": true
+        }
+      ]
     },
     {
       "sourceId": "274",
-      "productId": "model-106",
-      "name": "Стул Макси/Maxi (мягкое сиденье Морская волна)",
+      "productId": "model-105",
+      "name": "Стул Макси/Maxi (мягкое сиденье)",
       "article": "11773",
       "specs": "каркас бук, сиденье ткань, натуральный бук ",
       "shard": "details/007.json",
@@ -44494,12 +44522,40 @@
         "assets/products/274/01.webp",
         "assets/products/274/02.webp"
       ],
-      "identitySha256": "b3c527523b96d3d7abac41072e2764ecf0c02f6027bba0dd1b9ddef0bf7022d0"
+      "identitySha256": "4bc1c2f58263d1d784c0647b716782bc95f474ee3f49b80ee8a209eb769d5cf4",
+      "reviewHistory": [
+        {
+          "expectedRevision": "19dcf96bb1f3fa88d3f2",
+          "expectedIdentity": "4bc1c2f58263d1d784c0647b716782bc95f474ee3f49b80ee8a209eb769d5cf4",
+          "reviewer": "ChatGPT — visual re-review, 2026-12-05",
+          "evidence": "All four existing images for this exact source ID re-inspected; matching upholstered Maxi construction and named color; no gallery changes.",
+          "reason": "Owner confirmed color-only model consolidation on 2026-12-05; preserve exact article, gallery and price.",
+          "frames": [
+            {
+              "path": "assets/products/274/00-main.webp",
+              "gitBlobSha": "ff4b12eced7f691ab1fea6491c8562c845b3bb26"
+            },
+            {
+              "path": "assets/products/274/03.webp",
+              "gitBlobSha": "729eee57e5c7fe5e3bcc57b6b5674c6568ec8ef4"
+            },
+            {
+              "path": "assets/products/274/01.webp",
+              "gitBlobSha": "9a2c9270a7e88f43467c17dce89736ba9aab7b11"
+            },
+            {
+              "path": "assets/products/274/02.webp",
+              "gitBlobSha": "b999c586aef043e3cf35dc1228005cff993edc11"
+            }
+          ],
+          "ownerDecision": true
+        }
+      ]
     },
     {
       "sourceId": "275",
-      "productId": "model-107",
-      "name": "Стул Макси/Maxi (мягкое сиденье Оранжевый)",
+      "productId": "model-105",
+      "name": "Стул Макси/Maxi (мягкое сиденье)",
       "article": "10473",
       "specs": "каркас бук, сиденье ткань, 86х48.5х54.5, натуральный бук ",
       "shard": "details/007.json",
@@ -44532,7 +44588,35 @@
         "assets/products/275/01.webp",
         "assets/products/275/02.webp"
       ],
-      "identitySha256": "90c46a6f6fd8a866c78140ccfa864de821050e8e5db9d40fa39407fc342bbd33"
+      "identitySha256": "7aa9b7aed075de3d79fd6a99b312e2714f2c873f8a2d30d8eaeea3f59ead5cfb",
+      "reviewHistory": [
+        {
+          "expectedRevision": "a3af98b4ae6b77691751",
+          "expectedIdentity": "7aa9b7aed075de3d79fd6a99b312e2714f2c873f8a2d30d8eaeea3f59ead5cfb",
+          "reviewer": "ChatGPT — visual re-review, 2026-12-05",
+          "evidence": "All four existing images for this exact source ID re-inspected; matching upholstered Maxi construction and named color; no gallery changes.",
+          "reason": "Owner confirmed color-only model consolidation on 2026-12-05; preserve exact article, gallery and price.",
+          "frames": [
+            {
+              "path": "assets/products/275/00-main.webp",
+              "gitBlobSha": "fe064da2912c343e3a22fc8d60d2e4bfb1097749"
+            },
+            {
+              "path": "assets/products/275/03.webp",
+              "gitBlobSha": "ac8bdc358bdba09a6eb1d747ded7506f051132e2"
+            },
+            {
+              "path": "assets/products/275/01.webp",
+              "gitBlobSha": "14c957f92db2b3d751819cbab0158619232bb5f6"
+            },
+            {
+              "path": "assets/products/275/02.webp",
+              "gitBlobSha": "18218aaed645f410846bfb6d23e51676f82c15c8"
+            }
+          ],
+          "ownerDecision": true
+        }
+      ]
     },
     {
       "sourceId": "228",

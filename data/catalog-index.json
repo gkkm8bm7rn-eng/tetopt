@@ -1,10 +1,10 @@
 {
   "schemaVersion": 4,
   "stats": {
-    "models": 612,
+    "models": 610,
     "variants": 1461,
     "pageSize": 24,
-    "dualAxisVariants": 69
+    "dualAxisVariants": 72
   },
   "products": [
     {
@@ -15155,10 +15155,10 @@
     },
     {
       "id": "model-105",
-      "name": "Стул Макси/Maxi (мягкое сиденье Бежевый)",
+      "name": "Стул Макси/Maxi (мягкое сиденье)",
       "category": "Кресла и стулья",
       "collection": "ДАТСКАЯ (обеденная группа)",
-      "variantCount": 1,
+      "variantCount": 3,
       "detailShard": "details/007.json",
       "variants": [
         {
@@ -15167,67 +15167,57 @@
           "wholesalePrice": 5640,
           "retailPrice": 6860,
           "primaryImage": "assets/products/273/00-main.webp",
-          "label": "сиденье ткань · натуральный бук",
+          "label": "бежевый · натуральный бук",
           "axes": {
             "hard": {
               "label": "натуральный",
               "hex": "#b99b71"
+            },
+            "soft": {
+              "label": "бежевый",
+              "hex": "#cfbea0"
             }
           },
           "article": "13134",
           "supplierName": "Стул Макси/Maxi (мягкое сиденье Бежевый)",
           "mediaRevision": "a8ef8294ca01b5a91008"
-        }
-      ],
-      "detailMediaRevision": "4e5d3804e343c6280dec"
-    },
-    {
-      "id": "model-106",
-      "name": "Стул Макси/Maxi (мягкое сиденье Морская волна)",
-      "category": "Кресла и стулья",
-      "collection": "ДАТСКАЯ (обеденная группа)",
-      "variantCount": 1,
-      "detailShard": "details/007.json",
-      "variants": [
+        },
         {
           "sourceId": 274,
           "specs": "каркас бук, сиденье ткань, натуральный бук ",
           "wholesalePrice": 5640,
           "retailPrice": 6860,
           "primaryImage": "assets/products/274/00-main.webp",
-          "label": "сиденье ткань · натуральный бук",
+          "label": "морская волна · натуральный бук",
           "axes": {
             "hard": {
               "label": "натуральный",
               "hex": "#b99b71"
+            },
+            "soft": {
+              "label": "морская волна",
+              "hex": "#39766f"
             }
           },
           "article": "11773",
           "supplierName": "Стул Макси/Maxi (мягкое сиденье Морская волна)",
           "mediaRevision": "19dcf96bb1f3fa88d3f2"
-        }
-      ],
-      "detailMediaRevision": "4e5d3804e343c6280dec"
-    },
-    {
-      "id": "model-107",
-      "name": "Стул Макси/Maxi (мягкое сиденье Оранжевый)",
-      "category": "Кресла и стулья",
-      "collection": "ДАТСКАЯ (обеденная группа)",
-      "variantCount": 1,
-      "detailShard": "details/007.json",
-      "variants": [
+        },
         {
           "sourceId": 275,
           "specs": "каркас бук, сиденье ткань, 86х48.5х54.5, натуральный бук ",
           "wholesalePrice": 5080,
           "retailPrice": 6860,
           "primaryImage": "assets/products/275/00-main.webp",
-          "label": "86х48.5х54.5 · натуральный бук",
+          "label": "оранжевый · натуральный бук",
           "axes": {
             "hard": {
               "label": "натуральный",
               "hex": "#b99b71"
+            },
+            "soft": {
+              "label": "оранжевый",
+              "hex": "#c7783e"
             }
           },
           "article": "10473",
