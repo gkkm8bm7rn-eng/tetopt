@@ -70,6 +70,21 @@ REVIEWED_SEPARATE = {
     frozenset(("model-216", "model-112")),
 }
 
+# The user's construction decisions are tied to the exact reviewed membership.
+OWNER_SEPARATE_MEMBERSHIP = {
+    "кресло флаффи/fluffy": {
+        "model-113": {288, 290, 291, 292, 293, 1781, 1782, 1783},
+        "model-113a": {20009},
+        "model-114a": {294, 295, 296, 1787},
+        "model-114b": {1005, 1006, 1007, 1008, 1009, 1010},
+        "model-568": {1872, 1873, 1874, 1875, 1876, 1877},
+    },
+    "стул обеденный амура/amura": {
+        "model-141": {490, 491, 492, 493, 494, 495},
+        "model-142": {496, 497, 498, 499, 500, 501},
+    },
+}
+
 def audit_groupings(index):
     result = []
     for key, candidates in sorted(index.items()):
@@ -77,7 +92,11 @@ def audit_groupings(index):
             continue
         mids = frozenset(c["modelId"] for c in candidates)
         status = "review-required"
-        if mids in REVIEWED_SEPARATE:
+        membership = {c["modelId"]: set(map(int, c["sourceIds"])) for c in candidates}
+        if key in OWNER_SEPARATE_MEMBERSHIP:
+            if membership == OWNER_SEPARATE_MEMBERSHIP[key]:
+                status = "keep-separate-owner-reviewed"
+        elif mids in REVIEWED_SEPARATE:
             status = "keep-separate-constructions"
         elif {c["modelId"]: (c["sourceIds"], c["articles"]) for c in candidates} == {
                 "model-500": (["1682"], ["12919"]),
@@ -118,6 +137,82 @@ def annotate_candidates(candidates, records, rules):
             modelGroupingCandidates=matches, proposedGroupArticles=sorted(set(incoming.get(key, []))))
     return audit_groupings(index)
 
+# Characteristics are a conservative veto, not an alternative fuzzy name match.
+# Missing specifications never count as a contradiction; no suggestion approves a SKU.
+_DIMENSIONS = re.compile(r"(?<![\d.,])(\d+(?:[.,]\d+)?(?:\s*[-+]\s*\d+(?:[.,]\d+)?)?(?:\s*[xх×]\s*\d+(?:[.,]\d+)?(?:\s*[-+]\s*\d+(?:[.,]\d+)?)?){1,2})(?![\d.,])")
+_MATERIAL = {
+    "suede": r"замш",
+    "leather": r"кож\s*/\s*зам|кожзам|экокож|кож[аиуе]\b",
+    "textile": r"ткан|вельвет|велюр|букле|флок|бархат|рогожк",
+}
+def construction_evidence(specs):
+    text = unicodedata.normalize("NFKC", str(specs or "")).casefold().replace("ё", "е")
+    result = {}
+    materials = {kind for kind, pattern in _MATERIAL.items() if re.search(pattern, text)}
+    if materials:
+        result["upholsteryFamily"] = tuple(sorted(materials))
+    dimensions = _DIMENSIONS.findall(text)
+    if len(dimensions) == 1:
+        parts = re.split(r"[xх×]", dimensions[0])
+        # Do not confuse a single two-part cross section with complete dimensions.
+        if len(parts) == 3:
+            from decimal import Decimal
+            result["dimensions"] = tuple(
+                re.sub(r"\d+(?:[.,]\d+)?", lambda m: format(Decimal(m[0].replace(",", ".")).normalize(), "f"),
+                       re.sub(r"\s+", "", part)) for part in parts)
+    if re.search(r"опора\s*360|поворотн", text) and not re.search(r"неповоротн|не\s+поворотн", text):
+        result["base"] = ("swivel",)
+    elif re.search(r"опора\s*д40|неповоротн|не\s+поворотн", text):
+        result["base"] = ("static",)
+    return result
+
+def conflicting_evidence(a, b):
+    return sorted(k for k in a.keys() & b.keys() if a[k] != b[k])
+
+def guard_candidate_construction(candidates, records, rules):
+    """Flag conflicting materials/dimensions/base even if names match.
+    Mixed or incomplete evidence is a review hold, never a forced reassignment.
+    Existing user-approved groups remain unchanged.
+    """
+    incoming = defaultdict(list)
+    existing = defaultdict(list)
+    for v in records:
+        if not v.get("mediaReviewHold") and str(v["sourceId"]) not in rules.get("aliases", {}):
+            existing[v.get("modelId")].append(construction_evidence(v.get("specs")))
+    for item in candidates:
+        evidence = construction_evidence(item.get("specs"))
+        item["constructionEvidence"] = evidence
+        if item["groupingStatus"] == "new-model-group-candidate":
+            incoming[item["groupingKey"]].append(item)
+        elif item["groupingStatus"] == "existing-model-candidate" and len(item["modelGroupingCandidates"]) == 1:
+            mid = item["modelGroupingCandidates"][0]["modelId"]
+            comparisons = [conflicting_evidence(evidence, e) for e in existing[mid]]
+            if comparisons and all(comparisons):
+                item["groupingStatus"] = "manual-construction-choice"
+                item["constructionReview"] = {"reason": "No compatible explicit construction evidence in proposed existing model",
+                    "modelId": mid, "conflictingFields": sorted({k for c in comparisons for k in c})}
+    for items in incoming.values():
+        conflicts = {k for a in items for b in items
+            for k in conflicting_evidence(a["constructionEvidence"], b["constructionEvidence"])}
+        if not conflicts:
+            continue
+        if any(not conflicts <= item["constructionEvidence"].keys() for item in items):
+            for item in items:
+                item["groupingStatus"] = "manual-construction-choice"
+                item["constructionReview"] = {"reason": "Mixed and incomplete construction evidence", "conflictingFields": sorted(conflicts)}
+            continue
+        subgroups = defaultdict(list)
+        for item in items:
+            key = tuple((k, item["constructionEvidence"][k]) for k in sorted(conflicts))
+            subgroups[key].append(item)
+        for subgroup in subgroups.values():
+            articles = sorted(str(item["article"]) for item in subgroup)
+            for item in subgroup:
+                item["proposedGroupArticles"] = articles
+                item["groupingStatus"] = "new-model-group-candidate" if len(articles) > 1 else "new-model-candidate"
+                item["constructionReview"] = {"reason": "Split provisional title group by explicit characteristics; verify product and photos before approval",
+                    "conflictingFields": sorted(conflicts)}
+
 def self_test():
     soft = "Стул Макси/Maxi (мягкое сиденье)"
     names = [soft, "Стул Макси/Maxi (мягкое сиденье Бежевый)",
@@ -157,6 +252,17 @@ def self_test():
     assert audit_groupings(name_index(changed, {}))[0]["status"] == "review-required"
     assert audit_groupings(name_index(black + [
         dict(black[0],sourceId=9999,article="99998")], {}))[0]["status"] == "review-required"
+    slim = [{"article": "1", "name": "Кресло Слим/Slim", "specs": "иск. кожа, коричневый"},
+            {"article": "2", "name": "Кресло Слим/Slim", "specs": "иск. кожа, серый"},
+            {"article": "3", "name": "Кресло Слим/Slim", "specs": "иск. замша, серый"}]
+    annotate_candidates(slim, [], {})
+    guard_candidate_construction(slim, [], {})
+    assert slim[0]["proposedGroupArticles"] == ["1", "2"]
+    assert slim[2]["proposedGroupArticles"] == ["3"] and slim[2]["groupingStatus"] == "new-model-candidate"
+    assert construction_evidence("металл, 49.5 х 41 х 93,5 см") == construction_evidence("металл, 49,5х41х93.5см")
+    assert conflicting_evidence(construction_evidence("опора 360 Д40"), construction_evidence("опора Д40")) == ["base"]
+    assert not conflicting_evidence(construction_evidence("опора 360"), construction_evidence("опора 360 Д40"))
+    print("PASS: construction review veto, normalized dimensions, material subgroup suggestions")
     print("PASS: title-only grouping, color vocabulary, construction/material retention, existing/new/ambiguous groups, owner-confirmed Black Label separation")
 
 if __name__ == "__main__":
