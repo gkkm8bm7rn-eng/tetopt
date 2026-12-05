@@ -2,7 +2,7 @@ name: Verify public release inbox
 on:
   push:
     branches: ['release/verified-common-2026-12-05']
-    paths: ['release-inbox/release-part-06.zip']
+    paths: ['release-inbox/release-part-06.zip', '.github/workflows/verify-public-release-inbox.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -109,8 +109,8 @@ jobs:
                           model,variant=next((m,v) for m in data['products'] for v in m['variants'] if str(v.get('article'))==article)
                           mid,sid=model['id'],variant['sourceId']
                           page.goto(base+f'#product={mid}&variant={sid}')
-                          page.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog').open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&state.products.find(p=>p.id===mid)?._selected===sid''',[mid,sid],timeout=15000)
-                          page.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&im.src.includes(p)}''',variant['primaryImage'],timeout=15000)
+                          page.wait_for_function('''([mid,sid])=>document.querySelector('#productDialog').open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&state.products.find(p=>p.id===mid)?._selected===sid''',arg=[mid,sid],timeout=15000)
+                          page.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&im.src.includes(p)}''',arg=variant['primaryImage'],timeout=15000)
                           actual=page.locator('#productDetail .detail-price').inner_text()
                           price=variant['wholesalePrice' if site=='tetopt' else 'designerPrice']
                           assert int(''.join(c for c in actual if c.isdigit()))==price,(article,actual,price)
