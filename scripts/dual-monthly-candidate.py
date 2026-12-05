@@ -104,7 +104,10 @@ def main():
     pricing=I["private_rules"](a.rules);sheet,header,rows=I["xlsx_rows"](a.xlsx)
     docs=W["CAN"]["source_documents"]();legacy=load(ROOT/"catalog.json");records=I["catalog_records"]()
     wholesale_policy=load(POLICY)
+    from archive_guard import apply_archive_guards
+    pricing,archive_matches=apply_archive_guards(pricing,rows,ROOT,designer_root)
     report=I["plan"](rows,records,wholesale_policy,pricing)
+    report["archiveGuard"]=archive_matches["wholesale"]
     # Use the same legacy-conflict rule as the standalone monthly candidate.
     old={str(v["sourceId"]):v for m in legacy["products"] for v in m["variants"]}
     kept=[]
@@ -125,6 +128,7 @@ def main():
     repair={"titleSync":[],"articleBindings":[]}
     if a.repair_known_december_designer:di,ds,repair=repair_december(di,ds,rows,records)
     fi,fd,dr=D["prepare"](di,ds,rows,pricing,hidden)
+    dr["archiveGuard"]=archive_matches["designer"]
     if D["prepare"](fi,fd,rows,pricing,hidden)[:2]!=(fi,fd):raise ValueError("Non-idempotent designer candidate")
     if sha(a.xlsx)!=source_hash or sha(a.rules)!=rules_hash:raise ValueError("Private inputs changed")
     if W["CAN"]["source_documents"]()!=docs or load(ROOT/"catalog.json")!=legacy:raise ValueError("Wholesale source changed during build")
