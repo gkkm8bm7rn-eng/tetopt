@@ -1,4 +1,4 @@
-name: Sealed supplier media control
+name: Sealed supplier media sequential batch
 on:
   push:
     branches: ['audit/sealed-supplier-media-2026-12-05']
@@ -8,7 +8,7 @@ permissions:
 jobs:
   intake:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Generate ephemeral intake certificate
@@ -41,7 +41,7 @@ jobs:
           set -euo pipefail
           umask 077
           python3 - <<'PY'
-          import json,os,sys,runpy,re,subprocess
+          import json,os,sys,runpy,re,subprocess,time
           from concurrent.futures import ThreadPoolExecutor
           from pathlib import Path
           sys.path.insert(0,"scripts")
@@ -49,7 +49,7 @@ jobs:
           request=json.loads((root/"request.json").read_text())
           assert set(request)=={"runId","articles","recipientCertificate","pages"} and str(request["runId"])==os.environ["GITHUB_RUN_ID"]
           articles=request["articles"]
-          assert isinstance(articles,list) and 1<=len(articles)<=66 and len(set(articles))==len(articles)
+          assert isinstance(articles,list) and 1<=len(articles)<=22 and len(set(articles))==len(articles)
           assert all(isinstance(a,str) and re.fullmatch(r"[1-9][0-9]{0,11}",a) for a in articles)
           cert=request["recipientCertificate"]
           assert isinstance(cert,str) and cert.startswith("-----BEGIN CERTIFICATE-----") and len(cert)<5000
@@ -64,6 +64,7 @@ jobs:
               target=root/f"result-{part}"
               target.mkdir()
               def stage(a):
+                  time.sleep(2)
                   result=module["stage"](a,target/a)
                   if a in pages:
                       try:page["stage_page"](a,pages[a],target/a/"provided-page")
@@ -79,6 +80,6 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: encrypted-control-media-1
+          name: encrypted-mytishchi-sequential-1
           path: ${{ runner.temp }}/sealed/photos-1.cms
           retention-days: 1
