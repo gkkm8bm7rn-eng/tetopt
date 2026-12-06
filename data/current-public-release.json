@@ -1,11 +1,11 @@
 {
-  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v1",
+  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2",
   "counts": {
     "models": 663,
     "variants": 1535,
     "newExecutions": 96,
     "newMedia": 531,
-    "visibleMedia": 7207
+    "visibleMedia": 7206
   },
   "sourceArchiveRequiredForNextImport": true,
   "commonEpoch": "20261205-97b87afe8996c0bb",
@@ -13,6 +13,7 @@
   "mediaCorrection": {
     "article": "25764",
     "added": 2,
-    "previousVisibleMedia": 7205
+    "removedFromGallery": 1,
+    "previousVisibleMedia": 7207
   }
 }
