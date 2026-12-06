@@ -1,11 +1,11 @@
 {
-  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2",
+  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1",
   "counts": {
-    "models": 663,
-    "variants": 1535,
-    "newExecutions": 96,
+    "models": 666,
+    "variants": 1538,
+    "newExecutions": 99,
     "newMedia": 531,
-    "visibleMedia": 7206
+    "visibleMedia": 7214
   },
   "sourceArchiveRequiredForNextImport": true,
   "commonEpoch": "20261205-97b87afe8996c0bb",
@@ -15,5 +15,18 @@
     "added": 2,
     "removedFromGallery": 1,
     "previousVisibleMedia": 7207
+  },
+  "photoBatch": {
+    "articles": [
+      "25763",
+      "25768",
+      "25765",
+      "25796"
+    ],
+    "newModels": 3,
+    "newPhotos": 9,
+    "removedFromActiveGallery": 1,
+    "previousVisibleMedia": 7206,
+    "sourcePriceDocument": "Добавление на сайт_Мытищи_05.12.2026.xlsx"
   }
 }
