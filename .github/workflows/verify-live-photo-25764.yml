@@ -1,0 +1,85 @@
+name: Check actual published article 25764 gallery
+on:
+  push:
+    branches: ['release/live-check-photo-25764-20261206']
+    paths: ['.github/workflows/verify-live-photo-25764.yml']
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Verify public image bytes and exact gallery order
+        run: |
+          python - <<'PY'
+          import json,hashlib,time,urllib.request
+          from playwright.sync_api import sync_playwright
+          epoch='20261205-97b87afe8996c0bb-myt-prices-v1-25764-v1'
+          base='https://gkkm8bm7rn-eng.github.io/tetopt/'
+          raw='https://raw.githubusercontent.com/gkkm8bm7rn-eng/tetopt/428d34aac38141c5d4ef6e1fbb074e5304e03dcd/'
+          forma='https://gkkm8bm7rn-eng.github.io/forma-designer-private/'
+          forma_raw='https://raw.githubusercontent.com/gkkm8bm7rn-eng/forma-designer-private/14ae397f65e70d53e42dd12bd7ddc357bdba94ac/'
+          images=['assets/products/20063/25764-20261206-01-f90f5fa8.webp','assets/products/20063/25764-20261206-02-7114d9ee.webp','assets/products/20063/december-20261201-00.webp']
+          paths=['index.html','app.js','sw.js','data/current-public-release.json',f'data/releases/{epoch}/catalog-index.json',f'data/releases/{epoch}/details/016.json']+images
+          def read(url):
+              request=urllib.request.Request(url,headers={'User-Agent':'TETOpt-gallery-check','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(request,timeout=25) as response:
+                  assert response.status==200,(url,response.status)
+                  return response.read()
+          expected={p:read(raw+p) for p in paths}
+          assert hashlib.sha256(expected[images[0]]).hexdigest()=='f90f5fa8cf128d028a50bb317374004dc6cec094d39dfce916d2bf7bf3c9f9be'
+          assert hashlib.sha256(expected[images[1]]).hexdigest()=='7114d9ee541c118d156e891932c19636f1bddf98e3197a1f03e262f863f19dd8'
+          deadline=time.monotonic()+540
+          while True:
+              try:
+                  for p,body in expected.items():
+                      actual=read(base+p+'?check='+str(int(time.time())))
+                      assert hashlib.sha256(actual).digest()==hashlib.sha256(body).digest(),p
+                  break
+              except Exception as e:
+                  print('Awaiting Pages deployment:',str(e),flush=True)
+                  if time.monotonic()>=deadline:raise
+                  time.sleep(12)
+          for p in ['data/current-public-release.json','data/releases/20261205-97b87afe8996c0bb/catalog-index.json','app.js','sw.js']:
+              assert read(forma+p+'?check='+str(int(time.time())))==read(forma_raw+p),p
+          print('Public image bytes match original uploads; FORMA unchanged',flush=True)
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (390,1440):
+                  context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
+                  errors=[]
+                  page=context.new_page()
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base,wait_until='domcontentloaded')
+                  page.wait_for_function('typeof state!=="undefined"&&state.products.length===663',timeout=30000)
+                  assert page.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1535
+                  assert page.evaluate('''()=>state.products.find(p=>p.id==='model-dec-25764').variants[0].primaryImage''')==images[0]
+                  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                  detail=context.new_page()
+                  detail.on('pageerror',lambda e:errors.append(str(e)))
+                  detail.goto(base+'#product=model-dec-25764&variant=20063',wait_until='domcontentloaded')
+                  detail.wait_for_function('''()=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId==='model-dec-25764'&&document.querySelectorAll('.thumbnail').length===3''',timeout=30000)
+                  actual=detail.locator('.thumbnail').evaluate_all("els=>els.map(e=>new URL(e.dataset.image,location.href).pathname)")
+                  assert all(a.endswith('/'+b) for a,b in zip(actual,images)) and len(actual)==3,actual
+                  for i,path in enumerate(images):
+                      detail.locator('.thumbnail').nth(i).click()
+                      detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=path,timeout=30000)
+                  assert int(''.join(c for c in detail.locator('#productDetail .detail-price').inner_text() if c.isdigit()))==21390
+                  assert not errors,errors
+                  context.set_offline(True)
+                  offline=context.new_page()
+                  offline.on('pageerror',lambda e:errors.append(str(e)))
+                  offline.goto(base+'#product=model-dec-25764&variant=20063',wait_until='domcontentloaded')
+                  offline.wait_for_function('''()=>document.querySelectorAll('.thumbnail').length===3''',timeout=30000)
+                  offline.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=images[0],timeout=30000)
+                  assert not errors,errors
+                  context.close()
+                  print(width,'PASS: white cover, interior second, previous third, price unchanged, offline',flush=True)
+              browser.close()
+          print('LIVE PASS: article 25764 exact gallery order on both viewport sizes and offline',flush=True)
+          PY
