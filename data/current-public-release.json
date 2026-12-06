@@ -1,13 +1,18 @@
 {
-  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1",
+  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v1",
   "counts": {
     "models": 663,
     "variants": 1535,
     "newExecutions": 96,
     "newMedia": 531,
-    "visibleMedia": 7205
+    "visibleMedia": 7207
   },
   "sourceArchiveRequiredForNextImport": true,
   "commonEpoch": "20261205-97b87afe8996c0bb",
-  "wholesalePriceRevision": "20261206-01"
+  "wholesalePriceRevision": "20261206-01",
+  "mediaCorrection": {
+    "article": "25764",
+    "added": 2,
+    "previousVisibleMedia": 7205
+  }
 }
