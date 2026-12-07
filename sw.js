@@ -1,33 +1,33 @@
 /* One immutable catalog snapshot and matching shell. Never mix revisions. */
-const SHELL_VERSION="20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207";
+const SHELL_VERSION="20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1";
 const RESOURCES=[
   {
-    "url": "index.html?release=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
+    "url": "index.html?release=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
     "key": "index.html",
-    "sha256": "6a3c99edb8e282ef6a5bffd355bcde7c354a7b9e5966885adad75b53370f261f"
+    "sha256": "097453185f6f4a11c79914d9fc81943acd0bb704cd8f45c11c5f0ffdcf822926"
   },
   {
-    "url": "storefront.css?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
-    "sha256": "d8d1573d04cea047fe10f42c97224bb688c3ec561b16c7dbb580e58c57be158e"
+    "url": "storefront.css?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
+    "sha256": "ae7b5bb66bb567907df81c109260eaf3a92b35b9b48b6baa6e5a69cf800973e3"
   },
   {
-    "url": "media-policy.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
+    "url": "media-policy.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
     "sha256": "2011a7c048ea170fb4820f27695d238911097e90188fefa5d85b290d64bc3d65"
   },
   {
-    "url": "variants.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
-    "sha256": "6406e9a0ea56b37a05f5290a6cb04c949a872fb520ca4adca32250f19c953279"
+    "url": "variants.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
+    "sha256": "77e32986ad0dcce3cc0d9683e435145b20b0d2de5333db0308d77f9c7545f432"
   },
   {
-    "url": "app.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
+    "url": "app.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
     "sha256": "338f39ea2de998c1ab95b7e3f24236e4d2537a04447457cec2615f37d22cf321"
   },
   {
-    "url": "search-fallback.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
+    "url": "search-fallback.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
     "sha256": "4cc7168e260f63ebe0ecfa67ac2c16016bbb8049bb3c19d8d44b6db8a73f236e"
   },
   {
-    "url": "cart-feedback.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207",
+    "url": "cart-feedback.js?v=20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207-paired-swatches-v1",
     "sha256": "a32a6186b0708cfdcff6cf7028ea50e41df9148c36e7753fc308a5cf10a5fd28"
   },
   {

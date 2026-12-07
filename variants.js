@@ -1,7 +1,8 @@
 /*
  * Variant presentation is deliberately derived from the product record in one
  * place. A source variant may carry a single colour, a paired colour scheme,
- * or explicit upholstery/frame axes. Cards and the product sheet consume the
+ * or explicit upholstery/frame color metadata. One SKU always maps to one choice.
+ * Cards and the product sheet consume the
  * same presentation model, so an option cannot silently disappear in one
  * interface while remaining in another.
  */
@@ -126,61 +127,6 @@ function choiceLabel(variant,presentation=variantPresentation(variant)){
   return presentation.colors.length?presentation.colors.map(color=>color.label).join(' / '):variantLabel(variant);
 }
 
-function productAxisModel(product){
-  const variants=product.variants||[];
-  // Axes are safe only when each source variant carries structural axis data.
-  // Otherwise paired swatches are used, so we never invent combinations.
-  if(variants.length<2||variants.some(variant=>!variant.axes?.soft&&!variant.axes?.hard))return null;
-  const entries=variants.map(variant=>({variant,presentation:variantPresentation(variant)}));
-  if(entries.some(entry=>!entry.presentation.soft||!entry.presentation.hard))return null;
-  const unique=type=>[...new Map(entries.map(entry=>[entry.presentation[type].key,entry.presentation[type]])).values()];
-  const soft=unique('soft'),hard=unique('hard');
-  if(soft.length<2||hard.length<2)return null;
-  const softBranches=new Map,hardBranches=new Map;
-  entries.forEach(entry=>{
-    const {soft:softColor,hard:hardColor}=entry.presentation;
-    if(!softBranches.has(softColor.key))softBranches.set(softColor.key,new Set);
-    if(!hardBranches.has(hardColor.key))hardBranches.set(hardColor.key,new Set);
-    softBranches.get(softColor.key).add(hardColor.key);
-    hardBranches.get(hardColor.key).add(softColor.key);
-  });
-  const independentlySelectable=[...softBranches.values(),...hardBranches.values()].some(values=>values.size>1);
-  // Two colours changing together are two finished products, not four
-  // imaginary upholstery/frame combinations (for example Belsay).
-  return independentlySelectable?{entries,soft,hard}:null;
-}
-
-function axisModel(product){return productAxisModel(product)}
-
-function axisVariant(product,variant){
-  const model=axisModel(product);
-  return model&&(!variantPresentation(variant).soft||!variantPresentation(variant).hard)?model.entries[0].variant:variant;
-}
-
-function axisControls(product,variant,context='detail'){
-  const model=axisModel(product);
-  if(!model)return'';
-  const active=axisVariant(product,variant),activePresentation=variantPresentation(active),compact=context==='card';
-  const group=(type,title,shape)=>{
-    const other=type==='soft'?'hard':'soft';
-    return `<div class="axis-group ${compact?'axis-group-compact':''}">${compact?'':`<div class="variant-label"><strong>${title}</strong><span>${escapeHtml(activePresentation[type].label)}</span></div>`}<div class="axis-options">${model[type].map(option=>{
-      const available=model.entries.some(entry=>entry.presentation[type].key===option.key&&entry.presentation[other].key===activePresentation[other].key);
-      const selected=activePresentation[type].key===option.key;
-      return `<button class="axis-swatch ${shape} ${selected?'active':''}" style="--axis-color:${option.hex}" data-axis="${type}" data-axis-value="${escapeAttr(option.key)}" data-product="${escapeAttr(product.id)}" title="${escapeAttr(title+': '+option.label)}" aria-label="${escapeAttr(title+': '+option.label)}" ${available?'':'disabled'}></button>`;
-    }).join('')}</div></div>`;
-  };
-  return `<div class="dual-axes ${compact?'dual-axes-compact':''}">${group('soft','Цвет обивки или подушки','soft-axis')}${group('hard','Цвет каркаса или основания','hard-axis')}</div>`;
-}
-
-function selectAxis(product,type,key){
-  const model=axisModel(product),current=currentVariant(product,product._selected);
-  if(!model)return null;
-  const currentPresentation=variantPresentation(current),other=type==='soft'?'hard':'soft';
-  const match=model.entries.find(entry=>entry.presentation[type].key===key&&entry.presentation[other].key===currentPresentation[other].key)?.variant;
-  if(match)product._selected=match.sourceId;
-  return match;
-}
-
 function choiceOptions(product,selected){
   // Color alone does not identify upholstery, construction or a purchasable SKU.
   const options=product.variants.map(variant=>({variant,presentation:variantPresentation(variant)}));
@@ -225,9 +171,9 @@ function priceTemplate(variant,detail=false){
 }
 
 function cardTemplate(product){
-  let variant=axisVariant(product,currentVariant(product,product._selected));
+  let variant=currentVariant(product,product._selected);
   product._selected=variant.sourceId;
-  const selectors=axisControls(product,variant,'card')||variantChoices(product,variant),sleepSize=sleepingSize(product,variant);
+  const selectors=variantChoices(product,variant),sleepSize=sleepingSize(product,variant);
   return`<article class="product-card"><div class="product-visual" data-card-gallery="${escapeAttr(product.id)}" data-photo-index="0"><div class="product-image-stage" data-open="${escapeAttr(product.id)}" tabindex="0" role="button"><img src="${escapeAttr(imageUrl(variant.primaryImage))}" alt="${escapeAttr(productTitle(product,variant))}" loading="lazy" decoding="async"></div><div class="product-visual-controls"><div class="card-photo-pager"><button class="card-photo-nav previous" data-card-photo="-1" aria-label="Предыдущее фото">‹</button><button class="card-photo-nav next" data-card-photo="1" aria-label="Следующее фото">›</button></div><button class="favorite ${state.favorites.includes(product.id)?'active':''}" data-favorite="${escapeAttr(product.id)}" aria-label="${state.favorites.includes(product.id)?'Убрать из избранного':'Добавить в избранное'}">${state.favorites.includes(product.id)?'♥':'♡'}</button></div></div><div class="product-info" data-open="${escapeAttr(product.id)}"><h3 class="product-name">${escapeHtml(productTitle(product,variant))}</h3>${productCategoryButton(product)}<p class="product-meta">${escapeHtml(variantLabel(variant))}</p>${sleepSize?`<p class="product-sleep-size">Спальное место: <strong>${escapeHtml(sleepSize)}</strong></p>`:''}${selectors}<div class="product-bottom">${priceTemplate(variant)}${isSoldOut(variant)?'':`<button class="quick-add" data-add="${escapeAttr(product.id)}" data-source="${variant.sourceId}">Добавить в заказ</button>`}</div></div></article>`;
 }
 
@@ -237,8 +183,7 @@ function detailGallery(images,name){
 }
 
 function detailTemplate(product,variant){
-  variant=axisVariant(product,variant);
-  const images=curateGallery(product,variant),favorite=state.favorites.includes(product.id),selectors=axisControls(product,variant)||variantChoices(product,variant,'detail');
+  const images=curateGallery(product,variant),favorite=state.favorites.includes(product.id),selectors=variantChoices(product,variant,'detail');
   return`<div class="detail-scroll"><article class="detail" data-detail-id="${escapeAttr(product.id)}">${detailGallery(images,productTitle(product,variant))}<div class="detail-copy">${detailCategoryTemplate(product)}<h2>${escapeHtml(productTitle(product,variant))}</h2>${priceTemplate(variant,true)}${selectors}<div class="variant-section"><div class="variant-label"><strong>Характеристики и размеры</strong><span>${escapeHtml(articleText(variant))}</span></div><p class="specs">${escapeHtml(variant.specs)}</p></div></div></article></div><div class="detail-sticky-actions" role="group" aria-label="Действия с товаром"><button class="detail-favorite ${favorite?'active':''}" type="button" data-favorite="${escapeAttr(product.id)}" data-detail-favorite aria-pressed="${favorite}" aria-label="${favorite?'Убрать из избранного':'Добавить в избранное'}">${favorite?'♥':'♡'}</button>${isSoldOut(variant)?'':`<button class="primary-button" type="button" data-add="${escapeAttr(product.id)}" data-source="${variant.sourceId}">Добавить в корзину</button>`}</div>`;
 }
 
@@ -248,8 +193,8 @@ function auditVariantPresentation(products=state.products){
     const variants=product.variants||[];
     report.variants+=variants.length;
     if(variants.length<2)return;
-    const model=axisModel(product),choices=choiceOptions(product,variants[0]);
-    if(!model&&choices.some(choice=>!choice.presentation.colors.length))report.withoutVisibleChoice.push(product.id);
+    const choices=choiceOptions(product,variants[0]);
+    if(choices.some(choice=>!choice.presentation.colors.length))report.withoutVisibleChoice.push(product.id);
     // The card shows up to nine choices plus a shortcut to full details.
     // All existing options remain available in the product dialog.
     if(choices.length>10)report.legacyHiddenChoices+=choices.length-9;
@@ -260,21 +205,6 @@ function auditVariantPresentation(products=state.products){
 }
 
 window.auditVariantPresentation=auditVariantPresentation;
-
-document.addEventListener('click',async event=>{
-  const button=event.target.closest('[data-axis]');
-  if(!button)return;
-  event.stopPropagation();
-  const product=state.products.find(item=>item.id===button.dataset.product),previous=product?String(product._selected):'',match=product&&selectAxis(product,button.dataset.axis,button.dataset.axisValue);
-  if(!match)return;
-  if(button.closest('[data-detail-id]')){
-    await selectVariant(product.id,match.sourceId);
-  }else if(String(match.sourceId)!==previous){
-    const card=button.closest('.product-card');
-    if(card)card.outerHTML=cardTemplate(product);
-    renderRecent();
-  }
-},true);
 
 async function changeCardPhoto(visual,delta){
   const product=state.products.find(item=>item.id===visual.dataset.cardGallery);

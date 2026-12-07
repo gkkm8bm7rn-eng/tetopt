@@ -22,8 +22,7 @@ assert(css.includes('grid-template-columns:repeat(5,minmax(0,1fr))'),
   'Five visible options per variant row');
 assert(css.includes('white-space:normal!important;overflow:visible!important;text-overflow:clip!important'),
   'Long product titles and specifications must not be truncated');
-assert(axes.includes('.dual-axes-compact{display:flex;align-items:flex-start;flex-wrap:wrap'),
-  'Independent fabric and frame options must wrap');
+assert(!js.includes('axisControls('), 'Independent fabric and frame controls are forbidden');
 const start = js.indexOf('function variantChoices(');
 const end = js.indexOf('\nconst isSoldOut=', start);
 assert(start >= 0 && end > start, 'Variant renderer must be present');
