@@ -202,7 +202,7 @@ jobs:
                       btn.click()
                       page.wait_for_function('sid=>String(state.products.find(p=>p.id==="model-128")._selected)===sid',arg=item['sid'])
                       assert card.locator('.quick-add').get_attribute('data-source')==item['sid']
-                      assert card.locator('.product-image-stage img').get_attribute('src').endswith(item['image'])
+                      assert card.locator('.product-image-stage img').evaluate('e=>e.src')==page.evaluate('p=>new URL(imageUrl(p),location.href).href',item['image']),item
                       assert card.locator('.product-price').inner_text()==page.evaluate('n=>money(n)',item['price'])
                   detail=context.new_page()
                   detail.on('pageerror',lambda e:errors.append(str(e)))
