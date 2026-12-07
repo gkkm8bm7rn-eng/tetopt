@@ -277,7 +277,7 @@ jobs:
           git config user.email "release-verification@users.noreply.github.com"
           git fetch origin main
           test "$(git rev-parse origin/main)" = b3c5bea5e46e92c0f0ce5ce8af3f1c55ee828267
-          git add -- variants.js axes.css storefront.css index.html sw.js scripts/check-paired-swatches.cjs scripts/check-paired-swatches-browser.py VARIANT_PRESENTATION_RULES.md .github/workflows/paired-sku-swatches.yml
+          git add -- variants.js axes.css storefront.css index.html sw.js scripts/check-paired-swatches.cjs scripts/check-paired-swatches-browser.py VARIANT_PRESENTATION_RULES.md
           if test -f scripts/check-card-layout.cjs; then git add scripts/check-card-layout.cjs; fi
           if test -f DESIGNER_TWO_ROW_SWATCHES_TZ.md; then git add DESIGNER_TWO_ROW_SWATCHES_TZ.md; fi
           git diff --cached --name-only
