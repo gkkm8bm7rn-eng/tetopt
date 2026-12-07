@@ -177,8 +177,8 @@ jobs:
                   for a,t in targets.items():
                       mid,sid,paths,price,retail,code=(t[k] for k in ('mid','sid','paths','price','retail','code'))
                       assert page.evaluate('''([mid,sid,path,price,retail,code])=>{const p=state.products.find(p=>p.id===mid),v=p?.variants.find(v=>v.sourceId===sid);return v?.primaryImage===path&&v.wholesalePrice===price&&v.retailPrice===retail&&state.categoryAssignments[String(sid)]?.includes(code)}''',[mid,sid,paths[0],price,retail,code]),a
-            assert page.evaluate('''([mid,sid,spec])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).specs===spec''',[mid,sid,t['spec']]),a
-            detail=context.new_page()
+                      assert page.evaluate('''([mid,sid,spec])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).specs===spec''',[mid,sid,t['spec']]),a
+                      detail=context.new_page()
                       detail.on('pageerror',lambda e:errors.append(str(e)))
                       try:
                           detail.goto(base+f'#product={mid}&variant={sid}',wait_until='domcontentloaded')
