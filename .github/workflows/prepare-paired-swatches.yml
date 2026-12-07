@@ -1,0 +1,282 @@
+name: Prepare permanent paired swatch fix
+on:
+  push:
+    branches: ['release/prepare-paired-swatches-20261207']
+    paths: ['.github/workflows/prepare-paired-swatches.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b3c5bea5e46e92c0f0ce5ce8af3f1c55ee828267
+          fetch-depth: 0
+      - name: Count actual legacy affected models and remove the obsolete renderer
+        run: |
+          node - <<'JS'
+          const fs=require('fs'),vm=require('vm');const js=fs.readFileSync('variants.js','utf8'),app=fs.readFileSync('app.js','utf8'),base=app.match(/DATA_BASE\s*=\s*['"]([^'"]+)['"]/)[1];const c=vm.createContext({window:{},document:{addEventListener(){}}});vm.runInContext(js,c);const data=JSON.parse(fs.readFileSync(base+'catalog-index.json','utf8'));const affected=data.products.filter(p=>c.productAxisModel(p));console.log('Legacy independent groups:',affected.length,'models;',affected.reduce((n,p)=>n+p.variants.length,0),'variants; IDs:',affected.map(p=>p.id).join(','));
+          JS
+          python - <<'PY'
+          import pathlib,re,json,hashlib
+          root=pathlib.Path('.')
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          def change(p,a,b):
+              s=p.read_text(encoding='utf-8')
+              assert s.count(a)==1,(p,a,s.count(a))
+              p.write_text(s.replace(a,b),encoding='utf-8')
+          sw=(root/'sw.js').read_text(encoding='utf-8')
+          match=re.search(r'const RESOURCES=(\[.*?\]);',sw,re.S)
+          shell=re.search(r'const SHELL_VERSION="([^"]+)";',sw)
+          assert match and shell
+          old=shell.group(1)
+          new=old+'-paired-swatches-v1'
+          from urllib.parse import urlsplit
+          resources=json.loads(match.group(1))
+          for r in resources:assert sha(root/urlsplit(r['url']).path)==r['sha256'],r['url']
+          # Count the legacy branch using original runtime JS before removal, in a separate Node step.
+          p=root/'variants.js'
+          s=p.read_text(encoding='utf-8')
+          start=s.index('function productAxisModel(product){')
+          end=s.index('function choiceOptions(product,selected){',start)
+          s=s[:start]+s[end:]
+          start=s.index("document.addEventListener('click',async event=>{\n  const button=event.target.closest('[data-axis]');")
+          end=s.index('async function changeCardPhoto(',start)
+          s=s[:start]+s[end:]
+          s=s.replace('let variant=axisVariant(product,currentVariant(product,product._selected));','let variant=currentVariant(product,product._selected);')
+          s=s.replace("selectors=axisControls(product,variant,'card')||variantChoices(product,variant)","selectors=variantChoices(product,variant)")
+          s=s.replace('  variant=axisVariant(product,variant);\n','')
+          s=s.replace("selectors=axisControls(product,variant)||variantChoices(product,variant,'detail')","selectors=variantChoices(product,variant,'detail')")
+          s=s.replace('const model=axisModel(product),choices=choiceOptions(product,variants[0]);','const choices=choiceOptions(product,variants[0]);').replace('if(!model&&choices.some','if(choices.some')
+          s=s.replace('or explicit upholstery/frame axes. Cards and the product sheet consume the','or explicit upholstery/frame color metadata. One SKU always maps to one choice.\n * Cards and the product sheet consume the')
+          assert not re.search(r'\b(?:productAxisModel|axisControls|axisVariant|selectAxis|axisModel)\b|data-axis=|hard-axis',s)
+          p.write_text(s,encoding='utf-8')
+          # Remove only the obsolete square rule; leave unrelated style cascade and color palette intact.
+          for name in ['axes.css','storefront.css']:
+              change(root/name,'.axis-swatch.hard-axis{border-radius:5px}','')
+          p=root/'scripts/check-card-layout.cjs'
+          if p.exists():
+              change(p,"assert(axes.includes('.dual-axes-compact{display:flex;align-items:flex-start;flex-wrap:wrap'),\n  'Independent fabric and frame options must wrap');","assert(!js.includes('axisControls('), 'Independent fabric and frame controls are forbidden');")
+          p=root/'DESIGNER_TWO_ROW_SWATCHES_TZ.md'
+          if p.exists():
+              s=p.read_text(encoding='utf-8')
+              s,n=re.subn(r'^6\. \*\*Обивка/каркас:\*\*.*$', '6. **Обивка/каркас:** один реальный артикул — один круг. Два разных цвета делят круг диагональю. Независимые группы и квадраты запрещены. См. VARIANT_PRESENTATION_RULES.md.',s,flags=re.M)
+              assert n==1
+              s=s.replace('независимые группы обивки и каркаса','единые диагональные круги обивки/каркаса')
+              p.write_text(s,encoding='utf-8')
+          p=root/'index.html'
+          s=p.read_text(encoding='utf-8')
+          assert old in s
+          p.write_text(s.replace(old,new),encoding='utf-8')
+          for r in resources:
+              r['url']=r['url'].replace(old,new)
+              r['sha256']=sha(root/urlsplit(r['url']).path)
+          new_sw=sw[:match.start(1)]+json.dumps(resources,ensure_ascii=False,indent=2)+sw[match.end(1):]
+          new_sw=new_sw.replace('const SHELL_VERSION="'+old+'"','const SHELL_VERSION="'+new+'"')
+          assert 'const SHELL_VERSION="'+new+'"' in new_sw
+          (root/'sw.js').write_text(new_sw,encoding='utf-8')
+          print('PASS: removed legacy renderer and updated checksum-verified shell; catalog and media unchanged')
+          PY
+          cat > 'scripts/check-paired-swatches.cjs' <<'FILE_EOF'
+          'use strict';
+          // A source variant is a purchasable SKU. Never expose independent fabric/frame controls.
+          const assert=require('node:assert/strict');
+          const fs=require('node:fs');
+          const vm=require('node:vm');
+          const path=require('node:path');
+          const root=path.resolve(__dirname,'..');
+          const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+          const js=read('variants.js');
+          assert.doesNotMatch(js,/\b(?:productAxisModel|axisModel|axisControls|axisVariant|selectAxis)\b|data-axis(?:-value)?=|hard-axis|class="dual-axes/,'Legacy independent color controls are forbidden');
+          assert.match(js,/selectors=variantChoices\(product,variant\)/,'Catalog cards must use SKU choices');
+          assert.match(js,/selectors=variantChoices\(product,variant,'detail'\)/,'Detail must use the same SKU choices');
+          assert.doesNotMatch(read('axes.css'),/\.axis-swatch\.hard-axis\s*\{[^}]*border-radius\s*:\s*5px/);
+          const base=read('app.js').match(/DATA_BASE\s*=\s*['"]([^'"]+)['"]/);
+          assert(base,'Active catalog path not found');
+          const catalog=JSON.parse(read(base[1]+'catalog-index.json'));
+          const context=vm.createContext({window:{matchMedia:()=>({matches:false})},document:{addEventListener(){}},console:{info(){}},escapeAttr:String,escapeHtml:String,variantLabel:v=>v.label||v.specs||'',articleText:v=>String(v.article||v.sourceId)});
+          vm.runInContext(js,context);
+          const ids=(html,attr)=>Array.from(html.matchAll(new RegExp(attr+'="([^"]+)"','g')),m=>m[1]);
+          let tested=0,pairs=0,textChoices=0;
+          for(const p of catalog.products){
+            if(p.variants.length<2)continue;
+            const expected=p.variants.map(v=>String(v.sourceId));
+            assert.equal(new Set(expected).size,expected.length,p.id);
+            for(const v of p.variants){
+              const show=context.variantPresentation(v);
+              const card=context.variantChoices(p,v,'card');
+              const detail=context.variantChoices(p,v,'detail');
+              assert.doesNotMatch(card+detail,/data-axis=|axis-swatch|dual-axes|hard-axis/,p.id);
+              assert.deepEqual(ids(detail,'data-variant'),expected,p.id+' all real variants selectable');
+              const visible=ids(card,'data-card-variant');
+              assert(visible.includes(String(v.sourceId)),p.id+' selected execution visible');
+              assert(visible.every(s=>expected.includes(s))&&new Set(visible).size===visible.length,p.id);
+              if(show.colors.length>1){
+                assert.match(context.swatchPaint(show.colors),/^linear-gradient\(135deg,/);
+                const button=detail.match(new RegExp('<button[^>]*data-variant="'+v.sourceId+'"[^>]*>'))?.[0]||'';
+                assert(button.includes('variant-swatch-option')&&button.includes('composite')&&button.includes('linear-gradient(135deg,'),p.id+' composite '+v.sourceId);
+                pairs++;
+              }else if(!show.colors.length)textChoices++;
+              tested++;
+            }
+          }
+          const chilly=catalog.products.find(p=>p.id==='model-128');
+          assert(chilly&&chilly.variants.length>=3);
+          for(const v of chilly.variants)assert.equal(context.variantPresentation(v).colors.length,2,'Chilly must show upper/base pair');
+          const synthetic={id:'synthetic',variants:[{sourceId:1,axes:{soft:{label:'бежевый',hex:'#cbbb9f'},hard:{label:'черный',hex:'#171717'}}},{sourceId:2,axes:{soft:{label:'зеленый',hex:'#55745b'},hard:{label:'натуральный',hex:'#b99b71'}}},{sourceId:3,axes:{soft:{label:'бежевый',hex:'#cbbb9f'},hard:{label:'натуральный',hex:'#b99b71'}}}]};
+          assert.deepEqual(ids(context.variantChoices(synthetic,synthetic.variants[0],'detail'),'data-variant'),['1','2','3']);
+          assert.equal(context.swatchPaint(context.variantPresentation(synthetic.variants[0]).colors),'linear-gradient(135deg,#cbbb9f 0%, #cbbb9f 50%,#171717 50%, #171717 100%)');
+          console.log(JSON.stringify({status:'PASS',models:catalog.products.length,allVariants:catalog.products.reduce((n,p)=>n+p.variants.length,0),selectableVariantsChecked:tested,pairedChoices:pairs,textChoices}));
+          FILE_EOF
+          cat > 'scripts/check-paired-swatches-browser.py' <<'FILE_EOF'
+          import json, pathlib, os, threading, functools
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=pathlib.Path(__file__).resolve().parent.parent
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=None
+          base=os.environ.get('STOREFRONT_TEST_URL')
+          if not base:
+              server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)))
+              threading.Thread(target=server.serve_forever,daemon=True).start()
+              base=f'http://127.0.0.1:{server.server_port}/'
+          if not base.endswith('/'):base+='/'
+          with sync_playwright() as pw:
+              for engine,width in [('chromium',390),('chromium',1440),('webkit',320),('webkit',390)]:
+                  browser=getattr(pw,engine).launch()
+                  context=browser.new_context(viewport={'width':width,'height':844},has_touch=width<641,is_mobile=width<641,service_workers='allow')
+                  errors=[]
+                  page=context.new_page()
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base,wait_until='domcontentloaded')
+                  page.wait_for_function('typeof state!=="undefined"&&state.products.length>0',timeout=45000)
+                  result=page.evaluate('''()=>{
+                      const root=document.createElement('template'),legacy='.axis-swatch,.dual-axes,[data-axis],.hard-axis';
+                      let checked=0,variants=0,composites=0;
+                      for(const p of state.products){
+                          const original=p._selected;
+                          const selected=currentVariant(p,p._selected);
+                          root.innerHTML=cardTemplate(p);
+                          if(root.content.querySelector(legacy))throw Error('Legacy card '+p.id);
+                          if(p.variants.length>1){
+                              const expected=p.variants.map(v=>String(v.sourceId));
+                              const actual=[...root.content.querySelectorAll('[data-card-variant]')].map(e=>e.dataset.cardVariant);
+                              if(!actual.includes(String(selected.sourceId))||actual.some(id=>!expected.includes(id))||new Set(actual).size!==actual.length)throw Error('Card execution '+p.id);
+                              root.innerHTML=variantChoices(p,selected,'detail');
+                              if(root.content.querySelector(legacy))throw Error('Legacy detail '+p.id);
+                              const all=[...root.content.querySelectorAll('[data-variant]')];
+                              if(JSON.stringify(all.map(e=>e.dataset.variant))!==JSON.stringify(expected))throw Error('Missing execution '+p.id);
+                              for(let i=0;i<all.length;i++){
+                                  if(variantPresentation(p.variants[i]).colors.length>1){
+                                      if(!all[i].classList.contains('composite')||!all[i].style.getPropertyValue('--swatch').includes('linear-gradient(135deg,'))throw Error('Split color '+p.id);
+                                      composites++;
+                                  }
+                              }
+                              variants+=all.length;
+                          }
+                          p._selected=original;checked++;
+                      }
+                      return {checked,variants,composites};
+                  }''')
+                  assert result['checked']>500 and result['composites']>0,result
+                  # The exact Chilly card from the report: render via the genuine card template
+                  # in the real catalog DOM, then exercise the existing click handler.
+                  sample=page.evaluate('''()=>{
+                      const p=state.products.find(p=>p.id==='model-128');
+                      p._selected=p.variants[0].sourceId;
+                      document.querySelector('#productGrid').innerHTML=cardTemplate(p);
+                      return p.variants.map(v=>({sid:String(v.sourceId),image:v.primaryImage,price:v.wholesalePrice,article:v.article}));
+                  }''')
+                  assert len(sample)>=3
+                  card=page.locator('#productGrid .product-card')
+                  assert card.locator('.card-swatch.composite').count()==len(sample)
+                  assert card.locator('.axis-swatch,.dual-axes,[data-axis]').count()==0
+                  for item in sample:
+                      btn=card.locator('[data-card-variant="'+item['sid']+'"]')
+                      assert btn.count()==1
+                      shape=btn.evaluate('e=>({radius:getComputedStyle(e).borderTopLeftRadius,width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height,background:getComputedStyle(e).backgroundImage})')
+                      assert shape['radius']=='50%' and abs(shape['width']-shape['height'])<1 and 'linear-gradient' in shape['background'],shape
+                      btn.click()
+                      page.wait_for_function('sid=>String(state.products.find(p=>p.id==="model-128")._selected)===sid',arg=item['sid'])
+                      assert card.locator('.quick-add').get_attribute('data-source')==item['sid']
+                      assert card.locator('.product-image-stage img').get_attribute('src').endswith(item['image'])
+                      assert card.locator('.product-price').inner_text()==page.evaluate('n=>money(n)',item['price'])
+                  detail=context.new_page()
+                  detail.on('pageerror',lambda e:errors.append(str(e)))
+                  detail.goto(base+'#product=model-128&variant='+sample[0]['sid'],wait_until='domcontentloaded')
+                  detail.wait_for_function('''()=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId==='model-128' ''',timeout=45000)
+                  assert detail.locator('#productDetail .variant-swatch-option.composite').count()==len(sample)
+                  assert detail.locator('#productDetail .axis-swatch,#productDetail .dual-axes,#productDetail [data-axis]').count()==0
+                  for item in sample:
+                      detail.locator('#productDetail [data-variant="'+item['sid']+'"]').click()
+                      detail.wait_for_function('''sid=>document.querySelector('#productDetail [data-variant="'+sid+'"]')?.getAttribute('aria-pressed')==='true'&&document.querySelector('#productDetail [data-add]')?.dataset.source===sid''',arg=item['sid'],timeout=30000)
+                      assert detail.locator('#productDetail .detail-price').inner_text()==detail.evaluate('n=>money(n)',item['price'])
+                      detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=item['image'],timeout=30000)
+                  sid=sample[-1]['sid']
+                  detail.locator('#productDetail [data-add]').click()
+                  assert detail.evaluate('sid=>state.cart[sid]===1',sid)
+                  assert not errors,errors
+                  print(engine,width,'PASS all catalog cards, all detail choices, Chilly circles and split colors, exact selection/price/photo/cart',result,flush=True)
+                  context.close()
+                  browser.close()
+          if server:server.shutdown()
+          FILE_EOF
+          cat > 'VARIANT_PRESENTATION_RULES.md' <<'FILE_EOF'
+          # Постоянное правило выбора исполнения (TETOpt и FORMA)
+          
+          Утверждено 07.12.2026. Заменяет прежние правила с независимыми группами «Обивка» и «Каркас».
+          
+          - Один реально существующий артикул / sourceId = один переключатель исполнения.
+          - Один известный цвет — одноцветный круг. Два разных цвета верха и основания — один круг, разделённый диагональю: верх/обивка и низ/основание. Использовать уже подтверждённые цвета исходного исполнения; не придумывать сочетания.
+          - Независимые группы обивки и каркаса, квадратные цветовые кнопки и синтез отсутствующих вариантов запрещены в каталоге, избранном, недавно просмотренных и подробной карточке.
+          - Нецветные текстовые варианты остаются текстовыми. Не объединять разные артикулы даже при одинаковых цветах. Сохранять существующее поведение +N, доступность каждого исполнения, фото, цену и идентификатор при выборе.
+          - Не менять цены, товарные данные, фотографии или ассортимент при изменениях представления.
+          - Перед публикацией и после обновления каталога обязательно запускать scripts/check-paired-swatches.cjs и scripts/check-paired-swatches-browser.py. Проверять актуальный DATA_BASE, все карточки и варианты. Не публиковать при ошибке; не обходить проверку.
+          FILE_EOF
+          cat > '.github/workflows/paired-sku-swatches.yml' <<'FILE_EOF'
+          name: Required paired SKU swatch regression
+          on:
+            push:
+              branches: [main, 'release/**']
+            pull_request:
+              branches: [main]
+            workflow_dispatch:
+          permissions:
+            contents: read
+          jobs:
+            paired-sku-swatches:
+              runs-on: ubuntu-latest
+              timeout-minutes: 20
+              steps:
+                - uses: actions/checkout@v4
+                - run: node scripts/check-paired-swatches.cjs
+                - run: python -m pip install playwright && python -m playwright install --with-deps chromium webkit
+                - run: python scripts/check-paired-swatches-browser.py
+          FILE_EOF
+          node --check variants.js
+          node --check sw.js
+          node scripts/check-paired-swatches.cjs
+          git diff --check
+          git diff --quiet -- data assets catalog.json
+      - name: Install Chromium and WebKit
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium webkit
+      - name: Test every catalog card and real Chilly selections
+        run: python scripts/check-paired-swatches-browser.py
+      - name: Stage verified fix with permanent tests
+        run: |
+          git config user.name "release-verification"
+          git config user.email "release-verification@users.noreply.github.com"
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = b3c5bea5e46e92c0f0ce5ce8af3f1c55ee828267
+          git add -- variants.js axes.css storefront.css index.html sw.js scripts/check-paired-swatches.cjs scripts/check-paired-swatches-browser.py VARIANT_PRESENTATION_RULES.md .github/workflows/paired-sku-swatches.yml
+          if test -f scripts/check-card-layout.cjs; then git add scripts/check-card-layout.cjs; fi
+          if test -f DESIGNER_TWO_ROW_SWATCHES_TZ.md; then git add DESIGNER_TWO_ROW_SWATCHES_TZ.md; fi
+          git diff --cached --name-only
+          git commit -m "Enforce one circular selector per real execution; prevent independent axes regression"
+          git push origin HEAD:refs/heads/release/staged-paired-swatches-20261207
+          git rev-parse HEAD
