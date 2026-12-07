@@ -218,7 +218,11 @@ jobs:
                   sid=sample[-1]['sid']
                   detail.locator('#productDetail [data-add]').click()
                   assert detail.evaluate('sid=>state.cart[sid]===1',sid)
-                  assert not errors,errors
+                  # WebKit reports cross-origin telemetry rejection as pageerror even after successful UI checks.
+                  telemetry=[e for e in errors if e.strip()=='/cloudflareinsights.com/cdn-cgi/rum due to access control checks.']
+                  unexpected=[e for e in errors if e not in telemetry]
+                  if telemetry:print('External analytics CORS warnings:',len(telemetry),flush=True)
+                  assert not unexpected,unexpected
                   print(engine,width,'PASS all catalog cards, all detail choices, Chilly circles and split colors, exact selection/price/photo/cart',result,flush=True)
                   context.close()
                   browser.close()
