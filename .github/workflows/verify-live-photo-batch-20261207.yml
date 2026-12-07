@@ -1,0 +1,111 @@
+name: Check actual 7 December wholesale new products
+on:
+  push:
+    branches: ['release/live-check-photo-batch-20261207']
+    paths: ['.github/workflows/verify-live-photo-batch-20261207.yml']
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Verify exact public prices, dimensions, image bytes, order and cart
+        run: |
+          python - <<'PY'
+          import json,hashlib,time,urllib.request
+          from playwright.sync_api import sync_playwright
+          epoch='20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207'
+          base='https://gkkm8bm7rn-eng.github.io/tetopt/'
+          raw='https://raw.githubusercontent.com/gkkm8bm7rn-eng/tetopt/b3c5bea5e46e92c0f0ce5ce8af3f1c55ee828267/'
+          rows=[
+              (20176,'25799-01','4f7ec866c52aaa6a017f09d7766ba638dc2405ac1274c9a41f30f75c4740452a'),
+              (20176,'25799-02','abf6de20e2cffe6519ce31272eb68e57cfe0255a6c23bf925f54a84594f7de58'),
+              (20177,'25761-01','598c63d8196154641365054ac1bdace91877aece57e0a7a75b326f8bd1ffc15b'),
+              (20177,'25761-02','dbdf83807e209a83c940ae97f13f5a17ac2e6afb49e98d010843a5b14d444fd1'),
+              (20178,'25792-02','419c11baef6eccd0839f38e9beb96ba9dd3733cf59412752124df0818917098c'),
+              (20178,'25792-01','c0a68e01d29c97353743db6d68b4772ae0748e96b356651415e9ee004ec2726b')]
+          hashes={}
+          galleries={}
+          for sid,name,h in rows:
+              p=f'assets/products/{sid}/{name}-{h[:8]}.jpeg'
+              hashes[p]=h
+              galleries.setdefault(sid,[]).append(p)
+          targets={}
+          for a,sid,price,retail,code,spec in [('25799',20176,21390,37200,'15','массив манго, Д46хВ53см'),('25761',20177,13200,22000,'13','массив манго, 32х9х34см'),('25792',20178,147550,256600,'7','массив манго, 193х40х97см')]:
+              targets[a]={'mid':'model-dec-'+a,'sid':sid,'paths':galleries[sid],'price':price,'retail':retail,'code':code,'spec':spec}
+          targets['25796']={'mid':'model-dec-25796','sid':20175,'paths':['assets/products/20175/25796-01-945f071d.jpeg','assets/products/20175/25796-02-0bbec54a.jpeg','assets/products/20175/25796-03-a3c09580.jpeg'],'price':21390,'retail':37200,'code':'13','spec':'массив манго, 94х94см'}
+          paths=['index.html','app.js','sw.js','data/current-public-release.json',f'data/releases/{epoch}/catalog-index.json',f'data/releases/{epoch}/category-assignments.json',f'data/releases/{epoch}/details/032.json',f'data/releases/{epoch}/details/033.json']+list(hashes)
+          def read(url):
+              request=urllib.request.Request(url,headers={'User-Agent':'TETOpt-gallery-check','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(request,timeout=25) as response:
+                  assert response.status==200,(url,response.status)
+                  return response.read()
+          expected={p:read(raw+p) for p in paths}
+          for p,h in hashes.items():assert hashlib.sha256(expected[p]).hexdigest()==h,p
+          marker=json.loads(expected['data/current-public-release.json'])
+          assert marker['epoch']==epoch and marker['counts']['models']==669 and marker['counts']['variants']==1541 and marker['counts']['visibleMedia']==7220
+          deadline=time.monotonic()+540
+          while True:
+              try:
+                  for p,body in expected.items():
+                      actual=read(base+p+'?check='+str(int(time.time())))
+                      assert hashlib.sha256(actual).digest()==hashlib.sha256(body).digest(),p
+                  break
+              except Exception as e:
+                  print('Awaiting Pages deployment:',str(e),flush=True)
+                  if time.monotonic()>=deadline:raise
+                  time.sleep(12)
+          print('Public image bytes match all six original uploads',flush=True)
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (390,1440):
+                  context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
+                  errors=[]
+                  page=context.new_page()
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base,wait_until='domcontentloaded')
+                  page.wait_for_function('typeof state!=="undefined"&&state.products.length===669',timeout=30000)
+                  assert page.evaluate('state.filtered.length')==669
+                  assert page.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1541
+                  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                  for a,t in targets.items():
+                      mid,sid,paths,price,retail,code=(t[k] for k in ('mid','sid','paths','price','retail','code'))
+                      assert page.evaluate('''([mid,sid,path,price,retail,code])=>{const p=state.products.find(p=>p.id===mid),v=p?.variants.find(v=>v.sourceId===sid);return v?.primaryImage===path&&v.wholesalePrice===price&&v.retailPrice===retail&&state.categoryAssignments[String(sid)]?.includes(code)}''',[mid,sid,paths[0],price,retail,code]),a
+                      assert page.evaluate('''([mid,sid,spec])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).specs===spec''',[mid,sid,t['spec']]),a
+                      detail=context.new_page()
+                      detail.on('pageerror',lambda e:errors.append(str(e)))
+                      try:
+                          detail.goto(base+f'#product={mid}&variant={sid}',wait_until='domcontentloaded')
+                          detail.wait_for_function('''([mid,n])=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&document.querySelectorAll('.thumbnail').length===n''',arg=[mid,len(paths)],timeout=30000)
+                          actual=detail.locator('.thumbnail').evaluate_all("els=>els.map(e=>new URL(e.dataset.image,location.href).pathname)")
+                          assert len(actual)==len(paths) and all(x.endswith('/'+p) for x,p in zip(actual,paths)),(a,actual,paths)
+                          for i,path in enumerate(paths):
+                              if i>0:detail.locator('.thumbnail').nth(i).click()
+                              detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=path,timeout=30000)
+                          assert int(''.join(c for c in detail.locator('#productDetail .detail-price').inner_text() if c.isdigit()))==price
+                          val=detail.evaluate('''([mid,sid])=>{state.cart={};addToCart(mid,sid);const r=cartRows();return r.length===1&&r[0].qty===1?r[0].variant.wholesalePrice:null}''',[mid,sid])
+                          assert val==price,(a,'cart',val,price)
+                          detail.evaluate("state.cart={};storage.write('forma:cart',state.cart)")
+                          print(width,a,len(paths),'PASS: exact gallery order, loaded photos, price, category, cart',flush=True)
+                      finally:detail.close()
+                  assert not errors,errors
+                  context.set_offline(True)
+                  for a,t in targets.items():
+                      offline=context.new_page()
+                      offline.on('pageerror',lambda e:errors.append(str(e)))
+                      offline.goto(base+f"#product={t['mid']}&variant={t['sid']}",wait_until='domcontentloaded')
+                      offline.wait_for_function('''n=>document.querySelectorAll('.thumbnail').length===n''',arg=len(t['paths']),timeout=30000)
+                      offline.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=t['paths'][0],timeout=30000)
+                      assert int(''.join(c for c in offline.locator('#productDetail .detail-price').inner_text() if c.isdigit()))==t['price']
+                      offline.close()
+                  assert not errors,errors
+                  context.close()
+                  print(width,'PASS all four offline galleries',flush=True)
+              browser.close()
+          print('LIVE PASS: all approved galleries, dimensions, prices, categories, cart and offline',flush=True)
+          PY
