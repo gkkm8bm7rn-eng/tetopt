@@ -1,0 +1,222 @@
+name: Verify 7 December wholesale new products
+on:
+  push:
+    branches: ['release/prepare-photo-batch-20261207']
+    paths: ['.github/workflows/verify-photo-batch-20261207.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: de5e649e3fb114cb32a5191c17a45a2286c04dd9
+          fetch-depth: 0
+      - name: Validate source prices dimensions and six photos
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib,re,shutil,copy
+          from urllib.parse import urlsplit
+          root=pathlib.Path('.')
+          old='20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1'
+          epoch='20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207'
+          old_shell='20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1'
+          shell='20261205-common-0778c05694ad1287-myt-prices-v1-25764-v2-batch-v1-1207'
+          images=[[20176,"assets/products/20176/25799-01-4f7ec866.jpeg","4f7ec866c52aaa6a017f09d7766ba638dc2405ac1274c9a41f30f75c4740452a"],[20176,"assets/products/20176/25799-02-abf6de20.jpeg","abf6de20e2cffe6519ce31272eb68e57cfe0255a6c23bf925f54a84594f7de58"],[20177,"assets/products/20177/25761-01-598c63d8.jpeg","598c63d8196154641365054ac1bdace91877aece57e0a7a75b326f8bd1ffc15b"],[20177,"assets/products/20177/25761-02-dbdf8380.jpeg","dbdf83807e209a83c940ae97f13f5a17ac2e6afb49e98d010843a5b14d444fd1"],[20178,"assets/products/20178/25792-02-419c11ba.jpeg","419c11baef6eccd0839f38e9beb96ba9dd3733cf59412752124df0818917098c"],[20178,"assets/products/20178/25792-01-c0a68e01.jpeg","c0a68e01d29c97353743db6d68b4772ae0748e96b356651415e9ee004ec2726b"]]
+          rows=[["25799",20176,"Кофейный столик Secret de Maison Патки/Putki (мод. M-24188)","массив манго, Д46хВ53см","Столы","15",21390,37200],["25761",20177,"Декор Secret de Maison Шевал/Cheval (мод. M-11463-C)","массив манго, 32х9х34см","Декор","13",13200,22000],["25792",20178,"Комод Secret de Maison Рейл/Rail (мод. M-24220)","массив манго, 193х40х97см","Комоды и тумбы","7",147550,256600]]
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          def load(p):return json.loads(p.read_bytes())
+          def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+          gallery={}
+          for sid,p,h in images:
+              assert sha(root/p)==h and (root/p).read_bytes()[:2]==b'\xff\xd8',p
+              gallery.setdefault(sid,[]).append(p)
+          assert len(images)==6 and all(len(v)==2 for v in gallery.values())
+          old_dir=root/'data/releases'/old
+          new_dir=root/'data/releases'/epoch
+          shard='details/032.json'
+          new_shard='details/033.json'
+          assert not new_dir.exists() and not (old_dir/new_shard).exists()
+          sw=(root/'sw.js').read_text(encoding='utf-8')
+          match=re.search(r'const RESOURCES=(\[.*?\]);',sw,re.S)
+          assert match
+          resources=json.loads(match.group(1))
+          for r in resources:assert sha(root/urlsplit(r['url']).path)==r['sha256'],r['url']
+          snapshot={p.relative_to(old_dir):sha(p) for p in old_dir.rglob('*') if p.is_file()}
+          shutil.copytree(old_dir,new_dir)
+          index=load(old_dir/'catalog-index.json')
+          detail=load(old_dir/shard)
+          cats=load(old_dir/'category-assignments.json')
+          orig_i,orig_d,orig_c=copy.deepcopy(index),copy.deepcopy(detail),copy.deepcopy(cats)
+          assert index['stats']['models']==len(index['products'])==666
+          assert index['stats']['variants']==sum(len(m['variants']) for m in index['products'])==1538
+          existing_ids={int(v['sourceId']) for m in index['products'] for v in m['variants']}
+          existing_articles={str(v.get('article')) for m in index['products'] for v in m['variants']}
+          for a,sid,name,spec,category,code,wp,rp in rows:
+              assert a not in existing_articles and sid not in existing_ids and str(sid) not in cats['assignments']
+              assert all(m['id']!='model-dec-'+a for m in index['products'])
+              assert set(str(p.relative_to(root)) for p in (root/f'assets/products/{sid}').iterdir() if p.is_file())==set(gallery[sid])
+          for prev in (root/'data/releases').glob('*/catalog-index.json'):
+              if prev.parent==new_dir:continue
+              for m in load(prev)['products']:
+                  for v in m['variants']:
+                      assert int(v['sourceId']) not in (20176,20177,20178)
+          mid='model-dec-25796'
+          m=next(m for m in index['products'] if m['id']==mid)
+          assert m['detailShard']==shard and len(m['variants'])==1
+          v=m['variants'][0]
+          d=detail['products'][mid]['variants'][0]
+          assert v['sourceId']==d['sourceId']==20175 and str(v['article'])==str(d['article'])=='25796'
+          for q in (v,d):
+              assert q['specs']==q['label']=='массив манго' and q['wholesalePrice']==21390 and q['retailPrice']==37200
+              q['specs']=q['label']='массив манго, 94х94см'
+          targets={'25796':{'mid':mid,'sid':20175,'paths':d['images'],'price':21390,'retail':37200,'code':'13','spec':v['specs']}}
+          def media_rev(paths):
+              return hashlib.sha256(json.dumps([(p,sha(root/p)) for p in paths]).encode()).hexdigest()[:20]
+          new_rev=hashlib.sha256(json.dumps([media_rev(gallery[r[1]]) for r in rows]).encode()).hexdigest()[:20]
+          new_detail={'schemaVersion':1,'products':{},'mediaRevision':new_rev}
+          for a,sid,name,spec,category,code,wp,rp in rows:
+              modelid='model-dec-'+a
+              short={'sourceId':sid,'article':a,'supplierName':name,'specs':spec,'label':spec,'primaryImage':gallery[sid][0],'isNew':True,'availability':'','mediaRevision':media_rev(gallery[sid]),'wholesalePrice':wp,'retailPrice':rp}
+              model={'id':modelid,'name':name,'category':category,'collection':'','variantCount':1,'detailShard':new_shard,'detailMediaRevision':new_rev,'variants':[short]}
+              full=copy.deepcopy(model)
+              full['variants'][0].update({'name':name,'category':category,'collection':'','images':gallery[sid],'galleryVisuallyReviewed':True})
+              new_detail['products'][modelid]=full
+              index['products'].append(model)
+              cats['assignments'][str(sid)]=[code]
+              targets[a]={'mid':modelid,'sid':sid,'paths':gallery[sid],'price':wp,'retail':rp,'code':code,'spec':spec}
+          index['stats']['models']+=3
+          index['stats']['variants']+=3
+          assert len(index['products'])==index['stats']['models']==669
+          assert sum(len(m['variants']) for m in index['products'])==index['stats']['variants']==1541
+          ri=copy.deepcopy(index)
+          ri['products']=ri['products'][:-3]
+          ri['stats']['models']-=3
+          ri['stats']['variants']-=3
+          next(p for p in ri['products'] if p['id']==mid)['variants'][0].update({'specs':'массив манго','label':'массив манго'})
+          rd=copy.deepcopy(detail)
+          rd['products'][mid]['variants'][0].update({'specs':'массив манго','label':'массив манго'})
+          rc=copy.deepcopy(cats)
+          for r in rows:del rc['assignments'][str(r[1])]
+          assert ri==orig_i and rd==orig_d and rc==orig_c
+          write(new_dir/'catalog-index.json',index)
+          write(new_dir/shard,detail)
+          write(new_dir/new_shard,new_detail)
+          write(new_dir/'category-assignments.json',cats)
+          assert all(sha(old_dir/p)==h for p,h in snapshot.items())
+          assert {p.as_posix() for p,h in snapshot.items() if sha(new_dir/p)!=h}=={'catalog-index.json',shard,'category-assignments.json'}
+          assert {p.relative_to(new_dir).as_posix() for p in new_dir.rglob('*') if p.is_file()}=={p.as_posix() for p in snapshot}|{new_shard}
+          def gallery_paths(directory):
+              return {path for s in (directory/'details').glob('*.json') for m in load(s)['products'].values() for v in m['variants'] for path in (v.get('images') or [v.get('primaryImage')]) if path}
+          before=gallery_paths(old_dir)
+          after=gallery_paths(new_dir)
+          assert after==before|{p for sid,p,h in images}
+          assert len(after)==len(before)+6 and all((root/p).is_file() for p in after)
+          for path,src,dst in [('index.html',old_shell,shell),('app.js',old,epoch)]:
+              p=root/path
+              b=p.read_text(encoding='utf-8')
+              assert src in b
+              p.write_text(b.replace(src,dst),encoding='utf-8')
+          new_resources=copy.deepcopy(resources)
+          for r in new_resources:
+              r['url']=r['url'].replace(old_shell,shell).replace(old+'/',epoch+'/')
+              r['sha256']=sha(root/urlsplit(r['url']).path)
+          new_resources.append({'url':f'data/releases/{epoch}/{new_shard}','sha256':sha(new_dir/new_shard)})
+          assert len({r['url'] for r in new_resources})==len(new_resources)
+          new_sw=sw[:match.start(1)]+json.dumps(new_resources,ensure_ascii=False,indent=2)+sw[match.end(1):]
+          new_sw=new_sw.replace('const SHELL_VERSION="'+old_shell+'"','const SHELL_VERSION="'+shell+'"')
+          assert 'const SHELL_VERSION="'+shell+'"' in new_sw
+          (root/'sw.js').write_text(new_sw,encoding='utf-8')
+          marker=load(root/'data/current-public-release.json')
+          assert marker['epoch']==old and marker['counts']['visibleMedia']==len(before)
+          marker['epoch']=epoch
+          marker['counts']['models']=669
+          marker['counts']['variants']=1541
+          marker['counts']['newExecutions']+=3
+          marker['counts']['visibleMedia']=len(after)
+          marker['photoBatch1207']={'articles':[r[0] for r in rows],'newModels':3,'newPhotos':6,'updatedSpecs':['25796'],'sourcePriceDocument':'Новинки на форму (07.12.2026)'}
+          (root/'data/current-public-release.json').write_text(json.dumps(marker,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          pathlib.Path('/tmp/tetopt-photo-batch-targets.json').write_text(json.dumps(targets,ensure_ascii=False),encoding='utf-8')
+          print('PASS: six exact uploads; three new models; only approved 25796 specs changed; all prior fields and files preserved',flush=True)
+          print('Visible galleries',len(before),'->',len(after),'models 666 -> 669; variants 1538 -> 1541',flush=True)
+          PY
+          node --check app.js
+          node --check sw.js
+          git diff --check
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Verify galleries specs prices cart and offline
+        run: |
+          python - <<'PY'
+          import pathlib,json,threading,functools
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=pathlib.Path('.').resolve()
+          targets=json.loads(pathlib.Path('/tmp/tetopt-photo-batch-targets.json').read_text())
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}/'
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (390,1440):
+                  context=browser.new_context(viewport={'width':width,'height':844},service_workers='allow')
+                  errors=[]
+                  page=context.new_page()
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base,wait_until='domcontentloaded')
+                  page.wait_for_function('typeof state!=="undefined"&&state.products.length===669',timeout=30000)
+                  assert page.evaluate('state.filtered.length')==669
+                  assert page.evaluate('state.products.reduce((n,p)=>n+p.variants.length,0)')==1541
+                  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+                  for a,t in targets.items():
+                      mid,sid,paths,price,retail,code=(t[k] for k in ('mid','sid','paths','price','retail','code'))
+                      assert page.evaluate('''([mid,sid,path,price,retail,code])=>{const p=state.products.find(p=>p.id===mid),v=p?.variants.find(v=>v.sourceId===sid);return v?.primaryImage===path&&v.wholesalePrice===price&&v.retailPrice===retail&&state.categoryAssignments[String(sid)]?.includes(code)}''',[mid,sid,paths[0],price,retail,code]),a
+            assert page.evaluate('''([mid,sid,spec])=>state.products.find(p=>p.id===mid).variants.find(v=>v.sourceId===sid).specs===spec''',[mid,sid,t['spec']]),a
+            detail=context.new_page()
+                      detail.on('pageerror',lambda e:errors.append(str(e)))
+                      try:
+                          detail.goto(base+f'#product={mid}&variant={sid}',wait_until='domcontentloaded')
+                          detail.wait_for_function('''([mid,n])=>document.querySelector('#productDialog')?.open&&document.querySelector('#productDetail [data-detail-id]')?.dataset.detailId===mid&&document.querySelectorAll('.thumbnail').length===n''',arg=[mid,len(paths)],timeout=30000)
+                          actual=detail.locator('.thumbnail').evaluate_all("els=>els.map(e=>new URL(e.dataset.image,location.href).pathname)")
+                          assert len(actual)==len(paths) and all(x.endswith('/'+p) for x,p in zip(actual,paths)),(a,actual,paths)
+                          for i,path in enumerate(paths):
+                              if i>0:detail.locator('.thumbnail').nth(i).click()
+                              detail.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=path,timeout=30000)
+                          assert int(''.join(c for c in detail.locator('#productDetail .detail-price').inner_text() if c.isdigit()))==price
+                          val=detail.evaluate('''([mid,sid])=>{state.cart={};addToCart(mid,sid);const r=cartRows();return r.length===1&&r[0].qty===1?r[0].variant.wholesalePrice:null}''',[mid,sid])
+                          assert val==price,(a,'cart',val,price)
+                          detail.evaluate("state.cart={};storage.write('forma:cart',state.cart)")
+                          print(width,a,len(paths),'PASS: exact gallery order, loaded photos, price, category, cart',flush=True)
+                      finally:detail.close()
+                  assert not errors,errors
+                  context.set_offline(True)
+                  for a,t in targets.items():
+                      offline=context.new_page()
+                      offline.on('pageerror',lambda e:errors.append(str(e)))
+                      offline.goto(base+f"#product={t['mid']}&variant={t['sid']}",wait_until='domcontentloaded')
+                      offline.wait_for_function('''n=>document.querySelectorAll('.thumbnail').length===n''',arg=len(t['paths']),timeout=30000)
+                      offline.wait_for_function('''p=>{const im=document.querySelector('#galleryMain');return im&&im.complete&&im.naturalWidth>0&&new URL(im.src).pathname.endsWith('/'+p)}''',arg=t['paths'][0],timeout=30000)
+                      assert int(''.join(c for c in offline.locator('#productDetail .detail-price').inner_text() if c.isdigit()))==t['price']
+                      offline.close()
+                  assert not errors,errors
+                  context.close()
+                  print(width,'PASS all four offline galleries',flush=True)
+              browser.close()
+          server.shutdown()
+          PY
+      - name: Stage verified candidate without changing production
+        run: |
+          git config user.name "release-verification"
+          git config user.email "release-verification@users.noreply.github.com"
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = 7fcd7a41f417ad9e7d30807c8eede31362a6f8af
+          git add -- index.html app.js sw.js data/current-public-release.json data/releases/20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207
+          git commit -m "Add three approved products and complete Fram dimensions"
+          git push origin HEAD:refs/heads/release/staged-photo-batch-20261207
+          git rev-parse HEAD
