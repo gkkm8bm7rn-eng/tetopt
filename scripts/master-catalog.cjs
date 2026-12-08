@@ -27,7 +27,10 @@ function bootstrap(t,f,out){
   check(equal(common(pair[0]),common(pair[1])),'Unreviewed common metadata difference');
   const m={schemaVersion:1,base:{},catalog:common(pair[0]),pricing:{},revisions:{},media:{},history:[],touchedShards:[]};
   const policies=pair.map(s=>{const match=s.html.match(/<script[^>]+id="catalogPolicy"[^>]*>([\s\S]*?)<\/script>/);check(match||!s.app.includes('const catalogPolicy='),'Missing active catalog policy');return match?JSON.parse(match[1]):{}});
-  check(equal(policies[0],policies[1]),'Different embedded catalog policies');m.policy=policies[0];
+  // Keep the existing per-site policies in their runtime. Intake rejects the union
+  // of retired identities so a new record cannot silently disappear on either site.
+  m.policies=Object.fromEntries(sites.map((site,i)=>[site,policies[i]]));
+  m.policy={removedSourceIds:[...new Set(policies.flatMap(p=>p.removedSourceIds||[]))],excludedArticles:[...new Set(policies.flatMap(p=>p.excludedArticles||[]))],removedModels:[...new Set(policies.flatMap(p=>p.removedModels||[]))]};
   for(const s of pair){m.base[s.site]={commit:commit(s.root),epoch:s.marker.epoch,fingerprint:fingerprint(s)};m.pricing[s.site]={};m.revisions[s.site]={};
     for(const [sid,{v}] of s.shape.variants)m.pricing[s.site][sid]=Object.fromEntries(priceKeys.filter(k=>Object.hasOwn(v,k)).map(k=>[k,v[k]]));
     for(const [p,d] of s.details)m.revisions[s.site][p]=d.mediaRevision;
