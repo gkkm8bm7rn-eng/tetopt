@@ -30,7 +30,8 @@ async function run(){for(const [engine,width] of [[chromium,1440],[chromium,390]
  await page.evaluate(()=>resetFilters());await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:45000});
  const active=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return {scope:r.scope,caches:await caches.keys()}});assert(active.caches.some(n=>n.endsWith(shell)),'Current snapshot cache missing');
  if(process.env.SCREENSHOT_DIR){fs.mkdirSync(process.env.SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.SCREENSHOT_DIR,engine.name()+'-'+width+'.png'),fullPage:false})}
- await context.setOffline(true);await page.reload();await page.waitForFunction(()=>typeof state!=='undefined'&&state.products.length>0);await page.goto(base+'#product=model-128&variant='+last.sid);await page.waitForFunction(()=>document.querySelector('#productDialog')?.open);assert.equal(await page.locator('#productDetail .detail-price').innerText(),await page.evaluate(n=>money(n),last.price));await context.setOffline(false);
+ console.log(engine.name(),width,'PASS live interactions; checking offline navigation');
+ await context.setOffline(true);await page.reload();await page.waitForFunction(()=>typeof state!=='undefined'&&state.products.length>0);await page.goto(base+'#product=model-128&variant='+last.sid);await page.reload();await page.waitForFunction(()=>document.querySelector('#productDialog')?.open);assert.equal(await page.locator('#productDetail .detail-price').innerText(),await page.evaluate(n=>money(n),last.price));await context.setOffline(false);
  const unexpected=errors.filter(e=>!e.includes('cloudflareinsights.com'));assert.deepEqual(unexpected,[]);assert.deepEqual(failed,[]);console.log(engine.name(),width,'PASS',JSON.stringify(summary),'selection, prices, galleries, cart, search, categories, deep links, current worker, offline reload');
  }finally{await context.close();await browser.close()}
 }}
