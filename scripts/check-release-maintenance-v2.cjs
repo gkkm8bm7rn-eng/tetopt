@@ -66,7 +66,7 @@ function testHarness(api,fs,path,hash,root){
     }
     assert(eq(originals,[read(t,trees.tetopt.base+"catalog-index.json"),read(f,trees.forma.base+"catalog-index.json"),read(t,"sw.js"),read(f,"sw.js")]),"source mutated")
   });
-  pass("Reject tampered JSON, missing media and unequal photo bytes",()=>{
+  pass("Reject tampered JSON and unequal photo bytes",()=>{
     const p=trees.tetopt.base+"catalog-index.json",original=read(t,p);write(t,p,original+" ");reject(()=>api.readSnapshot(t,"tetopt"),"Manifest checksum mismatch");write(t,p,original);
     const pic="assets/products/1001/01.webp",orig=read(f,pic);write(f,pic,"different bytes");let [aa,bb]=snapshots();reject(()=>api.compare(aa,bb),"Different media bytes");write(f,pic,orig);
     assert(api.compare(...snapshots()).photos===2,"fixture restoration failed")
