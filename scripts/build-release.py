@@ -3,6 +3,13 @@
 Run: python scripts/build-release.py RELEASE_ID
 Commit the generated index.html, storefront.css and sw.js with the sources.
 """
+# Maintenance v2: never run a pre-versioned writer against a release checkout.
+from pathlib import Path as _ReleaseGuardPath
+_release_guard_root = _ReleaseGuardPath(__file__).resolve().parents[1]
+_release_guard_app = _release_guard_root / 'app.js'
+if (_release_guard_root / 'data/current-public-release.json').exists() or (_release_guard_app.exists() and 'data/releases/' in _release_guard_app.read_text(encoding='utf-8')):
+    raise SystemExit('RELEASE BLOCKED: legacy catalog entry point. Use scripts/release-maintenance-v2.cjs; preserve the active snapshot.')
+
 import hashlib
 import json
 import re
