@@ -1,0 +1,81 @@
+name: Maintenance candidate verification
+on:
+  push:
+    branches: ['architecture/**']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Import and snapshot regression tests
+        run: |
+          node scripts/check-release-maintenance-v2.cjs
+          node scripts/check-master-catalog.cjs
+          node scripts/check-paired-swatches.cjs
+          SITE=tetopt
+          if [ "${{ github.event.repository.name }}" = forma-designer-private ]; then SITE=forma; fi
+          node scripts/release-maintenance-v2.cjs audit . "$SITE" --media-bytes
+      - name: Install browser verification dependencies
+        run: |
+          npm install --no-save --no-package-lock playwright-core@1.57.0 sharp@0.35.5
+          npx playwright-core install --with-deps chromium webkit
+          python3 -m pip install playwright==1.57.0
+      - name: Browser, current cache, offline and SKU selection checks
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/catalog-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" || true' EXIT
+          SITE=tetopt
+          if [ "${{ github.event.repository.name }}" = forma-designer-private ]; then SITE=forma; fi
+          node scripts/check-master-media.cjs --snapshot . "$SITE"
+          node scripts/check-master-browser.cjs
+          python3 scripts/check-paired-swatches-browser.py
+  paired-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: gkkm8bm7rn-eng/tetopt
+          ref: 1133e80af10caffa0d9394ab3e4cb91f8311c6ad
+          path: pair/tetopt
+      - uses: actions/checkout@v4
+        with:
+          repository: gkkm8bm7rn-eng/forma-designer-private
+          ref: 6245cc6027881baeec325780a82ff4b3b1d9a69b
+          path: pair/forma
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build both complete candidates from one private master
+        run: |
+          node scripts/master-catalog.cjs bootstrap pair/tetopt pair/forma "$RUNNER_TEMP/master"
+          node scripts/master-catalog.cjs build "$RUNNER_TEMP/master" pair/tetopt pair/forma "control-${{ github.run_id }}" "$RUNNER_TEMP/candidate"
+          mkdir -p "$RUNNER_TEMP/preview"
+          for SITE in tetopt forma; do
+            cp -a "pair/$SITE" "$RUNNER_TEMP/preview/$SITE"
+            cp -a "$RUNNER_TEMP/candidate/$SITE/." "$RUNNER_TEMP/preview/$SITE/"
+          done
+          node scripts/release-maintenance-v2.cjs compare "$RUNNER_TEMP/preview/tetopt" "$RUNNER_TEMP/preview/forma" --media-bytes
+      - name: Prepare browsers and image verification
+        run: |
+          npm install --no-save --no-package-lock playwright-core@1.57.0 sharp@0.35.5
+          npx playwright-core install --with-deps chromium webkit
+      - name: Verify all master images and both built storefronts
+        run: |
+          node scripts/check-master-media.cjs "$RUNNER_TEMP/master"
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview" >/tmp/paired-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" || true' EXIT
+          for SITE in tetopt forma; do
+            STOREFRONT_TEST_URL="http://127.0.0.1:8766/$SITE/" node scripts/check-master-browser.cjs
+          done
