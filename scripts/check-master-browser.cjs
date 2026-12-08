@@ -1,8 +1,18 @@
 'use strict';
 // Test a served, materialized candidate, including the actual service worker.
-const {chromium,webkit}=require('playwright-core'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
-const base=(process.env.STOREFRONT_TEST_URL||'http://127.0.0.1:8765/').replace(/\/?$/,'/');
-async function run(){for(const [engine,width] of [[chromium,1440],[chromium,390],[webkit,320],[webkit,390]]){
+const {chromium,webkit}=require('playwright-core'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const upstream=process.env.STOREFRONT_TEST_URL?.replace(/\/?$/,'/'),root=path.resolve(process.env.STOREFRONT_TEST_ROOT||process.cwd());let base;
+// Stop the real test origin instead of setOffline(): WebKit automation rejects
+// even literal SW responses under that flag (microsoft/playwright#42775).
+const server=http.createServer(async(req,res)=>{try{
+ if(upstream){const reply=await fetch(new URL(req.url.slice(1),upstream)),b=Buffer.from(await reply.arrayBuffer()),headers=Object.fromEntries(reply.headers);delete headers['content-encoding'];delete headers['transfer-encoding'];headers['content-length']=b.length;res.writeHead(reply.status,headers);res.end(b);return}
+ const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname),file=path.resolve(root,'.'+pathname+(pathname.endsWith('/')?'index.html':''));
+ if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return}
+ const type={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.woff2':'font/woff2'}[path.extname(file)]||'application/octet-stream';res.writeHead(200,{'Content-Type':type,'Cache-Control':'no-store'});fs.createReadStream(file).pipe(res);
+ }catch(e){res.writeHead(502);res.end(String(e))}});
+const start=port=>new Promise((resolve,reject)=>{server.once('error',reject);server.listen(port,'127.0.0.1',()=>{server.removeListener('error',reject);resolve()})});
+const stop=()=>new Promise(resolve=>{server.closeAllConnections();server.close(resolve)});
+async function run(){await start(0);const port=server.address().port;base='http://127.0.0.1:'+port+'/';try{for(const [engine,width] of [[chromium,1440],[chromium,390],[webkit,320],[webkit,390]]){
  const browser=await engine.launch({headless:true}),context=await browser.newContext({viewport:{width,height:844},isMobile:width<641,hasTouch:width<641,serviceWorkers:'allow'});
  try{
  const errors=[],failed=[];context.on('page',p=>{p.on('pageerror',e=>errors.push(String(e)));p.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)failed.push(r.status()+' '+r.url())})});
@@ -31,8 +41,8 @@ async function run(){for(const [engine,width] of [[chromium,1440],[chromium,390]
  const active=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return {scope:r.scope,caches:await caches.keys()}});assert(active.caches.some(n=>n.endsWith(shell)),'Current snapshot cache missing');
  if(process.env.SCREENSHOT_DIR){fs.mkdirSync(process.env.SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.SCREENSHOT_DIR,engine.name()+'-'+width+'.png'),fullPage:false})}
  console.log(engine.name(),width,'PASS live interactions; checking offline navigation');
- await context.setOffline(true);await page.reload();await page.waitForFunction(()=>typeof state!=='undefined'&&state.products.length>0);await page.goto(base+'#product=model-128&variant='+last.sid);await page.reload();await page.waitForFunction(()=>document.querySelector('#productDialog')?.open);assert.equal(await page.locator('#productDetail .detail-price').innerText(),await page.evaluate(n=>money(n),last.price));await context.setOffline(false);
+ await stop();await assert.rejects(fetch(base,{signal:AbortSignal.timeout(2000)}));await page.reload();await page.waitForFunction(()=>typeof state!=='undefined'&&state.products.length>0);await page.goto(base+'#product=model-128&variant='+last.sid);await page.reload();await page.waitForFunction(()=>document.querySelector('#productDialog')?.open);assert.equal(await page.locator('#productDetail .detail-price').innerText(),await page.evaluate(n=>money(n),last.price));await start(port);
  const unexpected=errors.filter(e=>!e.includes('cloudflareinsights.com'));assert.deepEqual(unexpected,[]);assert.deepEqual(failed,[]);console.log(engine.name(),width,'PASS',JSON.stringify(summary),'selection, prices, galleries, cart, search, categories, deep links, current worker, offline reload');
  }finally{await context.close();await browser.close()}
-}}
+}}finally{if(server.listening)await stop()}}
 run().catch(e=>{console.error(e);process.exitCode=1});
