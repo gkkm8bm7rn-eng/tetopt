@@ -98,8 +98,15 @@ def validate():
     subprocess.run([sys.executable, str(ROOT/'scripts/audit-catalog-media.py'), '--gate'], check=True)
 
 
+
+def require_historical_checkout():
+    app = ROOT / 'app.js'
+    if (ROOT / 'data/current-public-release.json').exists() or (app.exists() and 'data/releases/' in app.read_text(encoding='utf-8')):
+        raise RuntimeError('RELEASE BLOCKED: legacy catalog writer cannot modify a versioned release checkout')
+
 def install(documents):
     """Call inside writer_lock. Invalid candidates leave the prior files intact."""
+    require_historical_checkout()
     before = {p: p.read_bytes() if p.exists() else None for p in documents}
     try:
         for path, data in documents.items():
@@ -119,6 +126,7 @@ from contextlib import contextmanager
 
 @contextmanager
 def writer_lock():
+    require_historical_checkout()
     import fcntl
     import tempfile
     key = hashlib.sha256(str(ROOT).encode()).hexdigest()

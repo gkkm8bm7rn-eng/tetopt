@@ -1,3 +1,8 @@
+// Maintenance v2: legacy scripts must not use obsolete catalog paths.
+import {existsSync as _releaseGuardExists,readFileSync as _releaseGuardRead} from 'node:fs';
+const _releaseGuardMarker=new URL('../data/current-public-release.json',import.meta.url),_releaseGuardApp=new URL('../app.js',import.meta.url);
+if(_releaseGuardExists(_releaseGuardMarker)||(_releaseGuardExists(_releaseGuardApp)&&_releaseGuardRead(_releaseGuardApp,'utf8').includes('data/releases/')))throw Error('RELEASE BLOCKED: use scripts/release-maintenance-v2.cjs and the active snapshot');
+
 import { readFile, readdir } from 'node:fs/promises';
 
 const dataRoot = new URL('../data/', import.meta.url);
