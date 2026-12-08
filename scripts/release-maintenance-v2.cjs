@@ -62,10 +62,23 @@ function changeExisting(snapshot,site,update){
   fail(hit&&update.article&&String(hit.v.article)===String(update.article),'Unknown/mismatched identity '+sid);
   const {p,v}=hit,d=snapshot.details.get(p.detailShard).products[p.id].variants.find(x=>String(x.sourceId)===sid);
   const fields=update.common||{},pricing=update.prices?.[site],expected=update.expected?.[site]||{};
-  fail(Object.keys(fields).every(k=>['specs','isNew','availability'].includes(k)),'Unsupported common field; media and new products require reviewed intake');
-  for(const k of Object.keys(fields)){fail(Object.hasOwn(expected,k)&&eq(v[k],expected[k])&&eq(d[k],expected[k]),'Stale expected field '+sid+' '+k);fail(k==='isNew'?typeof fields[k]==='boolean':typeof fields[k]==='string','Invalid field type '+k)}
+  fail(Object.keys(fields).every(k=>['specs','label','isNew','availability'].includes(k)),'Unsupported common field; media and new products require reviewed intake');
+  fail(!Object.hasOwn(fields,'specs')||Object.hasOwn(fields,'label'),'Explicit index/detail labels are required with new specs');
+  for(const k of Object.keys(fields)){
+    if(k==='label'){
+      const l=fields.label,prior=expected.label;
+      fail(l&&prior&&eq(Object.keys(l).sort(),['detail','index'])&&eq(Object.keys(prior).sort(),['detail','index']),'Specify both labels and their expected values');
+      fail(eq(v.label??null,prior.index)&&eq(d.label??null,prior.detail),'Stale expected label '+sid);
+      fail([l.index,l.detail].every(x=>x===null||typeof x==='string'),'Invalid label value');
+      continue;
+    }
+    fail(Object.hasOwn(expected,k)&&eq(v[k]??null,expected[k])&&eq(d[k]??null,expected[k]),'Stale expected field '+sid+' '+k);
+    fail(k==='isNew'?typeof fields[k]==='boolean':typeof fields[k]==='string','Invalid field type '+k);
+  }
   if(pricing){approvedPrice(site,pricing,expected);for(const k of Object.keys(pricing))fail(eq(v[k],expected[k])&&eq(d[k],expected[k]),'Stale expected price '+sid+' '+k)}
-  for(const q of [v,d]){Object.assign(q,fields);if(pricing)Object.assign(q,pricing)}
+  const other=Object.fromEntries(Object.entries(fields).filter(([k])=>k!=='label'));
+  for(const q of [v,d]){Object.assign(q,other);if(pricing)Object.assign(q,pricing)}
+  if(Object.hasOwn(fields,'label')){for(const [q,l] of [[v,fields.label.index],[d,fields.label.detail]]){if(l===null)delete q.label;else q.label=l}}
 }
 function readSnapshot(root,site,verifyBytes=false){
   root=fs.realpathSync(root);
@@ -75,7 +88,7 @@ function readSnapshot(root,site,verifyBytes=false){
   const manifest=workerParts(worker);fail(app.includes('./'+base)&&html.includes(manifest.shell),'Marker/runtime mismatch');
   const urls=new Set();
   for(const r of manifest.resources){const p=r.url.split('?')[0];fail(!urls.has(p),'Duplicate resource '+p);urls.add(p);fail(hash(get(root,p))===r.sha256,'Manifest checksum mismatch '+p);if(p.startsWith('data/'))fail(p.startsWith(base),'Mixed catalog versions')}
-  const details=new Map(),gallery=new Map(),media=new Set(),seen=new Set(),labelDifferences=0;
+  const details=new Map(),gallery=new Map(),media=new Set(),seen=new Set();
   let labels=0;
   const cats=json(get(root,base+'category-assignments.json')),routing=json(get(root,base+'catalog-routing.json'));
   for(const p of [base+'catalog-index.json',base+'category-assignments.json',base+'catalog-routing.json',...Array.from(shape.shards,p=>base+p)])fail(urls.has(p),'Resource missing '+p);
@@ -119,10 +132,11 @@ function candidate(s,out,id,commonId){
   const ep=epoch(commonId+'-'+s.site),shell=epoch(id+'-'+s.site);
   fail(!fs.existsSync(path.join(s.root,'data/releases',ep)),'Release ID already used');
   const old=s.base,newBase='data/releases/'+ep+'/',documents=new Map();
-  documents.set(newBase+'catalog-index.json',bytes(s.index));
+  const unchangedOrNew=(name,doc)=>{const original=get(s.root,old+name);return eq(json(original),doc)?original:bytes(doc)};
+  documents.set(newBase+'catalog-index.json',unchangedOrNew('catalog-index.json',s.index));
   documents.set(newBase+'category-assignments.json',get(s.root,old+'category-assignments.json'));
   documents.set(newBase+'catalog-routing.json',get(s.root,old+'catalog-routing.json'));
-  for(const [shard,doc] of s.details)documents.set(newBase+shard,bytes(doc));
+  for(const [shard,doc] of s.details)documents.set(newBase+shard,unchangedOrNew(shard,doc));
   const plan=shellPlan(s,ep,shell,hash,p=>documents.has(p)?documents.get(p):get(s.root,p));
   for(const [p,b] of documents)put(out,p,b);
   put(out,'app.js',plan.app);put(out,'index.html',plan.html);put(out,'sw.js',plan.worker);
