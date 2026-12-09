@@ -10,7 +10,10 @@
     "11144",
     "11145",
     "11147",
-    "12581"
+    "12581",
+    "25051",
+    "25053",
+    "25055"
   ],
   "removedSourceIds": [
     1640,
@@ -23,14 +26,20 @@
     20145,
     20146,
     20147,
-    20148
+    20148,
+    20067,
+    20069,
+    20071
   ],
   "removedModels": [
     "model-459",
     "model-dec-11142",
     "model-dec-11144",
     "model-dec-11147",
-    "model-dec-12581"
+    "model-dec-12581",
+    "model-dec-25052",
+    "model-dec-25054",
+    "model-dec-25050"
   ],
   "aliases": {
     "574": 1813,
@@ -81,6 +90,9 @@
   },
   "archivedVariants": {
     "1930": "data/archive/2026-12-02-mamasan-11971.json",
+    "20067": "data/archive/2026-12-09-chair-chair-sets-remaining.json",
+    "20069": "data/archive/2026-12-09-chair-chair-sets-remaining.json",
+    "20071": "data/archive/2026-12-09-chair-chair-sets-remaining.json",
     "20143": "data/archive/2026-12-09-shoehorns.json",
     "20144": "data/archive/2026-12-09-shoehorns.json",
     "20145": "data/archive/2026-12-09-shoehorns.json",
