@@ -46,12 +46,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gkkm8bm7rn-eng/tetopt
-          ref: 1133e80af10caffa0d9394ab3e4cb91f8311c6ad
+          ref: 2fbc526df08b648497e9e068b0847e1ab4cf0c50
           path: pair/tetopt
       - uses: actions/checkout@v4
         with:
           repository: gkkm8bm7rn-eng/forma-designer-private
-          ref: 6245cc6027881baeec325780a82ff4b3b1d9a69b
+          ref: e60efc841f91cfe91b15cc7ae9dd965e8b64986a
           path: pair/forma
       - uses: actions/setup-node@v4
         with:
