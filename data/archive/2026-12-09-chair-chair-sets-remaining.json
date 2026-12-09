@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "archivedOn": "2026-12-09",
+  "reason": "User requested removal of every chair plus chair set; earlier beige variants retained in prior release",
+  "sourceCommit": "af698051b5f6b8f27c783dcb01e2a00cc98bb379",
+  "sourceEpoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054-archive-shoehorns-1209",
+  "articles": [
+    "25051",
+    "25053",
+    "25055"
+  ],
+  "sourceIds": [
+    20067,
+    20069,
+    20071
+  ],
+  "modelIds": [
+    "model-dec-25052",
+    "model-dec-25054",
+    "model-dec-25050"
+  ],
+  "products": [
+    {
+      "id": "model-dec-25052",
+      "name": "Комплект кресло+стул Бари/Bari",
+      "category": "Комплекты",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "450a1d350c4161410ac6",
+      "variants": [
+        {
+          "sourceId": 20067,
+          "article": "25053",
+          "supplierName": "Комплект кресло+стул Бари/Bari",
+          "specs": "LT, велюр, серый/черный, 29",
+          "primaryImage": "assets/products/20067/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Более 10",
+          "label": "серый/черный, 29",
+          "mediaRevision": "c4a7e4a9c18a0b21b756",
+          "wholesalePrice": 9140,
+          "retailPrice": 11120
+        }
+      ]
+    },
+    {
+      "id": "model-dec-25054",
+      "name": "Комплект кресло+стул Медео/Medeo",
+      "category": "Комплекты",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "450a1d350c4161410ac6",
+      "variants": [
+        {
+          "sourceId": 20069,
+          "article": "25055",
+          "supplierName": "Комплект кресло+стул Медео/Medeo",
+          "specs": "LT, велюр, серый/черный, 29",
+          "primaryImage": "assets/products/20069/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Уточняйте у менеджера",
+          "label": "серый/черный, 29",
+          "mediaRevision": "8319587fb5271981e824",
+          "wholesalePrice": 140,
+          "retailPrice": 170
+        }
+      ]
+    },
+    {
+      "id": "model-dec-25050",
+      "name": "Комплект кресло+стул Свит/Sweet",
+      "category": "Комплекты",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "450a1d350c4161410ac6",
+      "variants": [
+        {
+          "sourceId": 20071,
+          "article": "25051",
+          "supplierName": "Комплект кресло+стул Свит/Sweet",
+          "specs": "LT, велюр, серый/черный, 29",
+          "primaryImage": "assets/products/20071/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "серый/черный, 29",
+          "mediaRevision": "a3fede301c9c2eaeda30",
+          "wholesalePrice": 9950,
+          "retailPrice": 12110
+        }
+      ]
+    }
+  ],
+  "details": {
+    "model-dec-25052": {
+      "id": "model-dec-25052",
+      "name": "Комплект кресло+стул Бари/Bari",
+      "category": "Комплекты",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "450a1d350c4161410ac6",
+      "variants": [
+        {
+          "sourceId": 20067,
+          "article": "25053",
+          "supplierName": "Комплект кресло+стул Бари/Bari",
+          "specs": "LT, велюр, серый/черный, 29",
+          "primaryImage": "assets/products/20067/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Более 10",
+          "label": "серый/черный, 29",
+          "mediaRevision": "c4a7e4a9c18a0b21b756",
+          "name": "Комплект кресло+стул Бари/Bari",
+          "category": "Комплекты",
+          "collection": "",
+          "images": [
+            "assets/products/20067/december-20261205-00.webp",
+            "assets/products/20067/december-20261205-01.webp",
+            "assets/products/20067/december-20261205-02.webp",
+            "assets/products/20067/december-20261205-03.webp",
+            "assets/products/20067/december-20261205-04.webp",
+            "assets/products/20067/december-20261205-05.webp",
+            "assets/products/20067/december-20261205-06.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 9140,
+          "retailPrice": 11120
+        }
+      ]
+    },
+    "model-dec-25054": {
+      "id": "model-dec-25054",
+      "name": "Комплект кресло+стул Медео/Medeo",
+      "category": "Комплекты",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "450a1d350c4161410ac6",
+      "variants": [
+        {
+          "sourceId": 20069,
+          "article": "25055",
+          "supplierName": "Комплект кресло+стул Медео/Medeo",
+          "specs": "LT, велюр, серый/черный, 29",
+          "primaryImage": "assets/products/20069/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Уточняйте у менеджера",
+          "label": "серый/черный, 29",
+          "mediaRevision": "8319587fb5271981e824",
+          "name": "Комплект кресло+стул Медео/Medeo",
+          "category": "Комплекты",
+          "collection": "",
+          "images": [
+            "assets/products/20069/december-20261205-00.webp",
+            "assets/products/20069/december-20261205-01.webp",
+            "assets/products/20069/december-20261205-02.webp",
+            "assets/products/20069/december-20261205-03.webp",
+            "assets/products/20069/december-20261205-04.webp",
+            "assets/products/20069/december-20261205-05.webp",
+            "assets/products/20069/december-20261205-06.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 140,
+          "retailPrice": 170
+        }
+      ]
+    },
+    "model-dec-25050": {
+      "id": "model-dec-25050",
+      "name": "Комплект кресло+стул Свит/Sweet",
+      "category": "Комплекты",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "450a1d350c4161410ac6",
+      "variants": [
+        {
+          "sourceId": 20071,
+          "article": "25051",
+          "supplierName": "Комплект кресло+стул Свит/Sweet",
+          "specs": "LT, велюр, серый/черный, 29",
+          "primaryImage": "assets/products/20071/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "серый/черный, 29",
+          "mediaRevision": "a3fede301c9c2eaeda30",
+          "name": "Комплект кресло+стул Свит/Sweet",
+          "category": "Комплекты",
+          "collection": "",
+          "images": [
+            "assets/products/20071/december-20261205-00.webp",
+            "assets/products/20071/december-20261205-01.webp",
+            "assets/products/20071/december-20261205-02.webp",
+            "assets/products/20071/december-20261205-03.webp",
+            "assets/products/20071/december-20261205-04.webp",
+            "assets/products/20071/december-20261205-05.webp",
+            "assets/products/20071/december-20261205-06.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 9950,
+          "retailPrice": 12110
+        }
+      ]
+    }
+  },
+  "categoryAssignments": {
+    "20067": [
+      "1",
+      "12"
+    ],
+    "20069": [
+      "1",
+      "12"
+    ],
+    "20071": [
+      "1",
+      "12"
+    ]
+  },
+  "photoPolicy": "Original asset files retained"
+}

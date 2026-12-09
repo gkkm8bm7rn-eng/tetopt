@@ -1,11 +1,11 @@
 {
-  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207",
+  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054-archive-shoehorns-1209-remove-chair-chair-sets",
   "counts": {
-    "models": 669,
-    "variants": 1541,
-    "newExecutions": 102,
+    "models": 662,
+    "variants": 1529,
+    "newExecutions": 90,
     "newMedia": 531,
-    "visibleMedia": 7220
+    "visibleMedia": 7163
   },
   "sourceArchiveRequiredForNextImport": true,
   "commonEpoch": "20261205-97b87afe8996c0bb",
@@ -41,5 +41,79 @@
       "25796"
     ],
     "sourcePriceDocument": "Новинки на форму (07.12.2026)"
+  },
+  "removal20261209": {
+    "articles": [
+      "25050",
+      "25052",
+      "25054"
+    ],
+    "sourceIds": [
+      20066,
+      20068,
+      20070
+    ],
+    "removedVariants": 3,
+    "removedVisibleMedia": 21,
+    "previousEpoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207"
+  },
+  "shoehornArchive20261209": {
+    "articles": [
+      "11142",
+      "11143",
+      "11144",
+      "11145",
+      "11147",
+      "12581"
+    ],
+    "sourceIds": [
+      20143,
+      20144,
+      20145,
+      20146,
+      20147,
+      20148
+    ],
+    "modelIds": [
+      "model-dec-11142",
+      "model-dec-11144",
+      "model-dec-11147",
+      "model-dec-12581"
+    ],
+    "removedVariants": 6,
+    "removedModels": 4,
+    "removedVisibleMedia": 15,
+    "archivePath": "data/archive/2026-12-09-shoehorns.json",
+    "previousEpoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054"
+  },
+  "chairChairSetsRemoval20261209": {
+    "articles": [
+      "25051",
+      "25053",
+      "25055"
+    ],
+    "sourceIds": [
+      20067,
+      20069,
+      20071
+    ],
+    "modelIds": [
+      "model-dec-25052",
+      "model-dec-25054",
+      "model-dec-25050"
+    ],
+    "allRemovedArticles": [
+      "25050",
+      "25051",
+      "25052",
+      "25053",
+      "25054",
+      "25055"
+    ],
+    "removedVariants": 3,
+    "removedModels": 3,
+    "removedVisibleMedia": 21,
+    "archivePath": "data/archive/2026-12-09-chair-chair-sets-remaining.json",
+    "previousEpoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054-archive-shoehorns-1209"
   }
 }

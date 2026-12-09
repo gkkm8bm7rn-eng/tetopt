@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "archivedOn": "2026-12-09",
+  "reason": "User requested archive of all shoehorns",
+  "sourceCommit": "4a81a8f83837b599abeedcb639480ce1ec3e88fa",
+  "sourceEpoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054",
+  "articles": [
+    "11142",
+    "11143",
+    "11144",
+    "11145",
+    "11147",
+    "12581"
+  ],
+  "sourceIds": [
+    20143,
+    20144,
+    20145,
+    20146,
+    20147,
+    20148
+  ],
+  "modelIds": [
+    "model-dec-11142",
+    "model-dec-11144",
+    "model-dec-11147",
+    "model-dec-12581"
+  ],
+  "products": [
+    {
+      "id": "model-dec-11142",
+      "name": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 2,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20143,
+          "article": "11142",
+          "supplierName": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+          "specs": "металл, 5х11х54см, серебряный",
+          "primaryImage": "assets/products/20143/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "серебряный",
+          "mediaRevision": "6d8a932ab8d892c0f00b",
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        },
+        {
+          "sourceId": 20144,
+          "article": "11143",
+          "supplierName": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+          "specs": "металл, 5х11х54см, золотой",
+          "primaryImage": "assets/products/20144/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "золотой",
+          "mediaRevision": "ccebc96a04d6cf60fed4",
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    },
+    {
+      "id": "model-dec-11144",
+      "name": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 2,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20145,
+          "article": "11144",
+          "supplierName": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+          "specs": "металл, 5х9х53см, серебряный",
+          "primaryImage": "assets/products/20145/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "серебряный",
+          "mediaRevision": "826f65afd95fddf786be",
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        },
+        {
+          "sourceId": 20146,
+          "article": "11145",
+          "supplierName": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+          "specs": "металл, 5х9х53см, золотой",
+          "primaryImage": "assets/products/20146/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "золотой",
+          "mediaRevision": "7253c8ebb1b85c721689",
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    },
+    {
+      "id": "model-dec-11147",
+      "name": "Ложка для обуви Secret de Maison Мопс/Mops (мод. 223)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20147,
+          "article": "11147",
+          "supplierName": "Ложка для обуви Secret de Maison Мопс/Mops (мод. 223)",
+          "specs": "металл, 5х5х54см, серебряный",
+          "primaryImage": "assets/products/20147/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "металл, 5х5х54см, серебряный",
+          "mediaRevision": "1362f78b66ad91e71e61",
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    },
+    {
+      "id": "model-dec-12581",
+      "name": "Ложка для обуви Secret de Maison Рейндир/Raindeer (мод. 19068)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20148,
+          "article": "12581",
+          "supplierName": "Ложка для обуви Secret de Maison Рейндир/Raindeer (мод. 19068)",
+          "specs": "металл, 7,5х5х44см, золотой",
+          "primaryImage": "assets/products/20148/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "металл, 7,5х5х44см, золотой",
+          "mediaRevision": "ebf7131187acdbe9150e",
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    }
+  ],
+  "details": {
+    "model-dec-11142": {
+      "id": "model-dec-11142",
+      "name": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 2,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20143,
+          "article": "11142",
+          "supplierName": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+          "specs": "металл, 5х11х54см, серебряный",
+          "primaryImage": "assets/products/20143/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "серебряный",
+          "mediaRevision": "6d8a932ab8d892c0f00b",
+          "name": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+          "category": "Декор и аксессуары",
+          "collection": "",
+          "images": [
+            "assets/products/20143/december-20261205-00.webp",
+            "assets/products/20143/december-20261205-01.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        },
+        {
+          "sourceId": 20144,
+          "article": "11143",
+          "supplierName": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+          "specs": "металл, 5х11х54см, золотой",
+          "primaryImage": "assets/products/20144/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "золотой",
+          "mediaRevision": "ccebc96a04d6cf60fed4",
+          "name": "Ложка для обуви Secret de Maison Дог/Dog (мод. 221)",
+          "category": "Декор и аксессуары",
+          "collection": "",
+          "images": [
+            "assets/products/20144/december-20261205-00.webp",
+            "assets/products/20144/december-20261205-01.webp",
+            "assets/products/20144/december-20261205-02.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    },
+    "model-dec-11144": {
+      "id": "model-dec-11144",
+      "name": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 2,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20145,
+          "article": "11144",
+          "supplierName": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+          "specs": "металл, 5х9х53см, серебряный",
+          "primaryImage": "assets/products/20145/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "серебряный",
+          "mediaRevision": "826f65afd95fddf786be",
+          "name": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+          "category": "Декор и аксессуары",
+          "collection": "",
+          "images": [
+            "assets/products/20145/december-20261205-00.webp",
+            "assets/products/20145/december-20261205-01.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        },
+        {
+          "sourceId": 20146,
+          "article": "11145",
+          "supplierName": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+          "specs": "металл, 5х9х53см, золотой",
+          "primaryImage": "assets/products/20146/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "золотой",
+          "mediaRevision": "7253c8ebb1b85c721689",
+          "name": "Ложка для обуви Secret de Maison Хорс/Horse (мод. 222)",
+          "category": "Декор и аксессуары",
+          "collection": "",
+          "images": [
+            "assets/products/20146/december-20261205-00.webp",
+            "assets/products/20146/december-20261205-01.webp",
+            "assets/products/20146/december-20261205-02.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    },
+    "model-dec-11147": {
+      "id": "model-dec-11147",
+      "name": "Ложка для обуви Secret de Maison Мопс/Mops (мод. 223)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20147,
+          "article": "11147",
+          "supplierName": "Ложка для обуви Secret de Maison Мопс/Mops (мод. 223)",
+          "specs": "металл, 5х5х54см, серебряный",
+          "primaryImage": "assets/products/20147/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "металл, 5х5х54см, серебряный",
+          "mediaRevision": "1362f78b66ad91e71e61",
+          "name": "Ложка для обуви Secret de Maison Мопс/Mops (мод. 223)",
+          "category": "Декор и аксессуары",
+          "collection": "",
+          "images": [
+            "assets/products/20147/december-20261205-00.webp",
+            "assets/products/20147/december-20261205-01.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    },
+    "model-dec-12581": {
+      "id": "model-dec-12581",
+      "name": "Ложка для обуви Secret de Maison Рейндир/Raindeer (мод. 19068)",
+      "category": "Декор и аксессуары",
+      "collection": "",
+      "variantCount": 1,
+      "detailShard": "details/017.json",
+      "detailMediaRevision": "ae60b15811064aa21a34",
+      "variants": [
+        {
+          "sourceId": 20148,
+          "article": "12581",
+          "supplierName": "Ложка для обуви Secret de Maison Рейндир/Raindeer (мод. 19068)",
+          "specs": "металл, 7,5х5х44см, золотой",
+          "primaryImage": "assets/products/20148/december-20261205-00.webp",
+          "isNew": true,
+          "availability": "Ожидается поставка",
+          "label": "металл, 7,5х5х44см, золотой",
+          "mediaRevision": "ebf7131187acdbe9150e",
+          "name": "Ложка для обуви Secret de Maison Рейндир/Raindeer (мод. 19068)",
+          "category": "Декор и аксессуары",
+          "collection": "",
+          "images": [
+            "assets/products/20148/december-20261205-00.webp",
+            "assets/products/20148/december-20261205-01.webp",
+            "assets/products/20148/december-20261205-02.webp"
+          ],
+          "galleryVisuallyReviewed": true,
+          "wholesalePrice": 2300,
+          "retailPrice": 4000
+        }
+      ]
+    }
+  },
+  "categoryAssignments": {
+    "20143": [
+      "13"
+    ],
+    "20144": [
+      "13"
+    ],
+    "20145": [
+      "13"
+    ],
+    "20146": [
+      "13"
+    ],
+    "20147": [
+      "13"
+    ],
+    "20148": [
+      "13"
+    ]
+  },
+  "photoPolicy": "Original asset files retained"
+}
