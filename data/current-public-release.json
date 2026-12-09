@@ -1,11 +1,11 @@
 {
-  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207",
+  "epoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054",
   "counts": {
     "models": 669,
-    "variants": 1541,
-    "newExecutions": 102,
+    "variants": 1538,
+    "newExecutions": 99,
     "newMedia": 531,
-    "visibleMedia": 7220
+    "visibleMedia": 7199
   },
   "sourceArchiveRequiredForNextImport": true,
   "commonEpoch": "20261205-97b87afe8996c0bb",
@@ -41,5 +41,20 @@
       "25796"
     ],
     "sourcePriceDocument": "Новинки на форму (07.12.2026)"
+  },
+  "removal20261209": {
+    "articles": [
+      "25050",
+      "25052",
+      "25054"
+    ],
+    "sourceIds": [
+      20066,
+      20068,
+      20070
+    ],
+    "removedVariants": 3,
+    "removedVisibleMedia": 21,
+    "previousEpoch": "20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207"
   }
 }
