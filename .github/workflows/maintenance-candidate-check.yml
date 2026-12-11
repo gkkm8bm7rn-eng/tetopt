@@ -19,6 +19,8 @@ jobs:
         run: |
           node scripts/check-release-maintenance-v2.cjs
           node scripts/check-master-catalog.cjs
+          python3 -m pip install openpyxl==3.1.5
+          python3 scripts/prepare-excel-price-intake.py --self-test
           node scripts/check-paired-swatches.cjs
           SITE=tetopt
           if [ "${{ github.event.repository.name }}" = forma-designer-private ]; then SITE=forma; fi
@@ -46,12 +48,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gkkm8bm7rn-eng/tetopt
-          ref: 2fbc526df08b648497e9e068b0847e1ab4cf0c50
+          ref: 47ac5ac91b085587cdd3e526c3cb33f8260565c2
           path: pair/tetopt
       - uses: actions/checkout@v4
         with:
           repository: gkkm8bm7rn-eng/forma-designer-private
-          ref: e60efc841f91cfe91b15cc7ae9dd965e8b64986a
+          ref: cc125bd6d33d8e8d6137aff9c0a11f9d0932c6b0
           path: pair/forma
       - uses: actions/setup-node@v4
         with:
