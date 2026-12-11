@@ -1,0 +1,75 @@
+name: Build approved Open Graph preview
+on:
+  push:
+    branches: ['preview/og-forma-20261211']
+    paths: ['.github/workflows/build-og-preview.yml']
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Render from actual product photographs and catalog prices
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw, ImageFont
+          from pathlib import Path
+          import json
+          W,H=1200,630
+          bg,ink,muted,rule,green,price,white='#f5f2ec','#201f1b','#686760','#d8d4ca','#5f7859','#435d41','#ffffff'
+          im=Image.new('RGB',(W,H),bg)
+          d=ImageDraw.Draw(im)
+          def font(name,size): return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/'+name+'.ttf',size)
+          serif=lambda n:font('DejaVuSerif',n)
+          sans=lambda n:font('DejaVuSans',n)
+          bold=lambda n:font('DejaVuSans-Bold',n)
+          d.rounded_rectangle((24,21,1176,608),radius=15,fill=bg,outline=rule,width=2)
+          d.line((51,51,100,51),fill=green,width=5)
+          title='Оптовые цены на весь каталог от одной штуки'
+          ft=serif(42)
+          while d.textbbox((119,24),title,font=ft)[2]>1150: ft=serif(ft.size-1)
+          d.text((119,24),title,font=ft,fill=ink)
+          d.text((51,88),'Кресла, стулья, столы, шкафы и другая мебель',font=sans(19),fill=muted)
+          selected=[(897,'Кресло Релакс','с пуфом','КРЕСЛА'),(173,'Стул Чилли','','ПОЛУБАРНЫЕ СТУЛЬЯ'),(1900,'Кресло Сакура','','ОФИСНЫЕ КРЕСЛА'),(1304,'Столик Андреа','','КОФЕЙНЫЕ СТОЛИКИ'),(1709,'Шкаф Росвуд','','ШКАФЫ И СТЕЛЛАЖИ'),(490,'Стул Амура','','ОБЕДЕННЫЕ СТУЛЬЯ')]
+          products=json.loads(Path('data/catalog-index.json').read_text(encoding='utf-8'))['products']
+          def money(n): return f'{int(n):,}'.replace(',',' ')+' ₽'
+          for i,(sid,name,line2,category) in enumerate(selected):
+              matches=[v for p in products for v in p['variants'] if int(v['sourceId'])==sid]
+              assert len(matches)==1
+              v=matches[0]; w,r=int(v['wholesalePrice']),int(v['retailPrice'])
+              assert 0<w<r
+              path=Path('assets/products/1709/01.webp' if sid==1709 else v['primaryImage'])
+              assert path.is_file()
+              x=41+(i%3)*376;y=133+(i//3)*226
+              d.rounded_rectangle((x,y,x+365,y+214),radius=9,fill=white,outline=rule,width=2)
+              with Image.open(path) as src:
+                  src=src.convert('RGBA');src.thumbnail((158,186),Image.Resampling.LANCZOS)
+                  matte=Image.new('RGB',src.size,white);matte.paste(src,mask=src.getchannel('A'))
+                  im.paste(matte,(x+7+(170-src.width)//2,y+8+(198-src.height)//2))
+              tx=x+178
+              d.text((tx,y+11),category,font=sans(12),fill=muted)
+              d.text((tx,y+37),name,font=serif(19),fill=ink)
+              if line2:d.text((tx,y+62),line2,font=serif(19),fill=ink)
+              d.text((tx,y+133),'ОПТОВАЯ ЦЕНА',font=sans(12),fill=green)
+              d.text((tx,y+151),money(w),font=bold(27),fill=price)
+              old=money(r);d.text((tx,y+187),old,font=sans(15),fill=muted)
+              d.line((tx,y+197,d.textbbox((tx,y+187),old,font=sans(15))[2],y+197),fill=muted,width=1)
+              assert d.textbbox((tx,y+151),money(w),font=bold(27))[2]<x+365
+              print(sid,path,w,r)
+          d.text((51,588),'Настоящие товары и цены из электронного каталога',font=sans(13),fill=muted)
+          out=Path('assets/ui/forma-home-six-products-og.png')
+          out.parent.mkdir(parents=True,exist_ok=True)
+          im.save(out,optimize=True)
+          with Image.open(out) as check: assert check.size==(1200,630) and check.mode=='RGB'
+          assert out.stat().st_size<2000000
+          PY
+      - name: Commit only rendered preview to isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ui/forma-home-six-products-og.png
+          git commit -m "Render approved OG preview from original catalog photographs"
+          git push origin HEAD:preview/og-forma-20261211
