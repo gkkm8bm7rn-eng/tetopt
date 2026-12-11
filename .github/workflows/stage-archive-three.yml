@@ -1,0 +1,132 @@
+name: Stage archive of three requested articles
+on:
+  push:
+    branches: ['archive/articles-11216-11491-14148']
+    paths: ['.github/workflows/stage-archive-three.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive exact active variants and build immutable verified release
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,re,hashlib,shutil,subprocess
+          articles=['11216','11491','14148']
+          ids=[20152,20164,1961]
+          models=['model-dec-11216','model-dec-11491','model-585']
+          targets=dict(zip(articles,zip(ids,models)))
+          suffix='-archive-11216-11491-14148'
+          def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+          def write(p,obj):
+              p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+          def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          app=Path('app.js').read_text(encoding='utf-8')
+          html=Path('index.html').read_text(encoding='utf-8')
+          sw=Path('sw.js').read_text(encoding='utf-8')
+          base=re.search(r"DATA_BASE='\./([^']+)'",app)[1]
+          old=Path(base);new=old.with_name(old.name+suffix)
+          assert old.is_dir() and not new.exists()
+          shutil.copytree(old,new)
+          idx=read(old/'catalog-index.json')
+          products=idx['products']
+          assert len(products)==662 and sum(len(m['variants']) for m in products)==1529
+          cat=read(old/'category-assignments.json')
+          records=[]; removed_media=0; changed={}
+          for a,(sid,mid) in targets.items():
+              matches=[(i,m,v) for i,m in enumerate(products) for v in m['variants'] if str(v.get('article'))==a]
+              assert len(matches)==1
+              pos,m,v=matches[0]
+              assert m['id']==mid and int(v['sourceId'])==sid and len(m['variants'])==1
+              shard=m['detailShard']
+              doc=changed.setdefault(shard,read(old/shard))
+              full=doc['products'].pop(mid)
+              assert len(full['variants'])==1 and str(full['variants'][0]['article'])==a and int(full['variants'][0]['sourceId'])==sid
+              photos=full['variants'][0]['images']
+              assert photos and all(Path(p.split('?')[0]).is_file() for p in photos)
+              removed_media+=len(photos)
+              records.append(dict(modelId=mid,sourceIds=[sid],articles=[a],originalIndexPosition=pos,originDetailsPath=str(old/shard),indexProduct=m,detailProduct=full,categoryAssignment=cat['assignments'].pop(str(sid),None)))
+              print(a,sid,mid,m['name'],len(photos),'photos preserved')
+          assert removed_media==14
+          archive=Path('data/archive/2026-12-11-articles-11216-11491-14148.json')
+          assert not archive.exists()
+          source_commit=subprocess.check_output(['git','rev-parse','HEAD^'],text=True).strip()
+          write(archive,dict(schemaVersion=1,status='archived',archivedOn='2026-12-11',reason='User requested archive on both storefronts; do not restore automatically on price imports',sourceCommit=source_commit,sourceEpoch=old.name,articles=articles,sourceIds=ids,modelIds=models,products=[r['indexProduct'] for r in records],details={r['modelId']:r['detailProduct'] for r in records},records=records))
+          kept=[m for m in products if m['id'] not in models]
+          assert len(kept)==659 and sum(len(m['variants']) for m in kept)==1526
+          idx['products']=kept;idx['stats']['models']=659;idx['stats']['variants']=1526
+          write(new/'catalog-index.json',idx)
+          write(new/'category-assignments.json',cat)
+          for shard,doc in changed.items():write(new/shard,doc)
+          # Preserve old immutable release and all unrelated records exactly.
+          before=read(old/'catalog-index.json')['products']
+          assert read(new/'catalog-index.json')['products']==[m for m in before if m['id'] not in models]
+          for p in old.rglob('*'):
+              if not p.is_file():continue
+              rel=str(p.relative_to(old))
+              if rel not in ('catalog-index.json','category-assignments.json',*changed):assert sha(p)==sha(new/rel)
+              if rel in changed:assert read(new/rel)['products']=={k:v for k,v in read(p)['products'].items() if k not in models}
+          assert all(str(v.get('article')) not in articles and int(v['sourceId']) not in ids for m in kept for v in m['variants'])
+          # Maintain catalog-policy exclusions and clear stale cart/favorites/recent.
+          def extend_policy(policy):
+              for k,vals in [('excludedArticles',articles),('removedSourceIds',ids),('removedModels',models)]:
+                  policy[k]=list(dict.fromkeys(policy.get(k,[])+vals))
+              policy.setdefault('archivedVariants',{}).update({str(sid):str(archive) for sid in ids})
+              return policy
+          policy_path=Path('data/catalog-policy.json')
+          if policy_path.exists():write(policy_path,extend_policy(read(policy_path)))
+          pattern=r'(<script id="catalogPolicy"[^>]*>)(.*?)(</script>)'
+          if re.search(pattern,html,re.S):
+              html=re.sub(pattern,lambda m:m[1]+json.dumps(extend_policy(json.loads(m[2])),ensure_ascii=False,separators=(',',':'))+m[3],html,flags=re.S)
+          else:
+              # Designer storefront uses explicit archived identifiers in cleanup.
+              pat=r'(function clearArchivedNovemberReferences\(\)\{const ids=new Set\(\[)([^\]]*)(\]\),models=new Set\(\[)([^\]]*)(\]\))'
+              app,n=re.subn(pat,lambda m:m[1]+m[2]+','+','.join(json.dumps(str(x)) for x in ids)+m[3]+m[4]+','+','.join(json.dumps(x) for x in models)+m[5],app)
+              assert n==1
+          new_base=str(new)+'/'
+          app=app.replace(base,new_base).replace(old.name,new.name) if False else app.replace(old.name,new.name)
+          assert "DATA_BASE='./"+new_base+"'" in app
+          Path('app.js').write_text(app,encoding='utf-8')
+          release=read('data/current-public-release.json')
+          assert release['epoch']==old.name
+          release['epoch']=new.name
+          release['counts']['models']=659;release['counts']['variants']=1526
+          release['counts']['visibleMedia']-=removed_media
+          release['articlesArchive20261211']=dict(articles=articles,sourceIds=ids,modelIds=models,removedVariants=3,removedModels=3,removedVisibleMedia=removed_media,archivePath=str(archive),previousEpoch=old.name)
+          write('data/current-public-release.json',release)
+          # Keep the existing shell, including OG tags, and refresh versioned resources.
+          shell=re.search(r'const SHELL_VERSION="([^"]+)";',sw)[1];new_shell=shell+suffix
+          html=html.replace(shell,new_shell)
+          Path('index.html').write_text(html,encoding='utf-8')
+          match=re.search(r'const RESOURCES=(\[.*?\]);',sw,re.S)
+          resources=json.loads(match[1])
+          for entry in resources:
+              entry['url']=entry['url'].replace(shell,new_shell).replace(old.name,new.name)
+              path=entry['url'].split('?')[0]
+              assert Path(path).is_file(),path
+              entry['sha256']=sha(path)
+          sw=sw[:match.start(1)]+json.dumps(resources,indent=2)+sw[match.end(1):]
+          sw=sw.replace('const SHELL_VERSION="'+shell+'";','const SHELL_VERSION="'+new_shell+'";')
+          Path('sw.js').write_text(sw,encoding='utf-8')
+          assert all(sha(e['url'].split('?')[0])==e['sha256'] for e in resources)
+          assert all(str(new) in e['url'] for e in resources if e['url'].startswith('data/releases/'))
+          print('VERIFIED:',len(kept),'models,',sum(len(m['variants']) for m in kept),'variants;',len(resources),'resource checksums; archived 3 exact variants and preserved 14 photos')
+          PY
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check sw.js
+      - name: Save staged release to isolated branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.js index.html sw.js data/archive/2026-12-11-articles-11216-11491-14148.json data/current-public-release.json data/releases
+          if test -f data/catalog-policy.json; then git add data/catalog-policy.json; fi
+          git diff --cached --stat
+          git commit -m "Archive 11216, 11491, 14148 with complete rollback records and verified release"
+          git push origin HEAD:archive/articles-11216-11491-14148
