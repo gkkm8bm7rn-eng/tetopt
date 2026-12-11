@@ -1,0 +1,58 @@
+name: Apply approved OG background
+on:
+  push:
+    branches: ['preview/og-gradient-20261211']
+    paths: ['.github/workflows/og-gradient.yml']
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            assets/ui
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Apply exact approved background without changing other pixels
+        run: |
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          from pathlib import Path
+          src=Path('assets/ui/forma-home-six-products-og.png')
+          out=Path('assets/ui/forma-home-six-products-og-gradient.png')
+          with Image.open(src) as f: im=f.convert('RGB')
+          assert im.size==(1200,630)
+          original=im.copy()
+          W,H=im.size
+          base=(245,242,236)
+          assert original.getpixel((0,0))==base
+          a,b,c=(235,231,216),(217,219,201),(185,201,176)
+          mask=Image.new('1',(W,H),1)
+          d=ImageDraw.Draw(mask)
+          for i in range(6):
+              x=41+(i%3)*376;y=133+(i//3)*226
+              d.rounded_rectangle((x,y,x+365,y+214),radius=9,fill=0)
+          p=im.load();o=original.load();m=mask.load()
+          n=0
+          for y in range(H):
+              for x in range(W):
+                  if m[x,y] and o[x,y]==base:
+                      t=.78*x/(W-1)+.22*y/(H-1)
+                      l,r,u=(a,b,t/.53) if t<=.53 else (b,c,(t-.53)/.47)
+                      p[x,y]=tuple(round(v+(w-v)*u) for v,w in zip(l,r))
+                      n+=1
+          assert n>100000
+          assert p[0,0]==a and p[W-1,H-1]==c
+          assert all(p[x,y]==o[x,y] for y in range(H) for x in range(W) if not m[x,y] or o[x,y]!=base)
+          im.save(out,optimize=True)
+          with Image.open(out) as check: assert check.size==(1200,630)
+          print('Changed background pixels:',n,'; all other pixels identical')
+          PY
+      - name: Save preview to isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ui/forma-home-six-products-og-gradient.png
+          git commit -m "Apply approved exact site palette to existing OG image"
+          git push origin HEAD:preview/og-gradient-20261211
