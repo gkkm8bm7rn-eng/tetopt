@@ -1,5 +1,10 @@
 const DATA_BASE='./data/releases/20261205-97b87afe8996c0bb-myt-prices-v1-25764-v2-batch-v1-1207-remove-25050-25052-25054-archive-shoehorns-1209-remove-chair-chair-sets-archive-11216-11491-14148-dimensions-20261214/',ASSET_BASE='./',ORDER_EMAIL='postes@mail.ru',PAGE_SIZE=24;
-const storage={read(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},write(k,v){localStorage.setItem(k,JSON.stringify(v))}};
+// All cart writes, including cart-feedback.js, go through this adapter.
+const CART_KEY='tetopt:cart:v2';
+const storage={
+  read(k,f){try{return JSON.parse(localStorage.getItem(k==='forma:cart'?CART_KEY:k))??f}catch{return f}},
+  write(k,v){localStorage.setItem(k==='forma:cart'?CART_KEY:k,JSON.stringify(v))}
+};
 const state={products:[],filtered:[],categoryAssignments:{},categoryMain:'all',categoryCode:'all',search:'',sort:'featured',page:1,min:'',max:'',multi:false,view:'catalog',favorites:storage.read('forma:favorites',[]),cart:storage.read('forma:cart',{}),recent:storage.read('forma:recent',[]),detailCache:new Map()};
 const $=(s,r=document)=>r.querySelector(s),els={grid:$('#productGrid'),count:$('#resultCount'),title:$('#catalogTitle'),categories:$('#categoryRow'),pages:$('#pagination'),empty:$('#emptyState'),detail:$('#productDetail'),productDialog:$('#productDialog'),cartDialog:$('#cartDialog'),cartItems:$('#cartItems'),cartFooter:$('#cartFooter'),toast:$('#toast'),favoritesToolbar:$('#favoritesToolbar'),shareFavorites:$('#shareFavorites')};
 const stripPackaging=(n='')=>String(n).replace(/\(\s*\d+\s*(?:шт\.?|штук)\s*(?:в\s*(?:\d+\s*(?:[-–—]\s*х)?\s*)?)?(?:упаковк[а-яёa-z]*|уп\.?)\s*\)/giu,' ').replace(/,\s*\d+\s*(?:шт\.?|штук)\s*(?:в\s*(?:\d+\s*(?:[-–—]\s*х)?\s*)?)?(?:упаковк[а-яёa-z]*|уп\.?)\s*\)/giu,')').replace(/(?:\s*[\[(/,-]?\s*)\d+\s*(?:шт\.?|штук)\s*(?:в\s*(?:\d+\s*(?:[-–—]\s*х)?\s*)?)?(?:упаковк[а-яёa-z]*|уп\.?)/giu,' ').replace(/\s+/g,' ').trim();
@@ -185,10 +190,46 @@ function addToCart(id,sourceId){const p=state.products.find(x=>x.id===id);if(!p)
 function updateCounters(){const favorites=state.favorites.length,cart=Object.values(state.cart).reduce((a,b)=>a+b,0);$('#favoritesCount').textContent=favorites;$('#cartCount').textContent=cart;$('#favoritesButton').setAttribute('aria-label',`Избранное: ${favorites} ${plural(favorites,'товар','товара','товаров')}`);$('#cartButton').setAttribute('aria-label',`Корзина: ${cart} ${plural(cart,'товар','товара','товаров')}`)}
 function syncFavoriteButtons(id=null){document.querySelectorAll('[data-favorite]').forEach(button=>{if(id!==null&&String(button.dataset.favorite)!==String(id))return;const active=state.favorites.includes(button.dataset.favorite);button.classList.toggle('active',active);button.setAttribute('aria-label',active?'Убрать из избранного':'Добавить в избранное');button.textContent=active?'♥':'♡'})}
 function toggleFavorite(id){const active=!state.favorites.includes(id);state.favorites=active?[...state.favorites,id]:state.favorites.filter(x=>x!==id);storage.write('forma:favorites',state.favorites);updateCounters();if(state.view==='favorites')applyFilters();else syncFavoriteButtons(id);renderRecent();syncFavoriteButtons();toast(active?'Добавили в избранное':'Убрали из избранного')}
-function cartRows(){const map=new Map(state.products.flatMap(p=>p.variants.map(v=>[String(v.sourceId),{product:p,variant:v}])));return Object.entries(state.cart).map(([key,qty])=>({...map.get(key),key,qty})).filter(x=>x.variant&&!isSoldOut(x.variant))}
+function cartRows(cart=state.cart){const map=new Map(state.products.flatMap(p=>p.variants.map(v=>[String(v.sourceId),{product:p,variant:v}])));return Object.entries(cart).map(([key,qty])=>({...map.get(key),key,qty})).filter(x=>x.variant&&!isSoldOut(x.variant))}
 function orderText(rows=cartRows(),total=rows.reduce((s,x)=>s+x.variant.wholesalePrice*x.qty,0)){return`Здравствуйте! Хочу оформить заказ в FORMA HOME:\n${rows.map(x=>`• ${productTitle(x.product,x.variant)} — ${variantLabel(x.variant)}, ${articleText(x.variant)}, ${x.qty} шт.`).join('\n')}\nИтого: ${money(total)}\n\nОкончательное наличие и срок отгрузки подтвердит менеджер после получения заявки.`}
 const cartShareUrl=()=>`${baseUrl()}#view=cart&cart=${Object.entries(state.cart).map(([id,q])=>`${id}.${q}`).join('~')}`,favoritesShareUrl=()=>`${baseUrl()}#view=favorites&favorites=${state.favorites.join('~')}`;
-function renderCart(){const rows=cartRows();els.cartItems.innerHTML=rows.length?`<div class="cart-list">${rows.map(({product:p,variant:v,key,qty})=>`<article class="cart-item" data-open="${escapeAttr(p.id)}" data-source="${v.sourceId}"><img src="${escapeAttr(imageUrl(v.primaryImage))}" alt=""><div><h3>${escapeHtml(productTitle(p,v))}</h3><p>${escapeHtml(variantLabel(v))}<br>${escapeHtml(articleText(v))}</p><div class="qty"><button data-qty="${key}" data-delta="-1">−</button><span>${qty}</span><button data-qty="${key}" data-delta="1">+</button></div></div><div><strong>${money(v.wholesalePrice*qty)}</strong><button class="remove" data-remove="${key}">Удалить</button></div></article>`).join('')}</div>`:'<div class="cart-empty"><h3>Корзина пока пуста</h3></div>';const total=rows.reduce((s,x)=>s+x.variant.wholesalePrice*x.qty,0),share=cartShareUrl(),order=orderText(rows,total),msg=encodeURIComponent(order+'\n'+share),mailSubject=encodeURIComponent('Заказ FORMA HOME'),mailBody=encodeURIComponent(order+'\n\nСсылка на собранную корзину:\n'+share);els.cartFooter.innerHTML=rows.length?`<div class="cart-total"><span>Итого</span><span>${money(total)}</span></div><p class="availability-note">Окончательное наличие и срок отгрузки подтвердит менеджер после получения заявки.</p><div class="checkout-actions"><a class="primary-button" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Заказать в WhatsApp</a><a class="messenger-button" href="https://t.me/share/url?url=${encodeURIComponent(share)}&text=${encodeURIComponent(order)}" target="_blank" rel="noopener">Заказать в Telegram</a><a class="messenger-button" href="mailto:${ORDER_EMAIL}?subject=${mailSubject}&body=${mailBody}">Заказать по e-mail</a><button class="share-button" data-share-cart>Поделиться корзиной</button></div>`:''}
+function readLegacyCart(){try{return JSON.parse(localStorage.getItem('forma:cart'))}catch{return null}}
+// Old builds shared one cart. Only restore it on explicit request, once per browser.
+function offerOldCart() {
+  if (Object.keys(state.cart).length || storage.read('forma:legacy-cart-claimed',false)) return;
+  const old=readLegacyCart();
+  if (!old || typeof old!=='object' || Array.isArray(old)) return;
+  const items={};
+  for (const [id,n] of Object.entries(old)) {
+    if (!/^\d+$/.test(id) || !Number.isSafeInteger(n) || n<1) continue;
+    const key=DECEMBER_VARIANT_ALIASES.get(Number(id)) ?? id;
+    items[key]=(items[key]||0)+n;
+  }
+  const rows=cartRows(items);
+  if (!rows.length) return;
+  const total=rows.reduce((s,x)=>s+x.variant.wholesalePrice*x.qty,0);
+  const note=document.createElement('p');
+  note.textContent='В этом браузере сохранилась прежняя корзина. Доступные товары по текущим ценам этого каталога: '+money(total)+'.';
+  const restore=document.createElement('button');
+  restore.type='button';
+  restore.className='share-button';
+  restore.textContent='Восстановить корзину';
+  restore.onclick=()=>{
+    if (storage.read('forma:legacy-cart-claimed',false)) return renderCart();
+    const current=storage.read('forma:cart',{});
+    if (Object.keys(current).length) state.cart=current;
+    else {
+      state.cart=Object.fromEntries(rows.map(x=>[x.key,x.qty]));
+      storage.write('forma:cart',state.cart);
+      storage.write('forma:legacy-cart-claimed',true);
+    }
+    updateCounters();
+    renderCart();
+    window.syncAllCartFeedback?.();
+  };
+  els.cartItems.append(note,restore);
+}
+function renderCart(){const rows=cartRows();els.cartItems.innerHTML=rows.length?`<div class="cart-list">${rows.map(({product:p,variant:v,key,qty})=>`<article class="cart-item" data-open="${escapeAttr(p.id)}" data-source="${v.sourceId}"><img src="${escapeAttr(imageUrl(v.primaryImage))}" alt=""><div><h3>${escapeHtml(productTitle(p,v))}</h3><p>${escapeHtml(variantLabel(v))}<br>${escapeHtml(articleText(v))}</p><div class="qty"><button data-qty="${key}" data-delta="-1">−</button><span>${qty}</span><button data-qty="${key}" data-delta="1">+</button></div></div><div><strong>${money(v.wholesalePrice*qty)}</strong><button class="remove" data-remove="${key}">Удалить</button></div></article>`).join('')}</div>`:'<div class="cart-empty"><h3>Корзина пока пуста</h3></div>';const total=rows.reduce((s,x)=>s+x.variant.wholesalePrice*x.qty,0),share=cartShareUrl(),order=orderText(rows,total),msg=encodeURIComponent(order+'\n'+share),mailSubject=encodeURIComponent('Заказ FORMA HOME'),mailBody=encodeURIComponent(order+'\n\nСсылка на собранную корзину:\n'+share);els.cartFooter.innerHTML=rows.length?`<div class="cart-total"><span>Итого</span><span>${money(total)}</span></div><p class="availability-note">Окончательное наличие и срок отгрузки подтвердит менеджер после получения заявки.</p><div class="checkout-actions"><a class="primary-button" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Заказать в WhatsApp</a><a class="messenger-button" href="https://t.me/share/url?url=${encodeURIComponent(share)}&text=${encodeURIComponent(order)}" target="_blank" rel="noopener">Заказать в Telegram</a><a class="messenger-button" href="mailto:${ORDER_EMAIL}?subject=${mailSubject}&body=${mailBody}">Заказать по e-mail</a><button class="share-button" data-share-cart>Поделиться корзиной</button></div>`:'';if(!rows.length) offerOldCart()}
 async function sharePayload(title,text,url){if(navigator.share){try{await navigator.share({title,text,url})}catch{}}else{await navigator.clipboard?.writeText(url);toast('Ссылка скопирована')}}
 function recentCardTemplate(p){const v=currentVariant(p,p._selected),favorite=state.favorites.includes(p.id),retail=Number(v.retailPrice)>Number(v.wholesalePrice);return`<article class="recent-card"><button class="recent-image" data-open="${escapeAttr(p.id)}" aria-label="Открыть ${escapeAttr(productTitle(p,v))}"><img src="${escapeAttr(imageUrl(v.primaryImage))}" alt="${escapeAttr(productTitle(p,v))}" loading="lazy" onerror="this.remove()"></button><div class="recent-info"><button class="recent-favorite ${favorite?'active':''}" data-favorite="${escapeAttr(p.id)}" aria-label="${favorite?'Убрать из избранного':'Добавить в избранное'}"></button><button class="recent-name" data-open="${escapeAttr(p.id)}">${escapeHtml(productTitle(p,v))}</button><p class="recent-variant">${escapeHtml(variantLabel(v))}</p><div class="recent-bottom"><span class="recent-prices"><strong>${isSoldOut(v)?'Товар закончился':money(v.wholesalePrice)}</strong>${!isSoldOut(v)&&retail?`<del>${money(v.retailPrice)}</del>`:''}</span>${isSoldOut(v)?'':`<button class="recent-add" data-add="${escapeAttr(p.id)}" data-source="${v.sourceId}">В корзину</button>`}</div></div></article>`}
 function renderRecent(){const p=state.recent.map(id=>state.products.find(x=>x.id===id)).filter(Boolean).slice(0,5);$('#recentSection').hidden=!p.length;$('#recentRow').innerHTML=p.map(recentCardTemplate).join('')}
