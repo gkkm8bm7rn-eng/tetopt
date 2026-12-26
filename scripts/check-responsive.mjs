@@ -26,7 +26,7 @@ async function run(name){
           if(w!==width)bad.viewport=w-width;
           if(root.scrollWidth>w)bad.page=root.scrollWidth-w;
           if(parseFloat(getComputedStyle(document.querySelector('#searchInput')).fontSize)<16)bad.searchFont=1;
-          const selectors=['.site-header','#cartButton','#cartCount','#searchForm','#filterToggle','.catalog-section','.catalog-layout','.catalog-content','#productGrid','#productGrid .product-card','#productDialog[open]','#productDetail','.detail-scroll','.detail-copy h2','.detail-sticky-actions','.gallery-stage','#cartDialog[open]','#filters'];
+          const selectors=['.site-header','#cartButton','#cartCount','#searchForm','#filterToggle','.catalog-section','.catalog-layout','.catalog-content','#productGrid','#productGrid .product-card','#productGrid .product-new-badge','#productDialog[open]','#productDetail','.detail-scroll','.detail-copy h2','.detail-sticky-actions','.gallery-stage','#cartDialog[open]','#filters'];
           for(const sel of selectors){
             for(const e of document.querySelectorAll(sel)){
               if(!e.offsetWidth||getComputedStyle(e).visibility==='hidden')continue;
@@ -51,12 +51,6 @@ async function run(name){
     await page.setViewportSize({width:390,height:844});
     await page.locator('#searchInput').fill('M-24226');
     await page.locator('#searchForm .search-submit').click();
-    await page.setViewportSize({width:320,height:700});
-    console.log('CARD',name,JSON.stringify(await page.evaluate(()=>{
-      const card=document.querySelector('#productGrid .product-card');
-      const edge=card.getBoundingClientRect().right;
-      return [...card.querySelectorAll('*')].filter(e=>e.offsetWidth&&(e.getBoundingClientRect().right>edge+1||e.scrollWidth>e.clientWidth+1)).map(e=>[e.className,e.clientWidth,e.scrollWidth,Math.round(e.getBoundingClientRect().right-edge)]).slice(0,20);
-    })));
     await sweep('search');
     const samples=[320,350,351,359,360,375,380,381,390,394,395,414,415,430,431,440,520,521,568,640,641,768,820,844,900,901,1024,1280,1366,1440,1920,2560];
     await page.setViewportSize({width:390,height:700});

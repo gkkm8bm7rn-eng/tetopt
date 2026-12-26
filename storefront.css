@@ -554,16 +554,12 @@ footer#delivery{display:flex;align-items:center;background:#252521;color:#fff;pa
       .catalog-layout{grid-area:layout;display:block!important;margin:0!important}.filters{margin:0 0 10px}.catalog-content{min-width:0}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 8px}.product-card{border-radius:14px}.product-card .product-visual{aspect-ratio:1/1!important}.product-card .product-info{padding:10px 10px 12px!important}.product-name{font-size:13px;line-height:1.2}.product-meta{font-size:10px}.product-card .quick-add{min-height:44px!important}
       .detail-breadcrumbs{margin-right:32px}.detail-breadcrumbs button{min-height:44px}
     }
-/* Keep narrow cards and filter fields within their own grid track. */
+/* Let the arrival label wrap inside the card without shrinking its type. */
 @media(max-width:640px){
-  #productGrid .product-card > .product-info,
-  #productGrid .product-card > .product-visual{min-width:0;max-width:100%;width:100%;box-sizing:border-box}
-  #productGrid .product-info > *,#productGrid .product-bottom > *,
-  #filters fieldset{min-width:0;max-width:100%;box-sizing:border-box}
-  #productGrid .product-bottom{grid-template-columns:minmax(0,1fr)}
-  #productGrid .price-stack{overflow-wrap:anywhere}
-  #filters.open{grid-template-columns:repeat(2,minmax(0,1fr))}
-  #filters legend,#filters .check{overflow-wrap:anywhere}
+  #productGrid .product-categories .product-new-badge{
+    white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%;
+    box-sizing:border-box;text-wrap:balance;
+  }
 }
 @media(max-width:350px){
   html body .site-header .question-button,
