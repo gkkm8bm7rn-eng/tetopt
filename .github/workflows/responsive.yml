@@ -16,7 +16,7 @@ jobs:
         with:
           node-version: '22'
       - run: |
-          npm install --no-save --no-package-lock playwright@1
+          npm install --no-save --no-package-lock playwright@1.66.1
           npx playwright --version
           npx playwright install --with-deps webkit chromium
       - run: |

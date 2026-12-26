@@ -16,7 +16,7 @@ footer#delivery{display:flex;align-items:center;background:#252521;color:#fff;pa
     .product-category-link{border:0;appearance:none;-webkit-appearance:none;cursor:pointer;font-family:inherit;text-align:left}
     .product-category-link:hover{background:#d6e4d2}
     .product-category-link:focus-visible{outline:2px solid #435d41;outline-offset:2px}
-    .gallery-stage{position:relative;touch-action:pan-y}
+    .gallery-stage{position:relative;touch-action:pan-y pinch-zoom}
     .gallery-navigation{position:absolute;inset:0;pointer-events:none}
     .gallery-nav{position:absolute;top:50%;z-index:1;width:32px;height:56px;margin-top:-28px;padding:0;border:0;background:rgba(247,245,240,.3);color:rgba(32,32,29,.66);font-size:31px;line-height:1;opacity:.72;cursor:pointer;backdrop-filter:blur(3px);pointer-events:auto;transition:background .18s,color .18s,opacity .18s}
     .gallery-nav.previous{left:0;border-radius:0 14px 14px 0}.gallery-nav.next{right:0;border-radius:14px 0 0 14px}
@@ -119,3 +119,20 @@ footer#delivery{display:flex;align-items:center;background:#252521;color:#fff;pa
       .catalog-layout{grid-area:layout;display:block!important;margin:0!important}.filters{margin:0 0 10px}.catalog-content{min-width:0}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 8px}.product-card{border-radius:14px}.product-card .product-visual{aspect-ratio:1/1!important}.product-card .product-info{padding:10px 10px 12px!important}.product-name{font-size:13px;line-height:1.2}.product-meta{font-size:10px}.product-card .quick-add{min-height:44px!important}
       .detail-breadcrumbs{margin-right:32px}.detail-breadcrumbs button{min-height:44px}
     }
+/* Keep narrow cards and filter fields within their own grid track. */
+@media(max-width:640px){
+  #productGrid .product-card > .product-info,
+  #productGrid .product-card > .product-visual{min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+  #productGrid .product-info > *,#productGrid .product-bottom > *,
+  #filters fieldset{min-width:0;max-width:100%;box-sizing:border-box}
+  #productGrid .product-bottom{grid-template-columns:minmax(0,1fr)}
+  #productGrid .price-stack{overflow-wrap:anywhere}
+  #filters.open{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #filters legend,#filters .check{overflow-wrap:anywhere}
+}
+@media(max-width:350px){
+  html body .site-header .question-button,
+  html body .site-header .favorites-button,
+  html body .site-header .cart-button{width:38px!important;min-width:38px!important}
+  html body .site-header .action-count{right:1px!important}
+}
