@@ -1,0 +1,29 @@
+name: Responsive storefront
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  widths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps webkit chromium
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/catalog-http.log 2>&1 &
+          PID=$!
+          trap 'kill $PID || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/check-responsive.mjs webkit chromium
